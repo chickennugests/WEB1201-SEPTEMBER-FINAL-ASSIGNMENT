@@ -6,6 +6,7 @@ const restraunts = [
         "location": "", // (E.g. KL, Selangor)
         "price_range": "", // (E.g. RM1–20, 20-60, 60-100, 100-140, 140>)
         "cuisine":[], // (e.g Asian, Chinese, Arabic...)
+        "phone_number":"",
         "operation_hour": {
             "monday":[
                 { "start": "*START_TIME*", "end": "*END_TIME*" }
@@ -55,6 +56,7 @@ const restraunts = [
         "location": "Selangor", // (E.g. KL, Selangor)
         "price_range": "1-20", // (E.g. RM1–20, 20-60, 60-100, 100-140, 140>)
         "cuisine":["Malaysian", "Indian", "Mamak"],
+        "phone_number":"013-321 3755",
         "operation_hour": {
             "monday":[
                 { "start": "0630", "end": "0030" }
