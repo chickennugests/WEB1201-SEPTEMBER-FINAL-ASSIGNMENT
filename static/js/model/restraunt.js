@@ -99,5 +99,58 @@ const restraunts = [
     ],
     "average_rating": 4, 
     "review_count": 2
+    },
+    {
+        "slug": "garage_51", // Its like a UUID
+        "name": "Garage 51", // Full name of restraunt
+        "locale": "Bandar Sunway", // (E.g. Bukit Bintang)
+        "location": "Selangor", // (E.g. KL, Selangor)
+        "price_range": "20-40", // (E.g. RM1–20, 20-60, 60-100, 100-140, 140>)
+        "cuisine":["Western","Café", "Dessert"], // (e.g Asian, Chinese, Arabic...)
+        "operation_hour": {
+            "monday":[
+                { "start": "1000", "end": "2200" }
+            ],
+            "tuesday":[
+                { "start": "1000", "end": "2200" }
+            ],
+            "wednesday":[
+                { "start": "1000", "end": "2200" }
+            ],
+            "thursday":[
+                { "start": "1000", "end": "2200" }
+            ],
+            "friday":[
+                { "start": "1000", "end": "2200" }
+            ],
+            "saturday":[
+                { "start": "1000", "end": "2200" }
+            ],
+            "sunday":[
+                { "start": "1000", "end": "2200" }
+            ],
+        },
+        "image":"static/img/garage_51/main.jpg", // Main FOOTER image of Restraunt
+        "gallery":[ // Additional image of Restraunt
+            "static/img/garage_51/main.jpg",
+            "static/img/garage_51/gallery/1.jpg",
+            "static/img/garage_51/gallery/2.jpg",
+            "static/img/garage_51/gallery/3.jpg"
+        ],
+        "reviews": [
+        {
+            "username": "Lee Kyle Farr",
+            "rating": 5, 
+            "comment": "Holy moly, it tastes so good, i will suggest it to my mom!!!",
+        },
+        {
+            "username": "Asmongold",
+            "rating": 5,
+            "comment": "I like the burgers.",
+        }
+    ],
+    "average_rating": 5, 
+    "review_count": 2
     }
+
 ]
