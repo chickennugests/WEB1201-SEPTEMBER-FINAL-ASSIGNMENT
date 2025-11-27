@@ -2972,128 +2972,124 @@ const restraunts = [
     ],
     "average_rating": 3.7,
     "review_count": 6
-    },
-    {
-    "slug": "shima_selera_kampung",
-    "name": "Shima Selera Kampung",
-    "locale": "Guchil, 18000 Kuala Krai",
-    "location": "Kelantan, Malaysia",
-    "price_range": "5-30",
-    "cuisine": [
-        "Kelantanese",
-        "Malay",
-        "Nasi Berlauk",
-        "Ikan Bakar",
-        "Traditional Desserts"
-    ],
-    "phone_number": "+60 9-960 0776",
+},
+{
+    "slug": "atlantic_nyonya_@malim_jaya",
+    "name": "Atlantic Nyonya @Malim Jaya",
+    "locale": "Taman Malim Jaya",
+    "location": "Melaka",
+    "price_range": "20-40",
+    "cuisine": ["Nyonya"],
+    "phone_number": "014-260 0833",
     "operation_hour": {
         "monday": [
             {
-                "start": "0830",
-                "end": "2000"
+                "start": "1130",
+                "end": "2130"
             }
         ],
         "tuesday": [
             {
-                "start": "0830",
-                "end": "2000"
+                "start": "1130",
+                "end": "2130"
             }
         ],
         "wednesday": [
             {
-                "start": "0830",
-                "end": "2000"
+                "start": "1130",
+                "end": "2130"
             }
         ],
         "thursday": [
             {
-                "start": "0830",
-                "end": "2000"
+                "start": "1130",
+                "end": "2130"
             }
         ],
         "friday": [
             {
-                "start": "1600",
-                "end": "2000"
+                "start": "1130",
+                "end": "2130"
             }
         ],
         "saturday": [
             {
-                "start": "0830",
-                "end": "2000"
+                "start": "1130",
+                "end": "2130"
             }
         ],
         "sunday": [
             {
-                "start": "0830",
-                "end": "2000"
+                "start": "1130",
+                "end": "2130"
             }
         ]
     },
-    "image": "static/img/shima_selera_kampung/main.jpg",
+    "image": "static/img/atlantic_nyonya_@malim_jaya/main.jpg",
     "gallery": [
-        "static/img/shima_selera_kampung/gallery/1.jpg",
-        "static/img/shima_selera_kampung/gallery/2.jpg",
-        "static/img/shima_selera_kampung/gallery/3.jpg"
+        "static/img/atlantic_nyonya_@malim_jaya/main.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/1.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/2.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/3.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/4.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/5.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/6.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/7.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/8.jpg"
     ],
     "reviews": [
         {
-            "username": "Izzan Khalzani",
+            "username": "JP Sin",
             "rating": 5,
-            "comment": "Lokasi sangat strategik tepi jalan besar, parking pun senang. Menu nasi berlauk banyak pilihan dan harganya sangat murah! Suasana kedai bersih dan staff sangat mesra. Mee Celup dia memang PADU! Highly recommended."
+            "comment": "Initially skeptical of the high google review but they definitely deserved it. Delicious food, fantastic service and clean environment. Keropok came with a ikan bilis sambal thats not too spicy and a little sweet. Must order the otak, sambal petai sotong and nonya assam fish. We devoured everything! Will be back again"
         },
         {
-            "username": "Bagos Yanwar",
+            "username": "Michael Sim",
             "rating": 5,
-            "comment": "Sedap, habis licin! The food here is genuinely good Kelantanese cooking. I tried the Nasi Berlauk Gulai Ikan, and it was rich and flavorful. It’s affordable and satisfying. This place is a gem."
+            "comment": "Nice restaurant with authentic nyonya cooking. Very tasty. Excellent service but price is on the high side. Portions are big. The lemon grass green apple juice is delicious. Overall, all the dishes are good. Parking is available at 1pm on a weekday. eWallet payment is accepted. I feel that the tidbits keropok shouldn't charge RM5. Maybe should be complimentary. The Prawn Curry is very delicious."
         },
         {
-            "username": "Kai Chyi",
+            "username": "Hafiz Ahmad",
             "rating": 5,
-            "comment": "Makanan sedap dan harganya sangat berpatutan. Pilihan lauk pauk ada macam-macam, dari ayam percik hingga ulam segar. I came for the variety and was completely satisfied. Highly recommended for a true taste of 'selera kampung'."
+            "comment": "My wife and I enjoyed every bit of food here. Especially Ulam Bendi, Telur Dadar Cencalok and Rendang Ayam. The taste was amazing. The smallest size of dishes can be eaten for 2-3 people. The prices and the quantity and quality are worthwhile. Dinner was the most crowded 😬😬😬"
         },
         {
-            "username": "Naufal Juliansyah",
-            "rating": 4,
-            "comment": "Many selection of food here. I particularly enjoyed the beef soup (Sup Daging), it was delicious and hearty. They also have great traditional desserts like Laksam and Bubur Pulut Hitam. The price is inexpensive, but parking can be limited during lunchtime."
+            "username": "Gerard Chan",
+            "rating": 5,
+            "comment": "The best cili garam fish that I ever had,can’t find this kind of taste at anywhere else,the food is good,cendol also good,worth to try,Melaka One Better 😆😆😆"
         },
         {
-            "username": "Michelle Jeremya",
-            "rating": 4,
-            "comment": "Good Malay traditional menu with a large amount of choice for nasi campur. The prices are very reasonable, especially considering the current inflation. You definitely need to try their Ayam Berempah—it’s crispy and packed with flavor. A solid choice for lunch."
+            "username": "Nurul Lulu",
+            "rating": 5,
+            "comment": "We went to atlantic at malim jaya as the queue at the HQ branch was fully packed. Lucky we stayed to our guts and drove to the malim jaya branch instead of passing out on it. The food was amazing! The food was rich with flavours, spices, rich tasting and authentic. Harmonious balance of deliciousness. We had: 1)ayam goreng nonya 2) petai and ikan bilis 3) pandan chicken 4) udang gerang asam 5) ayam buah keluak Though the dishes were very tasty but the ayam buah keluak stole the show for me. It was the best tasting ayam buah keluak i have ever had. YUMMY...."
         },
         {
-            "username": "Azimah Hassan",
-            "rating": 4,
-            "comment": "The food is fresh and the service is fast, especially considering how busy they are. I recommend the Ikan Bakar (grilled fish) paired with their sambal. The only drawback is the crowd, which can make dining feel a bit rushed, but it's understandable for such a popular spot."
+            "username": "F2069 Theva Tharshayinee",
+            "rating": 5,
+            "comment": "The food was absolutely delicious , every dish was packed with flavor and cooked to perfection. The ingredients tasted fresh. Overall, a great place for tasty food and a comfortable atmosphere. Highly recommended!"
         },
         {
-            "username": "Hafiz T.",
-            "rating": 3,
-            "comment": "It's a decent nasi berlauk spot, but sometimes the selection runs out quickly if you arrive late. The Kerabu Pucuk Paku was a bit too spicy for me. It’s an average, affordable spot for local food, but not always consistent in taste."
+            "username": "Izyan",
+            "rating": 5,
+            "comment": "My first time trying out Atlantic Nyonya and didn’t regret it a bit. The food are all delicious especially the fish which taste super fresh! I can’t remember what was the dish name but it was like asam style? Anyway, the waitress is super friendly and helpful too. She went through the menu with us and suggested good ones which we agreed! Thank you so much and would definitely come again 🤗"
         },
         {
-            "username": "Farid L.",
-            "rating": 3,
-            "comment": "I came expecting great things but the Teresek Jantung Pisang was a bit too salty. The service was polite, but they forgot one of our drink orders. It's a standard and budget-friendly option, but there's room for improvement in consistency and order accuracy."
+            "username": "Hailey",
+            "rating": 5,
+            "comment": "Delicious Nonya cuisine, each dish is fragrant, savoury and the sauces all go really well with the pandan rice served. Their chilli is really yummy paired with the crackers. Will be back again."
         }
     ],
-    "average_rating": 4.1,
+    "average_rating": 5,
     "review_count": 8
 },
-    {
-    "slug": "hakshan_usj_taipan",
-    "name": "Hakshan USJ Taipan (客善)",
-    "locale": "33, Jalan USJ 10/1g, Taipan Business Centre",
-    "location": "47620 Subang Jaya, Selangor, Malaysia",
-    "price_range": "15-40",
-    "cuisine": [
-        "Hakka",
-        "Chinese",
-        "Traditional Malaysian"
-    ],
-    "phone_number": "+60 3-5888 5848",
+{
+    "slug": "al-kawthar_restaurant_kuantan",
+    "name": "Al-Kawthar Restaurant Kuantan",
+    "locale": "Bandar Indera Mahkota",
+    "location": "Kuantan",
+    "price_range": "20-60",
+    "cuisine":["Middle-Eastern"],
+    "phone_number":"011-1988 4080",
     "operation_hour": {
         "monday": [
             {
