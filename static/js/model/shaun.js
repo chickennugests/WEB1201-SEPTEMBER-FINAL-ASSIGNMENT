@@ -919,112 +919,112 @@ const shaun = [
     "review_count": 6
 },
 {
-    "slug": "sungei_road_laksa",
-    "name": "Sungei Road Laksa",
-    "locale": "Jalan Berseh",
-    "location": "Singapore",
-    "price_range": "1-10",
-    "cuisine": ["Penang"],
-    "phone_number": "",
+    "slug": "atlantic_nyonya_@malim_jaya",
+    "name": "Atlantic Nyonya @Malim Jaya",
+    "locale": "Taman Malim Jaya",
+    "location": "Melaka",
+    "price_range": "20-40",
+    "cuisine": ["Nyonya"],
+    "phone_number": "014-260 0833",
     "operation_hour": {
         "monday": [
             {
-                "start": "0930",
-                "end": "1600"
+                "start": "1130",
+                "end": "2130"
             }
         ],
         "tuesday": [
             {
-                "start": "0930",
-                "end": "1600"
+                "start": "1130",
+                "end": "2130"
             }
         ],
         "wednesday": [
             {
-                "start": "",
-                "end": ""
+                "start": "1130",
+                "end": "2130"
             }
         ],
         "thursday": [
             {
-                "start": "0930",
-                "end": "1600"
+                "start": "1130",
+                "end": "2130"
             }
         ],
         "friday": [
             {
-                "start": "0930",
-                "end": "1600"
+                "start": "1130",
+                "end": "2130"
             }
         ],
         "saturday": [
             {
-                "start": "0930",
-                "end": "1600"
+                "start": "1130",
+                "end": "2130"
             }
         ],
         "sunday": [
             {
-                "start": "0930",
-                "end": "1600"
+                "start": "1130",
+                "end": "2130"
             }
         ]
     },
-    "image": "static/img/sungei_road_laksa/main.jpg",
+    "image": "static/img/atlantic_nyonya_@malim_jaya/main.jpg",
     "gallery": [
-        "static/img/sungei_road_laksa/main.jpg",
-        "static/img/sungei_road_laksa/gallery/1.jpg",
-        "static/img/sungei_road_laksa/gallery/2.jpg",
-        "static/img/sungei_road_laksa/gallery/3.jpg",
-        "static/img/sungei_road_laksae/gallery/4.jpg",
-        "static/img/sungei_road_laksa/gallery/5.jpg",
-        "static/img/sungei_road_laksa/gallery/6.jpg",
-        "static/img/sungei_road_laksa/gallery/7.jpg",
-        "static/img/sungei_road_laksa/gallery/8.jpg"
+        "static/img/atlantic_nyonya_@malim_jaya/main.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/1.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/2.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/3.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/4.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/5.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/6.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/7.jpg",
+        "static/img/atlantic_nyonya_@malim_jaya/gallery/8.jpg"
     ],
     "reviews": [
         {
-            "username": "Derrick Koh",
-            "rating": 4,
-            "comment": "There was a long queue upon reaching. Took about 30mins - 45mins to reach my turn. We added extra cockles at a dollar each, and I must say that the cockles was the highlight as it very surprisingly fresh and decent in size. The laksa itself tasted flavorful and it's quite light. Not those heavy coconut cream kind of laksa. Overall, I'd come back again for it. But if you're in a rush then perhaps it may not be the best options."
-        },
-        {
-            "username": "Nexus Chief",
-            "rating": 4,
-            "comment": "This place need to queue for half an hour for a small bowl of laksa even after lunch hour. The taste is not bad, very home style made, traditional old cooking using charcoal fire and the cockles are fresh. But to wait over half hour really not for those who are busy. Surprisingly the next door curry puff is very nice and make up for this little portion of laksa that is hardly enough for a guy, ladies may like this small bowl instead."
-        },
-        {
-            "username": "Aloy N",
-            "rating": 4,
-            "comment": "Had to eat 2 bowls to satisfy my hunger as the portion was rather small for $4. The gravy wasn’t really to my liking, not thick enough, though still quite tasty overall. What really stood out were the cockles. Fresh, succulent, and definitely the highlight of the bowl! That said, if you’re not a fan of cockles and usually skip them in your laksa, I wouldn’t say it’s worth making a special trip just for this. Queue was short when I arrived around 10:30am, which was a plus. If you happen to be nearby, it’s worth a try."
-        },
-        {
-            "username": "Shirlyn Ee",
-            "rating": 2,
-            "comment": "Personally I don find their laksa nice at all. It's my first time trying it cos when u Google laksa, dis comes out as 4.2*. E gravy is rather thin n not lemak as Jangut or 328 laksa. At $4 a bowl sounds reasonable but do keep inind that it's a small bowl."
-        },
-        {
-            "username": "Kim Soon Chye",
-            "rating": 3,
-            "comment": "Taste is good but the portion is small for $4 per bowl. You need to pay additional $1 for extra cockles or fish cake. We started queuing at 9:30am but still need to wait for 25min."
-        },
-        {
-            "username": "Gregory Goh",
+            "username": "JP Sin",
             "rating": 5,
-            "comment": "I am happy to find this Laksa stall still operating. Many years since my last visit. Their Laksa has long history, you will find that traditional taste in 60s,70s. I was surprised that they still use charcoal to cook the laksa, that why it takes longer time to prepare one. Ipribably the slow cooking that make the special taste."
+            "comment": "Initially skeptical of the high google review but they definitely deserved it. Delicious food, fantastic service and clean environment. Keropok came with a ikan bilis sambal thats not too spicy and a little sweet. Must order the otak, sambal petai sotong and nonya assam fish. We devoured everything! Will be back again"
         },
         {
-            "username": "Jia Yi",
+            "username": "Michael Sim",
             "rating": 5,
-            "comment": "i remember eating this as a kid (when it was at its old outlet) and comparing every laksa i've had after that to this. revisiting it now that i've grown up, i think the standards have slightly declined (as many others have commented), but i still really enjoyed the dish. you'd love this too if you like cockles, which were big and fresh! was a little torn on whether to give this four or five stars, but decided to go with five since its still one of the best, if not the best laksa stall in singapore, despite its minor flaws"
+            "comment": "Nice restaurant with authentic nyonya cooking. Very tasty. Excellent service but price is on the high side. Portions are big. The lemon grass green apple juice is delicious. Overall, all the dishes are good. Parking is available at 1pm on a weekday. eWallet payment is accepted. I feel that the tidbits keropok shouldn't charge RM5. Maybe should be complimentary. The Prawn Curry is very delicious."
         },
         {
-            "username": "Jack Ang",
+            "username": "Hafiz Ahmad",
             "rating": 5,
-            "comment": "Dun think this stall need anymore review over taste. Still remain one of my top two laksa to go for. Have not been back for quite long time. Last I had it, it’s still $3. Now already raise to $4 One bowl not enough, so go for two 🤣"
+            "comment": "My wife and I enjoyed every bit of food here. Especially Ulam Bendi, Telur Dadar Cencalok and Rendang Ayam. The taste was amazing. The smallest size of dishes can be eaten for 2-3 people. The prices and the quantity and quality are worthwhile. Dinner was the most crowded 😬😬😬"
+        },
+        {
+            "username": "Gerard Chan",
+            "rating": 5,
+            "comment": "The best cili garam fish that I ever had,can’t find this kind of taste at anywhere else,the food is good,cendol also good,worth to try,Melaka One Better 😆😆😆"
+        },
+        {
+            "username": "Nurul Lulu",
+            "rating": 5,
+            "comment": "We went to atlantic at malim jaya as the queue at the HQ branch was fully packed. Lucky we stayed to our guts and drove to the malim jaya branch instead of passing out on it. The food was amazing! The food was rich with flavours, spices, rich tasting and authentic. Harmonious balance of deliciousness. We had: 1)ayam goreng nonya 2) petai and ikan bilis 3) pandan chicken 4) udang gerang asam 5) ayam buah keluak Though the dishes were very tasty but the ayam buah keluak stole the show for me. It was the best tasting ayam buah keluak i have ever had. YUMMY...."
+        },
+        {
+            "username": "F2069 Theva Tharshayinee",
+            "rating": 5,
+            "comment": "The food was absolutely delicious , every dish was packed with flavor and cooked to perfection. The ingredients tasted fresh. Overall, a great place for tasty food and a comfortable atmosphere. Highly recommended!"
+        },
+        {
+            "username": "Izyan",
+            "rating": 5,
+            "comment": "My first time trying out Atlantic Nyonya and didn’t regret it a bit. The food are all delicious especially the fish which taste super fresh! I can’t remember what was the dish name but it was like asam style? Anyway, the waitress is super friendly and helpful too. She went through the menu with us and suggested good ones which we agreed! Thank you so much and would definitely come again 🤗"
+        },
+        {
+            "username": "Hailey",
+            "rating": 5,
+            "comment": "Delicious Nonya cuisine, each dish is fragrant, savoury and the sauces all go really well with the pandan rice served. Their chilli is really yummy paired with the crackers. Will be back again."
         }
     ],
-    "average_rating": 4,
+    "average_rating": 5,
     "review_count": 8
 },
 {
