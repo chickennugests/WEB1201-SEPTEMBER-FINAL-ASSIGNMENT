@@ -1,281 +1,281 @@
-const restraunts =[
+const restraunts = [
     {
         "slug": "2013_seafood_restaurant_bukit_raja", // Its like a UUID
         "name": "2013 Seafood Restaurant - Bukit Raja", // Full name of restraunt
         "locale": "Bandar Bukit Raja", // (E.g. Bukit Bintang)
         "location": "Selangor", // (E.g. KL, Selangor)
         "price_range": "20-215+", // (E.g. RM1–20, 20-60, 60-115, 115-140, 140>)
-        "cuisine":["Chinese", "Seafood", "Mamak"],
-        "phone_number":" 012-974 2013",
+        "cuisine": ["Chinese", "Seafood", "Mamak"],
+        "phone_number": " 012-974 2013",
         "operation_hour": {
-            "monday":[
-                { "start": "1115", "end": "2230" }
-            ], 
-            "tuesday":[
+            "monday": [
                 { "start": "1115", "end": "2230" }
             ],
-            "wednesday":[
+            "tuesday": [
                 { "start": "1115", "end": "2230" }
             ],
-            "thursday":[
+            "wednesday": [
                 { "start": "1115", "end": "2230" }
             ],
-            "friday":[
+            "thursday": [
                 { "start": "1115", "end": "2230" }
             ],
-            "saturday":[
+            "friday": [
                 { "start": "1115", "end": "2230" }
             ],
-            "sunday":[
+            "saturday": [
+                { "start": "1115", "end": "2230" }
+            ],
+            "sunday": [
                 { "start": "1115", "end": "2230" }
             ],
         },
-        "image":"static/img/2013_seafood_restaurant_bukit_raj/main.jpg", // Main FOOTER image of Restraunt
-        "gallery":[ // Additional image of Restraunt
-            "static/img/2013_seafood_restaurant_bukit_raj/main.jpg",
-            "static/img/2013_seafood_restaurant_bukit_raj/gallery/1.jpg",
-            "static/img/2013_seafood_restaurant_bukit_raj/gallery/2.jpg",
-            "static/img/2013_seafood_restaurant_bukit_raj/gallery/3.jpg"
-            
+        "image": "static/img/2013_seafood_restaurant_bukit_raj/main.jpg", // Main FOOTER image of Restraunt
+        "gallery": [ // Additional image of Restraunt
+            "static/img/2013_seafood_restaurant_bukit_raja/main.jpg",
+            "static/img/2013_seafood_restaurant_bukit_raja/gallery/1.jpg",
+            "static/img/2013_seafood_restaurant_bukit_raja/gallery/2.jpg",
+            "static/img/2013_seafood_restaurant_bukit_raja/gallery/3.jpg"
+
         ],
         "reviews": [
-        {
-            "username": "Alicia Lee",
-            "rating": 5, 
-            "comment": "上菜很快 食物都不错吃 ." 
-        },
-        {
-            "username": "Cheng46",
-            "rating": 3,
-            "comment": "B第一次来这里吃晚餐印象非常深刻招牌冰糖醋里脊真的非常惊艳——外脆里嫩鲜嫩多汁。独特的卖相和绝佳的口味搭配绝对不容错过"
-        },
-        {
-            "username": "Faridah Binti Mohd",
-            "rating": 5,
-            "comment": "环境不错，服务也很好，食物也好吃，价格合理"
-        },
-        {
-            "username": "Jason Tan",
-            "rating": 5,
-            "comment": "一如既往的好吃，服务也很好，推荐给大家"
-        },
-        {
-            "username": "Siti Nurhaliza",
-            "rating": 4,
-            "comment": "食物新鲜美味，环境舒适，是个聚餐的好地方"
-        }
+            {
+                "username": "Alicia Lee",
+                "rating": 5,
+                "comment": "上菜很快 食物都不错吃 ."
+            },
+            {
+                "username": "Cheng46",
+                "rating": 3,
+                "comment": "B第一次来这里吃晚餐印象非常深刻招牌冰糖醋里脊真的非常惊艳——外脆里嫩鲜嫩多汁。独特的卖相和绝佳的口味搭配绝对不容错过"
+            },
+            {
+                "username": "Faridah Binti Mohd",
+                "rating": 5,
+                "comment": "环境不错，服务也很好，食物也好吃，价格合理"
+            },
+            {
+                "username": "Jason Tan",
+                "rating": 5,
+                "comment": "一如既往的好吃，服务也很好，推荐给大家"
+            },
+            {
+                "username": "Siti Nurhaliza",
+                "rating": 4,
+                "comment": "食物新鲜美味，环境舒适，是个聚餐的好地方"
+            }
 
-    ],
-    "average_rating": 4.9, 
-    "review_count": 5
+        ],
+        "average_rating": 4.9,
+        "review_count": 5
     },
-{
+    {
         "slug": "my_burgerlab-sunwayuni", // Its like a UUID
         "name": "My BurgerLab-Sunway Uni", // Full name of restraunt
         "locale": "Bandar Sunway", // (E.g. Bukit Bintang)
         "location": "Selangor", // (E.g. KL, Selangor)
         "price_range": "20-40", // (E.g. RM1–20, 20-60, 60-115, 115-140, 140>)
-        "cuisine":["Burger", "Western", "Halal"],
-        "phone_number":" 016-220 9361",
+        "cuisine": ["Burger", "Western", "Halal"],
+        "phone_number": " 016-220 9361",
         "operation_hour": {
-            "monday":[
-                { "start": "1315", "end": "2245" }
-            ], 
-            "tuesday":[
+            "monday": [
                 { "start": "1315", "end": "2245" }
             ],
-            "wednesday":[
+            "tuesday": [
                 { "start": "1315", "end": "2245" }
             ],
-            "thursday":[
+            "wednesday": [
                 { "start": "1315", "end": "2245" }
             ],
-            "friday":[
+            "thursday": [
                 { "start": "1315", "end": "2245" }
             ],
-            "saturday":[
+            "friday": [
                 { "start": "1315", "end": "2245" }
-            ],  
-            "sunday":[
+            ],
+            "saturday": [
+                { "start": "1315", "end": "2245" }
+            ],
+            "sunday": [
                 { "start": "1315", "end": "2245" }
             ],
         },
-        "image":"static/img/my_burgerlab-sunwayuni/main.jpg", // Main FOOTER image of Restraunt
-        "gallery":[ // Additional image of Restraunt
-            "static/img/my_burgerlab-sunwayuni/main.jpg",
-            "static/img/my_burgerlab-sunwayuni/gallery/1.jpg", 
-            "static/img/my_burgerlab-sunwayuni/gallery/2.jpg",
-            "static/img/my_burgerlab-sunwayuni/gallery/3.jpg"
+        "image": "static/img/my_burgerlab_sunwayuni/main.jpg", // Main FOOTER image of Restraunt
+        "gallery": [ // Additional image of Restraunt
+            "static/img/my_burgerlab_sunwayuni/main.jpg",
+            "static/img/my_burgerlab_sunwayuni/gallery/1.jpg",
+            "static/img/my_burgerlab_sunwayuni/gallery/2.jpg",
+            "static/img/my_burgerlab_sunwayuni/gallery/3.jpg"
         ],
         "reviews": [
-        {
-            "username": "PT",
-            "rating": 5, 
-            "comment": "Great cook on the burger patties. Medium well, nice sear outside and pinkish inside the way it should be ." 
-        },
-        {
-            "username": "Antoinette Emmanuel",
-            "rating": 5,
-            "comment": "This was our first time at myBurgerLab. We were welcomed warmly by the crew! We asked for recommendations, we went with them and we were not disappointed"
-        },
-        {
-            "username": "紀ケネス",
-            "rating": 2,
-            "comment": "Used to visit this place before covid and always highly regarded their burgers. Ordered chuck norris and ayam kau hijau this tim"
-        },
-        {
-            "username": "Ignatius K",
-            "rating": 5,
-            "comment": "Ah, myBurgerLab  where burger dreams are sandwiched between inky black buns and juicy, unapologetically pink patties"
-        },
-        {
-            "username": "daniel kiruben",
-            "rating": 3,
-            "comment": "30 rm for this burger. Patties are very thin. Bun very thick and not so juicy. They’ll put a lot of big sized mushroom inside to make the burger look very thick but it’s actually air. Won’t go again but worth a try if you’re around the area"
-        }
+            {
+                "username": "PT",
+                "rating": 5,
+                "comment": "Great cook on the burger patties. Medium well, nice sear outside and pinkish inside the way it should be ."
+            },
+            {
+                "username": "Antoinette Emmanuel",
+                "rating": 5,
+                "comment": "This was our first time at myBurgerLab. We were welcomed warmly by the crew! We asked for recommendations, we went with them and we were not disappointed"
+            },
+            {
+                "username": "紀ケネス",
+                "rating": 2,
+                "comment": "Used to visit this place before covid and always highly regarded their burgers. Ordered chuck norris and ayam kau hijau this tim"
+            },
+            {
+                "username": "Ignatius K",
+                "rating": 5,
+                "comment": "Ah, myBurgerLab  where burger dreams are sandwiched between inky black buns and juicy, unapologetically pink patties"
+            },
+            {
+                "username": "daniel kiruben",
+                "rating": 3,
+                "comment": "30 rm for this burger. Patties are very thin. Bun very thick and not so juicy. They’ll put a lot of big sized mushroom inside to make the burger look very thick but it’s actually air. Won’t go again but worth a try if you’re around the area"
+            }
 
-    ],
-    "average_rating": 4.4, 
-    "review_count": 5
+        ],
+        "average_rating": 4.4,
+        "review_count": 5
     },
-{
+    {
         "slug": "ipoh_tuck_kee", // Its like a UUID
         "name": "Ipoh Tuck Kee", // Full name of restraunt
         "locale": "Taman Jubilee", // (E.g. Bukit Bintang)
         "location": "Perak", // (E.g. KL, Selangor)
         "price_range": "20-40", // (E.g. RM1–20, 20-60, 60-115, 115-140, 140>)
-        "cuisine":["Chinese", "Non-Halal"],
-        "phone_number":" -",
+        "cuisine": ["Chinese", "Non-Halal"],
+        "phone_number": " -",
         "operation_hour": {
-            "monday":[
-                { "start": "1115", "end": "2130" }
-            ], 
-            "tuesday":[
+            "monday": [
                 { "start": "1115", "end": "2130" }
             ],
-            "wednesday":[
+            "tuesday": [
                 { "start": "1115", "end": "2130" }
             ],
-            "thursday":[
+            "wednesday": [
                 { "start": "1115", "end": "2130" }
             ],
-            "friday":[
+            "thursday": [
                 { "start": "1115", "end": "2130" }
             ],
-            "saturday":[
+            "friday": [
                 { "start": "1115", "end": "2130" }
             ],
-            "sunday":[
+            "saturday": [
+                { "start": "1115", "end": "2130" }
+            ],
+            "sunday": [
                 { "start": "1115", "end": "2130" }
             ],
         },
-        "image":"static/img/ipoh_tuck_kee/main.jpg", // Main FOOTER image of Restraunt
-        "gallery":[ // Additional image of Restraunt
+        "image": "static/img/ipoh_tuck_kee/main.jpg", // Main FOOTER image of Restraunt
+        "gallery": [ // Additional image of Restraunt
             "static/img/ipoh_tuck_kee/main.jpg",
-            "static/img/ipoh_tuck_kee/gallery/1.jpg", 
+            "static/img/ipoh_tuck_kee/gallery/1.jpg",
             "static/img/ipoh_tuck_kee/gallery/2.jpg",
             "static/img/ipoh_tuck_kee/gallery/3.jpg"
         ],
         "reviews": [
-        {
-            "username": "PT",
-            "rating": 5, 
-            "comment": "Great cook on the burger patties. Medium well, nice sear outside and pinkish inside the way it should be ." 
-        },
-        {
-            "username": "Antoinette Emmanuel",
-            "rating": 5,
-            "comment": "This was our first time at myBurgerLab. We were welcomed warmly by the crew! We asked for recommendations, we went with them and we were not disappointed"
-        },
-        {
-            "username": "紀ケネス",
-            "rating": 2,
-            "comment": "Used to visit this place before covid and always highly regarded their burgers. Ordered chuck norris and ayam kau hijau this tim"
-        },
-        {
-            "username": "Ignatius K",
-            "rating": 5,
-            "comment": "Ah, myBurgerLab  where burger dreams are sandwiched between inky black buns and juicy, unapologetically pink patties"
-        },
-        {
-            "username": "daniel kiruben",
-            "rating": 3,
-            "comment": "30 rm for this burger. Patties are very thin. Bun very thick and not so juicy. They’ll put a lot of big sized mushroom inside to make the burger look very thick but it’s actually air. Won’t go again but worth a try if you’re around the area"
-        }
+            {
+                "username": "PT",
+                "rating": 5,
+                "comment": "Great cook on the burger patties. Medium well, nice sear outside and pinkish inside the way it should be ."
+            },
+            {
+                "username": "Antoinette Emmanuel",
+                "rating": 5,
+                "comment": "This was our first time at myBurgerLab. We were welcomed warmly by the crew! We asked for recommendations, we went with them and we were not disappointed"
+            },
+            {
+                "username": "紀ケネス",
+                "rating": 2,
+                "comment": "Used to visit this place before covid and always highly regarded their burgers. Ordered chuck norris and ayam kau hijau this tim"
+            },
+            {
+                "username": "Ignatius K",
+                "rating": 5,
+                "comment": "Ah, myBurgerLab  where burger dreams are sandwiched between inky black buns and juicy, unapologetically pink patties"
+            },
+            {
+                "username": "daniel kiruben",
+                "rating": 3,
+                "comment": "30 rm for this burger. Patties are very thin. Bun very thick and not so juicy. They’ll put a lot of big sized mushroom inside to make the burger look very thick but it’s actually air. Won’t go again but worth a try if you’re around the area"
+            }
 
-    ],
-    "average_rating": 3.8, 
-    "review_count": 5
+        ],
+        "average_rating": 3.8,
+        "review_count": 5
     },
-{
-    "slug": "wheelers_penang", 
-    "name": "WHEELER'S CAFE & BAR", 
-    "locale": "George Town", 
-    "location": "Penang", 
-    "price_range": "20-60", 
-    "cuisine":["Western", "Fusion", "Coffee"],
-    "phone_number":"019-524 7703",
-    "operation_hour": {
-        "monday":[
-            { "start": "1115", "end": "1515" }
+    {
+        "slug": "wheelers_penang",
+        "name": "WHEELER'S CAFE & BAR",
+        "locale": "George Town",
+        "location": "Penang",
+        "price_range": "20-60",
+        "cuisine": ["Western", "Fusion", "Coffee"],
+        "phone_number": "019-524 7703",
+        "operation_hour": {
+            "monday": [
+                { "start": "1115", "end": "1515" }
+            ],
+            "tuesday": [
+                { "start": "1115", "end": "1515" }
+            ],
+            "wednesday": [
+                { "start": "1115", "end": "1515" }
+            ],
+            "thursday": [
+                { "start": "1115", "end": "1515" }
+            ],
+            "friday": [
+                { "start": "1115", "end": "1515" }
+            ],
+            "saturday": [
+                { "start": "1115", "end": "1515" }
+            ],
+            "sunday": [
+                { "start": "1115", "end": "1515" }
+            ]
+        },
+        "image": "static/img/wheelers_penang/main.jpg",
+        "gallery": [
+            "static/img/wheelers_penang/main.jpg",
+            "static/img/wheelers_penang/gallery/1.jpg",
+            "static/img/wheelers_penang/gallery/2.jpg",
+            "static/img/wheelers_penang/gallery/3.jpg"
         ],
-        "tuesday":[
-            { "start": "1115", "end": "1515" }
+        "reviews": [
+            {
+                "username": "Karine_99",
+                "rating": 5,
+                "comment": "The carbonara with truffle oil is really good! Also ordered the charcoal Hawaiian pizza, thin crust and very satisfying. A cafe I would definitely revisit."
+            },
+            {
+                "username": "Williams Yee",
+                "rating": 4,
+                "comment": "Love the environment and the vibe here. The grapefruit cold brew is surprisingly interesting and refreshing."
+            },
+            {
+                "username": "SmartDory",
+                "rating": 5,
+                "comment": "You have to try the Espresso Chicken! It sounds weird to put coffee sauce on chicken, but it is creamy, bittersweet, and totally works. My favorite dish here."
+            },
+            {
+                "username": "Bernie Chin",
+                "rating": 4,
+                "comment": "Very big portions. If you are not a big eater, it is advisable to share. The flat white isn't great, but the cold brew is above average."
+            },
+            {
+                "username": "Yong Chieh",
+                "rating": 4,
+                "comment": "Located at Love Lane with a parking lot next door (RM5 per entry). Prices are reasonable for the standard, and the pasta tastes good."
+            }
         ],
-        "wednesday":[
-            { "start": "1115", "end": "1515" }
-        ],
-        "thursday":[
-            { "start": "1115", "end": "1515" }
-        ],
-        "friday":[
-            { "start": "1115", "end": "1515" }
-        ],
-        "saturday":[
-            { "start": "1115", "end": "1515" }
-        ],
-        "sunday":[
-            { "start": "1115", "end": "1515" }
-        ]
+        "average_rating": 4.4,
+        "review_count": 5
     },
-    "image":"static/img/wheelers_penang/main.jpg", 
-    "gallery":[ 
-        "static/img/wheelers_penang/main.jpg",
-        "static/img/wheelers_penang/gallery/1.jpg",
-        "static/img/wheelers_penang/gallery/2.jpg",
-        "static/img/wheelers_penang/gallery/3.jpg"
-    ],
-    "reviews": [
-        {
-            "username": "Karine_99",
-            "rating": 5, 
-            "comment": "The carbonara with truffle oil is really good! Also ordered the charcoal Hawaiian pizza, thin crust and very satisfying. A cafe I would definitely revisit."
-        },
-        {
-            "username": "Williams Yee",
-            "rating": 4,
-            "comment": "Love the environment and the vibe here. The grapefruit cold brew is surprisingly interesting and refreshing."
-        },
-        {
-            "username": "SmartDory",
-            "rating": 5,
-            "comment": "You have to try the Espresso Chicken! It sounds weird to put coffee sauce on chicken, but it is creamy, bittersweet, and totally works. My favorite dish here."
-        },
-        {
-            "username": "Bernie Chin",
-            "rating": 4,
-            "comment": "Very big portions. If you are not a big eater, it is advisable to share. The flat white isn't great, but the cold brew is above average."
-        },
-        {
-            "username": "Yong Chieh",
-            "rating": 4,
-            "comment": "Located at Love Lane with a parking lot next door (RM5 per entry). Prices are reasonable for the standard, and the pasta tastes good."
-        }
-    ],
-    "average_rating": 4.4, 
-    "review_count": 5
-},
-{
+    {
         "slug": "heun_kee_claypot_chicken_rice",
         "name": "Heun Kee Claypot Chicken Rice (Pudu)",
         "locale": "Pudu",
@@ -284,27 +284,27 @@ const restraunts =[
         "cuisine": ["Malaysian", "Chinese", "Non-Halal"],
         "phone_number": "+6018-398 6678",
         "operation_hour": {
-             "monday":[
-            { "start": "1115", "end": "2115" }
-        ],
-        "tuesday":[
-            { "start": "1115", "end": "2115" }
-        ],
-        "wednesday":[
-            { "start": "1115", "end": "2115" }
-        ],
-        "thursday":[
-            { "start": "1115", "end": "2115" }
-        ],
-        "friday":[
-            { "start": "1115", "end": "2115" }
-        ],
-        "saturday":[
-            { "start": "1115", "end": "2115" }
-        ],
-        "sunday":[
-            { "start": "1115", "end": "2115" }
-        ]
+            "monday": [
+                { "start": "1115", "end": "2115" }
+            ],
+            "tuesday": [
+                { "start": "1115", "end": "2115" }
+            ],
+            "wednesday": [
+                { "start": "1115", "end": "2115" }
+            ],
+            "thursday": [
+                { "start": "1115", "end": "2115" }
+            ],
+            "friday": [
+                { "start": "1115", "end": "2115" }
+            ],
+            "saturday": [
+                { "start": "1115", "end": "2115" }
+            ],
+            "sunday": [
+                { "start": "1115", "end": "2115" }
+            ]
         },
         "image": "static/img/heun_kee_claypot_chicken_rice/main.jpg",
         "gallery": [
@@ -342,27 +342,27 @@ const restraunts =[
         "cuisine": ["Cafe", "Coffee Roastery", "Western"],
         "phone_number": "03-2282 1192",
         "operation_hour": {
-             "monday":[
-            { "start": "0730", "end": "1500" }
-        ],
-        "tuesday":[
-            { "start": "0730", "end": "1500" }
-        ],
-        "wednesday":[
-            { "start": "0730", "end": "1500" }
-        ],
-        "thursday":[
-            { "start": "0730", "end": "1500" }
-        ],
-        "friday":[
-            { "start": "0730", "end": "1500" }
-        ],
-        "saturday":[
-            { "start": "0730", "end": "1500" }
-        ],
-        "sunday":[
-            { "start": "0730", "end": "1500" }
-        ]
+            "monday": [
+                { "start": "0730", "end": "1500" }
+            ],
+            "tuesday": [
+                { "start": "0730", "end": "1500" }
+            ],
+            "wednesday": [
+                { "start": "0730", "end": "1500" }
+            ],
+            "thursday": [
+                { "start": "0730", "end": "1500" }
+            ],
+            "friday": [
+                { "start": "0730", "end": "1500" }
+            ],
+            "saturday": [
+                { "start": "0730", "end": "1500" }
+            ],
+            "sunday": [
+                { "start": "0730", "end": "1500" }
+            ]
         },
         "image": "static/img/pulp_cafe_bangsar/main.jpg",
         "gallery": [
@@ -401,27 +401,27 @@ const restraunts =[
         "cuisine": ["Indian", "South Indian"],
         "phone_number": "03-2287 8445",
         "operation_hour": {
-            "monday":[
-            { "start": "1000", "end": "2200" }
-        ],
-        "tuesday":[
-            { "start": "1000", "end": "2200" }
-        ],
-        "wednesday":[
-            { "start": "1000", "end": "2200" }
-        ],
-        "thursday":[
-            { "start": "1000", "end": "2200" }
-        ],
-        "friday":[
-            { "start": "1000", "end": "2200" }
-        ],
-        "saturday":[
-            { "start": "1000", "end": "2200" }
-        ],
-        "sunday":[
-            { "start": "1000", "end": "2200" }
-        ]
+            "monday": [
+                { "start": "1000", "end": "2200" }
+            ],
+            "tuesday": [
+                { "start": "1000", "end": "2200" }
+            ],
+            "wednesday": [
+                { "start": "1000", "end": "2200" }
+            ],
+            "thursday": [
+                { "start": "1000", "end": "2200" }
+            ],
+            "friday": [
+                { "start": "1000", "end": "2200" }
+            ],
+            "saturday": [
+                { "start": "1000", "end": "2200" }
+            ],
+            "sunday": [
+                { "start": "1000", "end": "2200" }
+            ]
         },
         "image": "static/img/sri_nirwana_maju/main.jpg",
         "gallery": [
@@ -474,27 +474,27 @@ const restraunts =[
         "cuisine": ["Indian", "North Indian"],
         "phone_number": "04-264 4596",
         "operation_hour": {
-            "monday":[
-            { "start": "0700", "end": "2330" }
-        ],
-        "tuesday":[
-            { "start": "0700", "end": "2330" }
-        ],
-        "wednesday":[
-            { "start": "0700", "end": "2330" }
-        ],
-        "thursday":[
-            { "start": "0700", "end": "2330" }
-        ],
-        "friday":[
-            { "start": "0700", "end": "2330" }
-        ],
-        "saturday":[
-            { "start": "0700", "end": "2330" }
-        ],
-        "sunday":[
-            { "start": "0700", "end": "2330" }
-        ]
+            "monday": [
+                { "start": "0700", "end": "2330" }
+            ],
+            "tuesday": [
+                { "start": "0700", "end": "2330" }
+            ],
+            "wednesday": [
+                { "start": "0700", "end": "2330" }
+            ],
+            "thursday": [
+                { "start": "0700", "end": "2330" }
+            ],
+            "friday": [
+                { "start": "0700", "end": "2330" }
+            ],
+            "saturday": [
+                { "start": "0700", "end": "2330" }
+            ],
+            "sunday": [
+                { "start": "0700", "end": "2330" }
+            ]
         },
         "image": "static/img/restoran_kapitan_penang/main.jpg",
         "gallery": [
@@ -544,30 +544,30 @@ const restraunts =[
         "locale": "Kampung Bahru, JB",
         "location": "Johor",
         "price_range": "60-100",
-        "cuisine": ["Indian",  "Fine Dining"],
+        "cuisine": ["Indian", "Fine Dining"],
         "phone_number": "07-223 9898",
         "operation_hour": {
-            "monday":[
-            { "start": "1100", "end": "2200" }
-        ],
-        "tuesday":[
-            { "start": "1100", "end": "2200" }
-        ],
-        "wednesday":[
-            { "start": "1100", "end": "2200" }
-        ],
-        "thursday":[
-            { "start": "1100", "end": "2200" }
-        ],
-        "friday":[
-            { "start": "1100", "end": "2200" }
-        ],
-        "saturday":[
-            { "start": "1100", "end": "2200" }
-        ],
-        "sunday":[
-            { "start": "1100", "end": "2200" }
-        ]
+            "monday": [
+                { "start": "1100", "end": "2200" }
+            ],
+            "tuesday": [
+                { "start": "1100", "end": "2200" }
+            ],
+            "wednesday": [
+                { "start": "1100", "end": "2200" }
+            ],
+            "thursday": [
+                { "start": "1100", "end": "2200" }
+            ],
+            "friday": [
+                { "start": "1100", "end": "2200" }
+            ],
+            "saturday": [
+                { "start": "1100", "end": "2200" }
+            ],
+            "sunday": [
+                { "start": "1100", "end": "2200" }
+            ]
         },
         "image": "static/img/chakra_restaurant_jb/main.jpg",
         "gallery": [
@@ -612,7 +612,7 @@ const restraunts =[
         "review_count": 6
     },
 
- {
+    {
         "slug": "miga_korean_bbq_penang",
         "name": "Miga Korean BBQ",
         "locale": "Jalan Tanjung Tokong",
@@ -621,27 +621,27 @@ const restraunts =[
         "cuisine": ["Korean", "BBQ", "Non-Halal"],
         "phone_number": "04-890 5511",
         "operation_hour": {
-             "monday":[
-            { "start": "1130", "end": "2200" }
-        ],
-        "tuesday":[
-            { "start": "1130", "end": "2230" }
-        ],
-        "wednesday":[
-            { "start": "1130", "end": "2230" }
-        ],
-        "thursday":[
-            { "start": "1130", "end": "2230" }
-        ],
-        "friday":[
-            { "start": "1130", "end": "2230" }
-        ],
-        "saturday":[
-            { "start": "1130", "end": "2230" }
-        ],
-        "sunday":[
-            { "start": "1130", "end": "2230" }
-        ]
+            "monday": [
+                { "start": "1130", "end": "2200" }
+            ],
+            "tuesday": [
+                { "start": "1130", "end": "2230" }
+            ],
+            "wednesday": [
+                { "start": "1130", "end": "2230" }
+            ],
+            "thursday": [
+                { "start": "1130", "end": "2230" }
+            ],
+            "friday": [
+                { "start": "1130", "end": "2230" }
+            ],
+            "saturday": [
+                { "start": "1130", "end": "2230" }
+            ],
+            "sunday": [
+                { "start": "1130", "end": "2230" }
+            ]
         },
         "image": "static/img/miga_korean_bbq_penang/main.jpg",
         "gallery": [
@@ -693,28 +693,28 @@ const restraunts =[
         "price_range": "20-60",
         "cuisine": ["Korean", "BBQ", "Non-Halal"],
         "phone_number": "07-331 5573",
-       "operation_hour": {
-             "monday":[
-            { "start": "1130", "end": "2200" }
-        ],
-        "tuesday":[
-            { "start": "1130", "end": "2230" }
-        ],
-        "wednesday":[
-            { "start": "1130", "end": "2230" }
-        ],
-        "thursday":[
-            { "start": "1130", "end": "2230" }
-        ],
-        "friday":[
-            { "start": "1130", "end": "2230" }
-        ],
-        "saturday":[
-            { "start": "1130", "end": "2230" }
-        ],
-        "sunday":[
-            { "start": "1130", "end": "2230" }
-        ]
+        "operation_hour": {
+            "monday": [
+                { "start": "1130", "end": "2200" }
+            ],
+            "tuesday": [
+                { "start": "1130", "end": "2230" }
+            ],
+            "wednesday": [
+                { "start": "1130", "end": "2230" }
+            ],
+            "thursday": [
+                { "start": "1130", "end": "2230" }
+            ],
+            "friday": [
+                { "start": "1130", "end": "2230" }
+            ],
+            "saturday": [
+                { "start": "1130", "end": "2230" }
+            ],
+            "sunday": [
+                { "start": "1130", "end": "2230" }
+            ]
         },
         "image": "static/img/nam_moon_korean_bbq_jb/main.jpg",
         "gallery": [
@@ -758,7 +758,7 @@ const restraunts =[
         "average_rating": 44,
         "review_count": 6
     },
-{
+    {
         "slug": "kneading_peace_cafe_melaka",
         "name": "Kneading Peace Cafe",
         "locale": "Kampung Dua",
@@ -766,35 +766,35 @@ const restraunts =[
         "price_range": "20-50",
         "cuisine": ["Vegan", "Western", "Bakery"],
         "phone_number": "+6017-223 5339",
-       "operation_hour": {
-             "monday":[
-            { "start": "0900", "end": "1700" }
-        ],
-        "tuesday":[
-            { "start": "0900", "end": "1700" }
-        ],
-        "wednesday":[
-            { "start": "0900", "end": "1700" }
-        ],
-        "thursday":[
-            { "start": "0900", "end": "1700" }
-        ],
-        "friday":[
-            { "start": "0900", "end": "1700" }
-        ],
-        "saturday":[
-            { "start": "0900", "end": "1700" }
-        ],
-        "sunday":[
-            { "start": "0900", "end": "1700" }
-        ]
+        "operation_hour": {
+            "monday": [
+                { "start": "0900", "end": "1700" }
+            ],
+            "tuesday": [
+                { "start": "0900", "end": "1700" }
+            ],
+            "wednesday": [
+                { "start": "0900", "end": "1700" }
+            ],
+            "thursday": [
+                { "start": "0900", "end": "1700" }
+            ],
+            "friday": [
+                { "start": "0900", "end": "1700" }
+            ],
+            "saturday": [
+                { "start": "0900", "end": "1700" }
+            ],
+            "sunday": [
+                { "start": "0900", "end": "1700" }
+            ]
         },
-        "image": "static/img/kneading_peace_melaka/main.jpg",
+        "image": "static/img/kneading_peace_cafe_melaka/main.jpg",
         "gallery": [
-            "static/img/kneading_peace_melaka/main.jpg",
-            "static/img/kneading_peace_melaka/gallery/1.jpg",
-            "static/img/kneading_peace_melaka/gallery/2.jpg",
-            "static/img/kneading_peace_melaka/gallery/3.jpg"
+            "static/img/kneading_peace_cafe_melaka/main.jpg",
+            "static/img/kneading_peace_cafe_melaka/gallery/1.jpg",
+            "static/img/kneading_peace_cafe_melaka/gallery/2.jpg",
+            "static/img/kneading_peace_cafe_melaka/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -839,35 +839,35 @@ const restraunts =[
         "price_range": "15-35",
         "cuisine": ["Vegetarian", "Vegan", "Chinese", "Malaysian"],
         "phone_number": "+6016-832 9993",
-       "operation_hour": {
-             "monday":[
-            { "start": "1000", "end": "2200" }
-        ],
-        "tuesday":[
-            { "start": "1000", "end": "2200" }
-        ],
-        "wednesday":[
-            { "start": "1000", "end": "2200" }
-        ],
-        "thursday":[
-            { "start": "1000", "end": "2200" }
-        ],
-        "friday":[
-            { "start": "1000", "end": "2200" }
-        ],
-        "saturday":[
-            { "start": "1000", "end": "2200" }
-        ],
-        "sunday":[
-            { "start": "1000", "end": "2200" }
-        ]
+        "operation_hour": {
+            "monday": [
+                { "start": "1000", "end": "2200" }
+            ],
+            "tuesday": [
+                { "start": "1000", "end": "2200" }
+            ],
+            "wednesday": [
+                { "start": "1000", "end": "2200" }
+            ],
+            "thursday": [
+                { "start": "1000", "end": "2200" }
+            ],
+            "friday": [
+                { "start": "1000", "end": "2200" }
+            ],
+            "saturday": [
+                { "start": "1000", "end": "2200" }
+            ],
+            "sunday": [
+                { "start": "1000", "end": "2200" }
+            ]
         },
-        "image": "static/img/living_seed_kk/main.jpg",
+        "image": "static/img/living_seed_vegetarian_kk/main.jpg",
         "gallery": [
-            "static/img/living_seed_kk/main.jpg",
-            "static/img/living_seed_kk/gallery/1.jpg",
-            "static/img/living_seed_kk/gallery/2.jpg",
-            "static/img/living_seed_kk/gallery/3.jpg"
+            "static/img/living_seed_vegetarian_kk/main.jpg",
+            "static/img/living_seed_vegetarian_kk/gallery/1.jpg",
+            "static/img/living_seed_vegetarian_kk/gallery/2.jpg",
+            "static/img/living_seed_vegetarian_kk/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -910,31 +910,31 @@ const restraunts =[
         "locale": "Taman Kota Laksamana",
         "location": "Melaka",
         "price_range": "20-60",
-        "cuisine": ["Italian",  "Halal"],
+        "cuisine": ["Italian", "Halal"],
         "phone_number": "06-281 9900",
         "operation_hour": {
-             "monday":[
-            { "start": "1200", "end": "2200" }
-        ],
-        "tuesday":[
-            { "start": "1200", "end": "2200" }
-        ],
-        "wednesday":[
-            { "start": "1200", "end": "2200" }
-        ],
-        "thursday":[
-            { "start": "1200", "end": "2200" }
-        ],
-        "friday":[
-            { "start": "1200", "end": "2200" }
-        ],
-        "saturday":[
-            { "start": "1200", "end": "2200" }
-        ],
-        "sunday":[
-            { "start": "1200", "end": "2200" }
-        
-         ]
+            "monday": [
+                { "start": "1200", "end": "2200" }
+            ],
+            "tuesday": [
+                { "start": "1200", "end": "2200" }
+            ],
+            "wednesday": [
+                { "start": "1200", "end": "2200" }
+            ],
+            "thursday": [
+                { "start": "1200", "end": "2200" }
+            ],
+            "friday": [
+                { "start": "1200", "end": "2200" }
+            ],
+            "saturday": [
+                { "start": "1200", "end": "2200" }
+            ],
+            "sunday": [
+                { "start": "1200", "end": "2200" }
+
+            ]
         },
         "image": "static/img/al_dente_melaka/main.jpg",
         "gallery": [
@@ -986,35 +986,35 @@ const restraunts =[
         "price_range": "20-50",
         "cuisine": ["Turkish", "Persian", "Halal"],
         "phone_number": "011-1114 0030",
-       "operation_hour": {
-             "monday":[
-            { "start": "1100", "end": "0000" }
-        ],
-        "tuesday":[
-            { "start": "1100", "end": "0000" }
-        ],
-        "wednesday":[
-            { "start": "1100", "end": "0000" }
-        ],
-        "thursday":[
-            { "start": "1100", "end": "0000" }
-        ],
-        "friday":[
-            { "start": "1100", "end": "0000" }
-        ],
-        "saturday":[
-            { "start": "1100", "end": "0000" }
-        ],
-        "sunday":[
-            { "start": "1100", "end": "0000" }
-        ]
+        "operation_hour": {
+            "monday": [
+                { "start": "1100", "end": "0000" }
+            ],
+            "tuesday": [
+                { "start": "1100", "end": "0000" }
+            ],
+            "wednesday": [
+                { "start": "1100", "end": "0000" }
+            ],
+            "thursday": [
+                { "start": "1100", "end": "0000" }
+            ],
+            "friday": [
+                { "start": "1100", "end": "0000" }
+            ],
+            "saturday": [
+                { "start": "1100", "end": "0000" }
+            ],
+            "sunday": [
+                { "start": "1100", "end": "0000" }
+            ]
         },
-        "image": "static/img/caspian_restauran/main.jpg",
+        "image": "static/img/hadramout_paradise_restaurant/main.jpg",
         "gallery": [
-            "static/img/caspian_restauran/main.jpg",
-            "static/img/caspian_restauran/gallery/1.jpg",
-            "static/img/caspian_restauran/gallery/2.jpg",
-            "static/img/caspian_restauran/gallery/3.jpg"
+            "static/img/hadramout_paradise_restaurant/main.jpg",
+            "static/img/hadramout_paradise_restaurant/gallery/1.jpg",
+            "static/img/hadramout_paradise_restaurant/gallery/2.jpg",
+            "static/img/hadramout_paradise_restaurant/gallery/3.jpg"
         ],
         "reviews": [
             {
