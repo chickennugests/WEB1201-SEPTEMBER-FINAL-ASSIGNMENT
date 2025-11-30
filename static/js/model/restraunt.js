@@ -3098,8 +3098,7 @@ const restraunts = [
     "average_rating": 4.8,
     "review_count": 6
 },
-// TODO: Fix, Singapore?????
-/* {
+{
     "slug": "sungei_road_laksa",
     "name": "Sungei Road Laksa",
     "locale": "Jalan Berseh",
@@ -3208,7 +3207,6 @@ const restraunts = [
     "average_rating": 4,
     "review_count": 8
 }, 
-*/
 {
     "slug": "al-kawthar_restaurant_kuantan",
     "name": "Al-Kawthar Restaurant Kuantan",
@@ -3607,12 +3605,12 @@ const restraunts = [
             { "start": "1115", "end": "2115" }
         ]
         },
-        "image": "static/img/heun_kee/main.jpg",
+        "image": "static/img/heun_kee_claypot_chicken_rice/main.jpg",
         "gallery": [
-            "static/img/heun_kee/main.jpg",
-            "static/img/heun_kee/gallery/1.jpg",
-            "static/img/heun_kee/gallery/2.jpg",
-            "static/img/heun_kee/gallery/3.jpg"
+            "static/img/heun_kee_claypot_chicken_rice/main.jpg",
+            "static/img/heun_kee_claypot_chicken_rice/gallery/1.jpg",
+            "static/img/heun_kee_claypot_chicken_rice/gallery/2.jpg",
+            "static/img/heun_kee_claypot_chicken_rice/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -3665,12 +3663,12 @@ const restraunts = [
             { "start": "0730", "end": "1500" }
         ]
         },
-        "image": "static/img/pulp_cafe/main.jpg",
+        "image": "static/img/pulp_cafe_bangsar/main.jpg",
         "gallery": [
-            "static/img/pulp_cafe/main.jpg",
-            "static/img/pulp_cafe/gallery/1.jpg",
-            "static/img/pulp_cafe/gallery/2.jpg",
-            "static/img/pulp_cafe/gallery/3.jpg"
+            "static/img/pulp_cafe_bangsar/main.jpg",
+            "static/img/pulp_cafe_bangsar/gallery/1.jpg",
+            "static/img/pulp_cafe_bangsar/gallery/2.jpg",
+            "static/img/pulp_cafe_bangsar/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -3797,12 +3795,12 @@ const restraunts = [
             { "start": "0700", "end": "2330" }
         ]
         },
-        "image": "static/img/restoran_kapitan/main.jpg",
+        "image": "static/img/restoran_kapitan_penang/main.jpg",
         "gallery": [
-            "static/img/restoran_kapitan/main.jpg",
-            "static/img/restoran_kapitan/gallery/1.jpg",
-            "static/img/restoran_kapitan/gallery/2.jpg",
-            "static/img/restoran_kapitan/gallery/3.jpg"
+            "static/img/restoran_kapitan_penang/main.jpg",
+            "static/img/restoran_kapitan_penang/gallery/1.jpg",
+            "static/img/restoran_kapitan_penang/gallery/2.jpg",
+            "static/img/restoran_kapitan_penang/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -3870,12 +3868,12 @@ const restraunts = [
             { "start": "1100", "end": "2200" }
         ]
         },
-        "image": "static/img/chakra_restaurant/main.jpg",
+        "image": "static/img/chakra_restaurant_jb/main.jpg",
         "gallery": [
-            "static/img/chakra_restaurant/main.jpg",
-            "static/img/chakra_restaurant/gallery/1.jpg",
-            "static/img/chakra_restaurant/gallery/2.jpg",
-            "static/img/chakra_restaurant/gallery/3.jpg"
+            "static/img/chakra_restaurant_jb/main.jpg",
+            "static/img/chakra_restaurant_jb/gallery/1.jpg",
+            "static/img/chakra_restaurant_jb/gallery/2.jpg",
+            "static/img/chakra_restaurant_jb/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -3944,12 +3942,12 @@ const restraunts = [
             { "start": "1130", "end": "2230" }
         ]
         },
-        "image": "static/img/miga_korean_bbq/main.jpg",
+        "image": "static/img/miga_korean_bbq_penang/main.jpg",
         "gallery": [
-            "static/img/miga_korean_bbq/main.jpg",
-            "static/img/miga_korean_bbq/gallery/1.jpg",
-            "static/img/miga_korean_bbq/gallery/2.jpg",
-            "static/img/miga_korean_bbq/gallery/3.jpg"
+            "static/img/miga_korean_bbq_penang/main.jpg",
+            "static/img/miga_korean_bbq_penang/gallery/1.jpg",
+            "static/img/miga_korean_bbq_penang/gallery/2.jpg",
+            "static/img/miga_korean_bbq_penang/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -4017,12 +4015,12 @@ const restraunts = [
             { "start": "1130", "end": "2230" }
         ]
         },
-        "image": "static/img/nam_moon_korean_bbq/main.jpg",
+        "image": "static/img/nam_moon_korean_bbq_jb/main.jpg",
         "gallery": [
-            "static/img/nam_moon_korean_bbq/main.jpg",
-            "static/img/nam_moon_korean_bbq/gallery/1.jpg",
-            "static/img/nam_moon_korean_bbq/gallery/2.jpg",
-            "static/img/nam_moon_korean_bbq/gallery/3.jpg"
+            "static/img/nam_moon_korean_bbq_jb/main.jpg",
+            "static/img/nam_moon_korean_bbq_jb/gallery/1.jpg",
+            "static/img/nam_moon_korean_bbq_jb/gallery/2.jpg",
+            "static/img/nam_moon_korean_bbq_jb/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -4090,12 +4088,12 @@ const restraunts = [
             { "start": "0900", "end": "1700" }
         ]
         },
-        "image": "static/img/kneading_peace/main.jpg",
+        "image": "static/img/kneading_peace_melaka/main.jpg",
         "gallery": [
-            "static/img/kneading_peace/main.jpg",
-            "static/img/kneading_peace/gallery/1.jpg",
-            "static/img/kneading_peace/gallery/2.jpg",
-            "static/img/kneading_peace/gallery/3.jpg"
+            "static/img/kneading_peace_melaka/main.jpg",
+            "static/img/kneading_peace_melaka/gallery/1.jpg",
+            "static/img/kneading_peace_melaka/gallery/2.jpg",
+            "static/img/kneading_peace_melaka/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -4163,12 +4161,12 @@ const restraunts = [
             { "start": "1000", "end": "2200" }
         ]
         },
-        "image": "static/img/living_seed/main.jpg",
+        "image": "static/img/living_seed_kk/main.jpg",
         "gallery": [
-            "static/img/living_seed/main.jpg",
-            "static/img/living_seed/gallery/1.jpg",
-            "static/img/living_seed/gallery/2.jpg",
-            "static/img/living_seed/gallery/3.jpg"
+            "static/img/living_seed_kk/main.jpg",
+            "static/img/living_seed_kk/gallery/1.jpg",
+            "static/img/living_seed_kk/gallery/2.jpg",
+            "static/img/living_seed_kk/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -4237,12 +4235,12 @@ const restraunts = [
         
          ]
         },
-        "image": "static/img/al_dente_turkish/main.jpg",
+        "image": "static/img/al_dente_melaka/main.jpg",
         "gallery": [
-            "static/img/al_dente_turkish/main.jpg",
-            "static/img/al_dente_turkish/gallery/1.jpg",
-            "static/img/al_dente_turkish/gallery/2.jpg",
-            "static/img/al_dente_turkish/gallery/3.jpg"
+            "static/img/al_dente_melaka/main.jpg",
+            "static/img/al_dente_melaka/gallery/1.jpg",
+            "static/img/al_dente_melaka/gallery/2.jpg",
+            "static/img/al_dente_melaka/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -4310,12 +4308,12 @@ const restraunts = [
             { "start": "1100", "end": "0000" }
         ]
         },
-        "image": "static/img/caspian_turkish/main.jpg",
+        "image": "static/img/caspian_restauran/main.jpg",
         "gallery": [
-            "static/img/caspian_turkish/main.jpg",
-            "static/img/caspian_turkish/gallery/1.jpg",
-            "static/img/caspian_turkish/gallery/2.jpg",
-            "static/img/caspian_turkish/gallery/3.jpg"
+            "static/img/caspian_restauran/main.jpg",
+            "static/img/caspian_restauran/gallery/1.jpg",
+            "static/img/caspian_restauran/gallery/2.jpg",
+            "static/img/caspian_restauran/gallery/3.jpg"
         ],
         "reviews": [
             {
