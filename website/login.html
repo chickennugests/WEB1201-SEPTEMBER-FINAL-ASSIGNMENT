@@ -237,7 +237,7 @@
       if (user) {
         alert(`Welcome back, ${user.name}!`);
         //this command can bring back to home page after successfully login
-        //window.location.href = "index.html"
+        window.location.href = "index.html"
 
         // Save logged-in user (so we remember after refresh)
         localStorage.setItem("loggedInUser", JSON.stringify(user));
