@@ -4352,3 +4352,156 @@ const restraunts = [
         "review_count": 6
     }
 ]
+
+
+
+// These const are for the buttons
+const listElement = document.getElementById('restaurant-list');
+const locationFilter = document.getElementById('location-filter');
+const priceFilter = document.getElementById('price-filter');
+const cuisineFilter = document.getElementById('cuisine-filter');
+const applyButton = document.getElementById('apply-button');
+
+function populateFilters() {
+    // 1. Filter out null, undefined, and whitespace-only location strings
+    const locations = [...new Set(restraunts
+        .map(r => r.location)
+        .filter(loc => loc && String(loc).trim() !== '')
+    )].sort();
+
+    // 2. Filter out null, undefined, and whitespace-only price range strings
+    const prices = [...new Set(restraunts
+        .map(r => r.price_range)
+        .filter(price => price && String(price).trim() !== '')
+    )].sort();
+
+    // 3. Filter out null, undefined, and whitespace-only cuisine strings 
+    //    (both the cuisine array itself and the individual entries)
+    const cuisines = [...new Set(restraunts
+        .flatMap(r => r.cuisine)
+        .filter(cuisine => cuisine && String(cuisine).trim() !== '')
+    )].sort();
+
+    const addOption = (select, value) => {
+        const option = document.createElement('option');
+        option.value = value;
+        option.textContent = value;
+        select.appendChild(option);
+    };
+
+    [locationFilter, priceFilter, cuisineFilter].forEach(select => {
+        select.innerHTML = '';
+        const allOption = document.createElement('option');
+        allOption.value = '';
+        allOption.textContent = 'All';
+        select.appendChild(allOption);
+    });
+
+    locations.forEach(loc => addOption(locationFilter, loc));
+    prices.forEach(price => addOption(priceFilter, price));
+    cuisines.forEach(cuisine => addOption(cuisineFilter, cuisine));
+}
+
+/**
+ * Reads URL parameters, sets the filter dropdowns, and triggers rendering.
+ */
+function loadFiltersFromURL() {
+    const params = new URLSearchParams(window.location.search);
+    const location = params.get('location') || '';
+    const price = params.get('price') || '';
+    const cuisine = params.get('cuisine') || '';
+
+    if (locationFilter) locationFilter.value = location;
+    if (priceFilter) priceFilter.value = price;
+    if (cuisineFilter) cuisineFilter.value = cuisine;
+
+    renderRestaurants(location, price, cuisine);
+}
+
+/**
+ * Updates URL parameters and re-renders the list based on current filter values.
+ */
+window.applyFilters = function() {
+    const location = locationFilter.value;
+    const price = priceFilter.value;
+    const cuisine = cuisineFilter.value;
+
+    const params = new URLSearchParams();
+    if (location) params.set('location', location);
+    if (price) params.set('price', price);
+    if (cuisine) params.set('cuisine', cuisine);
+
+    const newURL = window.location.pathname + '?' + params.toString();
+    window.history.pushState({ path: newURL }, '', newURL);
+
+    renderRestaurants(location, price, cuisine);
+}
+
+/**
+ * Filters the restaurants and renders them to the DOM with links to restraunt.html.
+ */
+function renderRestaurants(location, price, cuisine) {
+    if (!listElement) return; // Only run on index.html
+
+    let filteredList = restraunts.filter(restaurant => {
+        const locationMatch = !location || restaurant.location === location;
+        const priceMatch = !price || restaurant.price_range === price;
+        const cuisineMatch = !cuisine || restaurant.cuisine.includes(cuisine);
+        return locationMatch && priceMatch && cuisineMatch;
+    });
+
+    listElement.innerHTML = '';
+
+    if (filteredList.length === 0) {
+        listElement.innerHTML = '<p>No restaurants found matching your criteria. Try different filters.</p>';
+        return;
+    }
+
+    filteredList.forEach(restaurant => {
+        if(restaurant.locale.length != 0) {
+        const link = document.createElement('a');
+        link.href = `restraunt.html?slug=${restaurant.slug}`;
+        link.style.textDecoration = 'none';
+        link.style.color = 'inherit';
+
+        const card = document.createElement('div');
+        card.className = 'restaurant-card';
+        
+        const cuisineTags = restaurant.cuisine.map(c => `<span class="cuisine-tag">${c}</span>`).join('');
+        
+        card.innerHTML = `
+            <h3>${restaurant.name}</h3>
+            <p>📍 Locale: ${restaurant.locale} (${restaurant.location})</p>
+            <p>💰 Price: RM${restaurant.price_range}</p>
+            <p>⭐️ Rating: ${restaurant.average_rating} (${restaurant.review_count} reviews)</p>
+            <p>🥙 Cuisines: ${cuisineTags}</p>
+        `;
+
+        link.appendChild(card);
+        listElement.appendChild(link);
+        }
+    });
+}
+
+// Functions for reset filters button
+window.resetFilters = function() {
+    // 1. Resetting the variables to blankspace a.k.a clearing filter fields
+    if (locationFilter) locationFilter.value = '';
+    if (priceFilter) priceFilter.value = '';
+    if (cuisineFilter) cuisineFilter.value = '';
+
+    // 2. Clear all parameters from the URL history state
+    const newURL = window.location.pathname;
+    window.history.pushState({ path: newURL }, '', newURL);
+
+    // 3. Re-render the list with no filters applied (empty strings)
+    renderRestaurants('', '', '');
+}
+
+// --- Initialization ---
+document.addEventListener('DOMContentLoaded', () => {
+    if (document.getElementById('restaurant-list')) {
+        populateFilters();
+        loadFiltersFromURL();
+    }
+});
