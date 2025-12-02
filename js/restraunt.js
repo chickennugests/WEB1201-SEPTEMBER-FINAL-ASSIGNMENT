@@ -80,12 +80,12 @@ const restraunts = [
                 { "start": "0630", "end": "0030" }
             ],
         },
-        "image":"img/nasi_kandar_shaaz/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/nasi_kandar_shaaz/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            "img/nasi_kandar_shaaz/main.jpg",
-            "img/nasi_kandar_shaaz/gallery/1.jpg",
-            "img/nasi_kandar_shaaz/gallery/2.jpg",
-            "img/nasi_kandar_shaaz/gallery/3.jpg"
+            "../img/restraunts/nasi_kandar_shaaz/main.jpg",
+            "../img/restraunts/nasi_kandar_shaaz/gallery/1.jpg",
+            "../img/restraunts/nasi_kandar_shaaz/gallery/2.jpg",
+            "../img/restraunts/nasi_kandar_shaaz/gallery/3.jpg"
         ],
         "reviews": [
         {
@@ -133,12 +133,12 @@ const restraunts = [
                 { "start": "0830", "end": "1530" }
             ],
         },
-        "image":"img/ww_laksa_house/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/ww_laksa_house/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            "img/ww_laksa_house/main.jpg",
-            "img/ww_laksa_house/gallery/1.jpg",
-            "img/ww_laksa_house/gallery/2.jpg",
-            "img/ww_laksa_house/gallery/3.jpg"
+            "../img/restraunts/ww_laksa_house/main.jpg",
+            "../img/restraunts/ww_laksa_house/gallery/1.jpg",
+            "../img/restraunts/ww_laksa_house/gallery/2.jpg",
+            "../img/restraunts/ww_laksa_house/gallery/3.jpg"
         ],
         "reviews": [
         {
@@ -191,12 +191,12 @@ const restraunts = [
                 { "start": "1600", "end": "2300" }
             ],
         },
-        "image":"img/kin_arai_restaurant_jitra/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/kin_arai_restaurant_jitra/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            'img/kin_arai_restaurant_jitra/main.jpg',
-            'img/kin_arai_restaurant_jitra/gallery/1.jpg',
-            'img/kin_arai_restaurant_jitra/gallery/2.jpg',
-            'img/kin_arai_restaurant_jitra/gallery/3.jpg'
+            '../img/restraunts/kin_arai_restaurant_jitra/main.jpg',
+            '../img/restraunts/kin_arai_restaurant_jitra/gallery/1.jpg',
+            '../img/restraunts/kin_arai_restaurant_jitra/gallery/2.jpg',
+            '../img/restraunts/kin_arai_restaurant_jitra/gallery/3.jpg'
         ],
         "reviews": [
         {
@@ -259,12 +259,12 @@ const restraunts = [
                 { "start": "", "end": "" }
             ]
         },
-        "image":"img/restoran_mee_zdin/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/restoran_mee_zdin/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            'img/restoran_mee_zdin/main.jpg',
-            'img/restoran_mee_zdin/gallery/1.jpg',
-            'img/restoran_mee_zdin/gallery/2.jpg',
-            'img/restoran_mee_zdin/gallery/3.jpg'
+            '../img/restraunts/restoran_mee_zdin/main.jpg',
+            '../img/restraunts/restoran_mee_zdin/gallery/1.jpg',
+            '../img/restraunts/restoran_mee_zdin/gallery/2.jpg',
+            '../img/restraunts/restoran_mee_zdin/gallery/3.jpg'
         ],
         "reviews": [
         {
@@ -343,13 +343,13 @@ const restraunts = [
                 }
             ]
         },
-        "image":"img/bvlgavilla_restaurant/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/bvlgavilla_restaurant/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            'img/bvlgavilla_restaurant/main.jpg',
-            'img/bvlgavilla_restaurant/gallery/1.jpg',
-            'img/bvlgavilla_restaurant/gallery/2.jpg',
-            'img/bvlgavilla_restaurant/gallery/3.jpg',
-            'img/bvlgavilla_restaurant/gallery/4.jpg'
+            '../img/restraunts/bvlgavilla_restaurant/main.jpg',
+            '../img/restraunts/bvlgavilla_restaurant/gallery/1.jpg',
+            '../img/restraunts/bvlgavilla_restaurant/gallery/2.jpg',
+            '../img/restraunts/bvlgavilla_restaurant/gallery/3.jpg',
+            '../img/restraunts/bvlgavilla_restaurant/gallery/4.jpg'
         ],
         "reviews": [
         {
@@ -413,14 +413,14 @@ const restraunts = [
                 { "start": "1130", "end": "0000" }
             ]
         },
-        "image":"img/brew73_degrees_gastropub/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/brew73_degrees_gastropub/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            'img/brew73_degrees_gastropub/main.jpg',
-            'img/brew73_degrees_gastropub/gallery/1.jpg',
-            'img/brew73_degrees_gastropub/gallery/2.jpg',
-            'img/brew73_degrees_gastropub/gallery/3.jpg',
-            'img/brew73_degrees_gastropub/gallery/4.jpg',
-            'img/brew73_degrees_gastropub/gallery/5.jpg'
+            '../img/restraunts/brew73_degrees_gastropub/main.jpg',
+            '../img/restraunts/brew73_degrees_gastropub/gallery/1.jpg',
+            '../img/restraunts/brew73_degrees_gastropub/gallery/2.jpg',
+            '../img/restraunts/brew73_degrees_gastropub/gallery/3.jpg',
+            '../img/restraunts/brew73_degrees_gastropub/gallery/4.jpg',
+            '../img/restraunts/brew73_degrees_gastropub/gallery/5.jpg'
         ],
         "reviews": [
         {
@@ -479,13 +479,13 @@ const restraunts = [
                 { "start": "0800", "end": "1500" }
             ]
         },
-        "image":"img/original_paklang_kopitiam/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/original_paklang_kopitiam/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            'img/original_paklang_kopitiam/main.jpg',
-            'img/original_paklang_kopitiam/gallery/1.jpg',
-            'img/original_paklang_kopitiam/gallery/2.jpg',
-            'img/original_paklang_kopitiam/gallery/3.jpg',
-            'img/original_paklang_kopitiam/gallery/4.jpg'
+            '../img/restraunts/original_paklang_kopitiam/main.jpg',
+            '../img/restraunts/original_paklang_kopitiam/gallery/1.jpg',
+            '../img/restraunts/original_paklang_kopitiam/gallery/2.jpg',
+            '../img/restraunts/original_paklang_kopitiam/gallery/3.jpg',
+            '../img/restraunts/original_paklang_kopitiam/gallery/4.jpg'
         ],
         "reviews": [
         {
@@ -544,14 +544,14 @@ const restraunts = [
             { "start": "1145", "end": "2230" }
         ]
     },
-        "image":"img/restoran_chardin_seaview/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/restoran_chardin_seaview/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            'img/restoran_chardin_seaview/main.jpg',
-            'img/restoran_chardin_seaview/gallery/1.jpg',
-            'img/restoran_chardin_seaview/gallery/2.jpg',
-            'img/restoran_chardin_seaview/gallery/3.jpg',
-            'img/restoran_chardin_seaview/gallery/4.jpg',
-            'img/restoran_chardin_seaview/gallery/5.jpg',
+            '../img/restraunts/restoran_chardin_seaview/main.jpg',
+            '../img/restraunts/restoran_chardin_seaview/gallery/1.jpg',
+            '../img/restraunts/restoran_chardin_seaview/gallery/2.jpg',
+            '../img/restraunts/restoran_chardin_seaview/gallery/3.jpg',
+            '../img/restraunts/restoran_chardin_seaview/gallery/4.jpg',
+            '../img/restraunts/restoran_chardin_seaview/gallery/5.jpg',
         ],
         "reviews": [
         {
@@ -610,13 +610,13 @@ const restraunts = [
             { "start": "1200", "end": "2300" }
         ]
     },
-        "image":"img/capella_eatery_cafe/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/capella_eatery_cafe/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            'img/capella_eatery_cafe/main.jpg',
-            'img/capella_eatery_cafe/gallery/1.jpg',
-            'img/capella_eatery_cafe/gallery/2.jpg',
-            'img/capella_eatery_cafe/gallery/3.jpg',
-            'img/capella_eatery_cafe/gallery/4.jpg'
+            '../img/restraunts/capella_eatery_cafe/main.jpg',
+            '../img/restraunts/capella_eatery_cafe/gallery/1.jpg',
+            '../img/restraunts/capella_eatery_cafe/gallery/2.jpg',
+            '../img/restraunts/capella_eatery_cafe/gallery/3.jpg',
+            '../img/restraunts/capella_eatery_cafe/gallery/4.jpg'
         ],
     "reviews": [
         {
@@ -689,15 +689,15 @@ const restraunts = [
             { "start": "0930", "end": "2230" }
         ]
     },
-    "image":"img/chakz_1964_ayer8/main.jpg",
+    "image":"../img/restraunts/chakz_1964_ayer8/main.jpg",
     "gallery":[
-        "img/chakz_1964_ayer8/main.jpg",
-        "img/chakz_1964_ayer8/gallery/1.jpg",
-        "img/chakz_1964_ayer8/gallery/2.jpg",
-        "img/chakz_1964_ayer8/gallery/3.jpg",
-        "img/chakz_1964_ayer8/gallery/4.jpg",
-        "img/chakz_1964_ayer8/gallery/5.jpg",
-        "img/chakz_1964_ayer8/gallery/6.jpg"
+        "../img/restraunts/chakz_1964_ayer8/main.jpg",
+        "../img/restraunts/chakz_1964_ayer8/gallery/1.jpg",
+        "../img/restraunts/chakz_1964_ayer8/gallery/2.jpg",
+        "../img/restraunts/chakz_1964_ayer8/gallery/3.jpg",
+        "../img/restraunts/chakz_1964_ayer8/gallery/4.jpg",
+        "../img/restraunts/chakz_1964_ayer8/gallery/5.jpg",
+        "../img/restraunts/chakz_1964_ayer8/gallery/6.jpg"
     ],
     "reviews": [
         {
@@ -770,15 +770,15 @@ const restraunts = [
             { "start": "1100", "end": "2300" }
         ]
     },
-    "image":"img/texas_bbq_barn_cyberjaya/main.jpg",
+    "image":"../img/restraunts/texas_bbq_barn_cyberjaya/main.jpg",
     "gallery":[
-        "img/texas_bbq_barn_cyberjaya/main.jpg",
-        "img/texas_bbq_barn_cyberjaya/gallery/1.jpg",
-        "img/texas_bbq_barn_cyberjaya/gallery/2.jpg",
-        "img/texas_bbq_barn_cyberjaya/gallery/3.jpg",
-        "img/texas_bbq_barn_cyberjaya/gallery/4.jpg",
-        "img/texas_bbq_barn_cyberjaya/gallery/5.jpg",
-        "img/texas_bbq_barn_cyberjaya/gallery/6.jpg"
+        "../img/restraunts/texas_bbq_barn_cyberjaya/main.jpg",
+        "../img/restraunts/texas_bbq_barn_cyberjaya/gallery/1.jpg",
+        "../img/restraunts/texas_bbq_barn_cyberjaya/gallery/2.jpg",
+        "../img/restraunts/texas_bbq_barn_cyberjaya/gallery/3.jpg",
+        "../img/restraunts/texas_bbq_barn_cyberjaya/gallery/4.jpg",
+        "../img/restraunts/texas_bbq_barn_cyberjaya/gallery/5.jpg",
+        "../img/restraunts/texas_bbq_barn_cyberjaya/gallery/6.jpg"
     ],
     "reviews": [
         {
@@ -851,14 +851,14 @@ const restraunts = [
             { "start": "1130", "end": "2130" }
         ]
     },
-    "image":"img/kasbin_putrajaya/main.jpg",
+    "image":"../img/restraunts/kasbin_putrajaya/main.jpg",
     "gallery":[
-        "img/kasbin_putrajaya/main.jpg",
-        "img/kasbin_putrajaya/gallery/1.jpg",
-        "img/kasbin_putrajaya/gallery/2.jpg",
-        "img/kasbin_putrajaya/gallery/3.jpg",
-        "img/kasbin_putrajaya/gallery/4.jpg",
-        "img/kasbin_putrajaya/gallery/5.jpg"
+        "../img/restraunts/kasbin_putrajaya/main.jpg",
+        "../img/restraunts/kasbin_putrajaya/gallery/1.jpg",
+        "../img/restraunts/kasbin_putrajaya/gallery/2.jpg",
+        "../img/restraunts/kasbin_putrajaya/gallery/3.jpg",
+        "../img/restraunts/kasbin_putrajaya/gallery/4.jpg",
+        "../img/restraunts/kasbin_putrajaya/gallery/5.jpg"
     ],
     "reviews": [
         {
@@ -921,15 +921,15 @@ const restraunts = [
             { "start": "1000", "end": "1800" }
         ]
     },
-    "image":"img/english_tea_house_restaurant_sandakan/main.jpg",
+    "image":"../img/restraunts/english_tea_house_restaurant_sandakan/main.jpg",
     "gallery":[
-        "img/english_tea_house_restaurant_sandakan/main.jpg",
-        "img/english_tea_house_restaurant_sandakan/gallery/1.jpg",
-        "img/english_tea_house_restaurant_sandakan/gallery/2.jpg",
-        "img/english_tea_house_restaurant_sandakan/gallery/3.jpg",
-        "img/english_tea_house_restaurant_sandakan/gallery/4.jpg",
-        "img/english_tea_house_restaurant_sandakan/gallery/5.jpg",
-        "img/english_tea_house_restaurant_sandakan/gallery/6.jpg"
+        "../img/restraunts/english_tea_house_restaurant_sandakan/main.jpg",
+        "../img/restraunts/english_tea_house_restaurant_sandakan/gallery/1.jpg",
+        "../img/restraunts/english_tea_house_restaurant_sandakan/gallery/2.jpg",
+        "../img/restraunts/english_tea_house_restaurant_sandakan/gallery/3.jpg",
+        "../img/restraunts/english_tea_house_restaurant_sandakan/gallery/4.jpg",
+        "../img/restraunts/english_tea_house_restaurant_sandakan/gallery/5.jpg",
+        "../img/restraunts/english_tea_house_restaurant_sandakan/gallery/6.jpg"
     ],
     "reviews": [
         {
@@ -1018,17 +1018,17 @@ const restraunts = [
             }
         ]
     },
-    "image": "img/guans_kopitiam_sutera_avenue/main.jpg",
+    "image": "../img/restraunts/guans_kopitiam_sutera_avenue/main.jpg",
     "gallery": [
-        "img/guans_kopitiam_sutera_avenue/main.jpg",
-        "img/guans_kopitiam_sutera_avenue/gallery/1.jpg",
-        "img/guans_kopitiam_sutera_avenue/gallery/2.jpg",
-        "img/guans_kopitiam_sutera_avenue/gallery/3.jpg",
-        "img/guans_kopitiam_sutera_avenue/gallery/4.jpg",
-        "img/guans_kopitiam_sutera_avenue/gallery/5.jpg",
-        "img/guans_kopitiam_sutera_avenue/gallery/6.jpg",
-        "img/guans_kopitiam_sutera_avenue/gallery/7.jpg",
-        "img/guans_kopitiam_sutera_avenue/gallery/8.jpg"
+        "../img/restraunts/guans_kopitiam_sutera_avenue/main.jpg",
+        "../img/restraunts/guans_kopitiam_sutera_avenue/gallery/1.jpg",
+        "../img/restraunts/guans_kopitiam_sutera_avenue/gallery/2.jpg",
+        "../img/restraunts/guans_kopitiam_sutera_avenue/gallery/3.jpg",
+        "../img/restraunts/guans_kopitiam_sutera_avenue/gallery/4.jpg",
+        "../img/restraunts/guans_kopitiam_sutera_avenue/gallery/5.jpg",
+        "../img/restraunts/guans_kopitiam_sutera_avenue/gallery/6.jpg",
+        "../img/restraunts/guans_kopitiam_sutera_avenue/gallery/7.jpg",
+        "../img/restraunts/guans_kopitiam_sutera_avenue/gallery/8.jpg"
     ],
     "reviews": [
         {
@@ -1106,15 +1106,15 @@ const restraunts = [
             { "start": "1200", "end": "2200" }
         ]
     },
-    "image":"img/chubs_kota_kinabalu/main.jpg",
+    "image":"../img/restraunts/chubs_kota_kinabalu/main.jpg",
     "gallery":[
-        "img/chubs_kota_kinabalu/main.jpg",
-        "img/chubs_kota_kinabalu/gallery/1.jpg",
-        "img/chubs_kota_kinabalu/gallery/2.jpg",
-        "img/chubs_kota_kinabalu/gallery/3.jpg",
-        "img/chubs_kota_kinabalu/gallery/4.jpg",
-        "img/chubs_kota_kinabalu/gallery/5.jpg",
-        "img/chubs_kota_kinabalu/gallery/6.jpg"
+        "../img/restraunts/chubs_kota_kinabalu/main.jpg",
+        "../img/restraunts/chubs_kota_kinabalu/gallery/1.jpg",
+        "../img/restraunts/chubs_kota_kinabalu/gallery/2.jpg",
+        "../img/restraunts/chubs_kota_kinabalu/gallery/3.jpg",
+        "../img/restraunts/chubs_kota_kinabalu/gallery/4.jpg",
+        "../img/restraunts/chubs_kota_kinabalu/gallery/5.jpg",
+        "../img/restraunts/chubs_kota_kinabalu/gallery/6.jpg"
     ],
     "reviews": [
         {
@@ -1197,11 +1197,11 @@ const restraunts = [
                 { "start": "1000", "end": "2200" }
             ],
         },
-        "image":"img/garage_51/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/garage_51/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            "img/garage_51/gallery/1.jpg",
-            "img/garage_51/gallery/2.jpg",
-            "img/garage_51/gallery/3.jpg"
+            "../img/restraunts/garage_51/gallery/1.jpg",
+            "../img/restraunts/garage_51/gallery/2.jpg",
+            "../img/restraunts/garage_51/gallery/3.jpg"
         ],
         "reviews": [
         {
@@ -1250,11 +1250,11 @@ const restraunts = [
                 { "start": "1030", "end": "2130" }
             ],
         },
-        "image":"img/esquire_kitchen/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/esquire_kitchen/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            "img/esquire_kitchen/gallery/1.jpg",
-            "img/esquire_kitchen/gallery/2.jpg",
-            "img/esquire_kitchen/gallery/3.jpg",
+            "../img/restraunts/esquire_kitchen/gallery/1.jpg",
+            "../img/restraunts/esquire_kitchen/gallery/2.jpg",
+            "../img/restraunts/esquire_kitchen/gallery/3.jpg",
         ],
         "reviews": [
         {
@@ -1313,11 +1313,11 @@ const restraunts = [
                 { "start": "1030", "end": "2130" }
             ],
         },
-        "image":"img/zok_noodle_house/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/zok_noodle_house/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            "img/zok_noodle_house/gallery/1.jpg",
-            "img/zok_noodle_house/gallery/2.jpg",
-            "img/zok_noodle_house/gallery/3.jpg",
+            "../img/restraunts/zok_noodle_house/gallery/1.jpg",
+            "../img/restraunts/zok_noodle_house/gallery/2.jpg",
+            "../img/restraunts/zok_noodle_house/gallery/3.jpg",
         ],
         "reviews": [
         {
@@ -1372,11 +1372,11 @@ const restraunts = [
                 { "start": "1730", "end": "2230" }
             ],
         },
-        "image":"img/the_musuem/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/the_musuem/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            "img/the_musuem/gallery/1.jpg",
-            "img/the_musuem/gallery/2.jpg",
-            "img/the_musuem/gallery/3.jpg",
+            "../img/restraunts/the_musuem/gallery/1.jpg",
+            "../img/restraunts/the_musuem/gallery/2.jpg",
+            "../img/restraunts/the_musuem/gallery/3.jpg",
         ],
         "reviews": [
         {
@@ -1433,11 +1433,11 @@ const restraunts = [
                 { "start": "1130", "end": "2200" }
             ],
         },
-        "image":"img/sushi_zento/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/sushi_zento/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            "img/sushi_zento/gallery/1.jpg",
-            "img/sushi_zento/gallery/2.jpg",
-            "img/sushi_zento/gallery/3.jpg"
+            "../img/restraunts/sushi_zento/gallery/1.jpg",
+            "../img/restraunts/sushi_zento/gallery/2.jpg",
+            "../img/restraunts/sushi_zento/gallery/3.jpg"
         ],
         "reviews": [
         {
@@ -1485,11 +1485,11 @@ const restraunts = [
                 { "start": "1700", "end": "0000" }
             ],
         },
-        "image":"img/t_wo_restraunt/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/t_wo_restraunt/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            "img/t_wo_restraunt/gallery/1.jpg",
-            "img/t_wo_restraunt/gallery/2.jpg",
-            "img/t_wo_restraunt/gallery/3.jpg"
+            "../img/restraunts/t_wo_restraunt/gallery/1.jpg",
+            "../img/restraunts/t_wo_restraunt/gallery/2.jpg",
+            "../img/restraunts/t_wo_restraunt/gallery/3.jpg"
         ],
         "reviews": [
         {
@@ -1544,11 +1544,11 @@ const restraunts = [
                 { "start": "1830", "end": "2200" }
             ],
         },
-        "image":"img/the_blossom/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/the_blossom/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            "img/the_blossom/gallery/1.jpg",
-            "img/the_blossom/gallery/2.jpg",
-            "img/the_blossom/gallery/3.jpg"
+            "../img/restraunts/the_blossom/gallery/1.jpg",
+            "../img/restraunts/the_blossom/gallery/2.jpg",
+            "../img/restraunts/the_blossom/gallery/3.jpg"
         ],
         "reviews": [
         {
@@ -1606,11 +1606,11 @@ const restraunts = [
                 { "start": "1230", "end": "0000" }
             ],
         },
-        "image":"img/beans_factory/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/beans_factory/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            "img/beans_factory/gallery/1.jpg",
-            "img/beans_factory/gallery/2.jpg",
-            "img/beans_factory/gallery/3.jpg"
+            "../img/restraunts/beans_factory/gallery/1.jpg",
+            "../img/restraunts/beans_factory/gallery/2.jpg",
+            "../img/restraunts/beans_factory/gallery/3.jpg"
         ],
         "reviews": [
         {
@@ -1663,11 +1663,11 @@ const restraunts = [
                 { "start": "0000", "end": "0000" }
             ],
         },
-        "image":"img/farouk_maju_restraunt/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/farouk_maju_restraunt/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            "img/farouk_maju_restraunt/gallery/1.jpg",
-            "img/farouk_maju_restraunt/gallery/2.jpg",
-            "img/farouk_maju_restraunt/gallery/3.jpg"
+            "../img/restraunts/farouk_maju_restraunt/gallery/1.jpg",
+            "../img/restraunts/farouk_maju_restraunt/gallery/2.jpg",
+            "../img/restraunts/farouk_maju_restraunt/gallery/3.jpg"
         ],
         "reviews": [
         {
@@ -1715,11 +1715,11 @@ const restraunts = [
                 { "start": "1200", "end": "2200" }
             ],
         },
-        "image":"img/haroo_korean_restraunt/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/haroo_korean_restraunt/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            "img/haroo_korean_restraunt/gallery/1.jpg",
-            "img/haroo_korean_restraunt/gallery/2.jpg",
-            "img/haroo_korean_restraunt/gallery/3.jpg"
+            "../img/restraunts/haroo_korean_restraunt/gallery/1.jpg",
+            "../img/restraunts/haroo_korean_restraunt/gallery/2.jpg",
+            "../img/restraunts/haroo_korean_restraunt/gallery/3.jpg"
         ],
         "reviews": [
         {
@@ -1777,11 +1777,11 @@ const restraunts = [
                 { "start": "0800", "end": "2015" }
             ],
         },
-        "image":"img/shun_fa_bak_kut_teh/main.jpg", // Main FOOTER image of Restraunt
+        "image":"../img/restraunts/shun_fa_bak_kut_teh/main.jpg", // Main FOOTER image of Restraunt
         "gallery":[ // Additional image of Restraunt
-            "img/shun_fa_bak_kut_teh/gallery/1.jpg",
-            "img/shun_fa_bak_kut_teh/gallery/2.jpg",
-            "img/shun_fa_bak_kut_teh/gallery/3.jpg"
+            "../img/restraunts/shun_fa_bak_kut_teh/gallery/1.jpg",
+            "../img/restraunts/shun_fa_bak_kut_teh/gallery/2.jpg",
+            "../img/restraunts/shun_fa_bak_kut_teh/gallery/3.jpg"
         ],
         "reviews": [
         {
@@ -1829,12 +1829,12 @@ const restraunts = [
                      { "start": "1130", "end": "2130" }
               ]
        },
-              "image":"img/omu_house_japanese_restaurant/main.jpg",
+              "image":"../img/restraunts/omu_house_japanese_restaurant/main.jpg",
               "gallery":[
-                     'img/omu_house_japanese_restaurant/main.jpg',
-                     'img/omu_house_japanese_restaurant/gallery/1.jpg',
-                     'img/omu_house_japanese_restaurant/gallery/2.jpg',
-                     'img/omu_house_japanese_restaurant/gallery/3.jpg',
+                     '../img/restraunts/omu_house_japanese_restaurant/main.jpg',
+                     '../img/restraunts/omu_house_japanese_restaurant/gallery/1.jpg',
+                     '../img/restraunts/omu_house_japanese_restaurant/gallery/2.jpg',
+                     '../img/restraunts/omu_house_japanese_restaurant/gallery/3.jpg',
               ],
        "reviews": [
               {
@@ -1921,9 +1921,9 @@ const restraunts = [
             }
         ]
     },
-    "image": "img/village_noodle_and_chicken_rice_shop/main.jpg",
+    "image": "../img/restraunts/village_noodle_and_chicken_rice_shop/main.jpg",
     "gallery": [
-        "img/village_noodle_and_chicken_rice_shop/gallery/1.jpg"
+        "../img/restraunts/village_noodle_and_chicken_rice_shop/gallery/1.jpg"
     ],
     "reviews": [
         {
@@ -2020,11 +2020,11 @@ const restraunts = [
             }
         ]
     },
-    "image": "img/shima_selera_kampung/main.jpg",
+    "image": "../img/restraunts/shima_selera_kampung/main.jpg",
     "gallery": [
-        "img/shima_selera_kampung/gallery/1.jpg",
-        "img/shima_selera_kampung/gallery/2.jpg",
-        "img/shima_selera_kampung/gallery/3.jpg"
+        "../img/restraunts/shima_selera_kampung/gallery/1.jpg",
+        "../img/restraunts/shima_selera_kampung/gallery/2.jpg",
+        "../img/restraunts/shima_selera_kampung/gallery/3.jpg"
     ],
     "reviews": [
         {
@@ -2127,14 +2127,14 @@ const restraunts = [
             }
         ]
     },
-    "image": "img/hakshan_usj_taipan/main.jpg",
+    "image": "../img/restraunts/hakshan_usj_taipan/main.jpg",
     "gallery": [
-        "img/hakshan_usj_taipan/gallery/1.jpg",
-        "img/hakshan_usj_taipan/gallery/2.jpg",
-        "img/hakshan_usj_taipan/gallery/3.jpg",
-        "img/hakshan_usj_taipan/gallery/4.jpg",
-        "img/hakshan_usj_taipan/gallery/5.jpg",
-        "img/hakshan_usj_taipan/gallery/6.jpg"
+        "../img/restraunts/hakshan_usj_taipan/gallery/1.jpg",
+        "../img/restraunts/hakshan_usj_taipan/gallery/2.jpg",
+        "../img/restraunts/hakshan_usj_taipan/gallery/3.jpg",
+        "../img/restraunts/hakshan_usj_taipan/gallery/4.jpg",
+        "../img/restraunts/hakshan_usj_taipan/gallery/5.jpg",
+        "../img/restraunts/hakshan_usj_taipan/gallery/6.jpg"
     ],
     "reviews": [
         {
@@ -2212,12 +2212,12 @@ const restraunts = [
                 { "start": "1030", "end": "1030" }
             ],
         },
-        "image":"img/restoran_xi_gong_seafood/main.jpg", 
+        "image":"../img/restraunts/restoran_xi_gong_seafood/main.jpg", 
         "gallery":[ 
-            "img/restoran_xi_gong_seafood/main.jpg",
-            "img/restoran_xi_gong_seafood/gallery/1.jpg",
-            "img/restoran_xi_gong_seafood/gallery/2.jpg",
-            "img/restoran_xi_gong_seafood/gallery/3.jpg"
+            "../img/restraunts/restoran_xi_gong_seafood/main.jpg",
+            "../img/restraunts/restoran_xi_gong_seafood/gallery/1.jpg",
+            "../img/restraunts/restoran_xi_gong_seafood/gallery/2.jpg",
+            "../img/restraunts/restoran_xi_gong_seafood/gallery/3.jpg"
         ],
         "reviews": [
         {
@@ -2265,12 +2265,12 @@ const restraunts = [
                 { "start": "1130", "end": "1300" }
             ],
         },
-        "image":"img/qing_he_gu_korean_restaurant/main.jpg", 
+        "image":"../img/restraunts/qing_he_gu_korean_restaurant/main.jpg", 
         "gallery":[ 
-            "img/qing_he_gu_korean_restaurant/main.jpg",
-            "img/qing_he_gu_korean_restaurant/gallery/1.jpg",
-            "img/qing_he_gu_korean_restaurant/gallery/2.jpg",
-            "img/qing_he_gu_korean_restaurant/gallery/3.jpg"
+            "../img/restraunts/qing_he_gu_korean_restaurant/main.jpg",
+            "../img/restraunts/qing_he_gu_korean_restaurant/gallery/1.jpg",
+            "../img/restraunts/qing_he_gu_korean_restaurant/gallery/2.jpg",
+            "../img/restraunts/qing_he_gu_korean_restaurant/gallery/3.jpg"
         ],
         "reviews": [
         {
@@ -2323,12 +2323,12 @@ const restraunts = [
                 { "start": "1030", "end": "1230" }
             ],
         },
-        "image":"img/hing_kee_bak_kut_teh_rhb_branch/main.jpg", 
+        "image":"../img/restraunts/hing_kee_bak_kut_teh_rhb_branch/main.jpg", 
         "gallery":[ 
-            "img/hing_kee_bak_kut_teh_rhb_branch/main.jpg",
-            "img/hing_kee_bak_kut_teh_rhb_branch/gallery/1.jpg",
-            "img/hing_kee_bak_kut_teh_rhb_branch/gallery/2.jpg",
-            "img/hing_kee_bak_kut_teh_rhb_branch/gallery/3.jpg"
+            "../img/restraunts/hing_kee_bak_kut_teh_rhb_branch/main.jpg",
+            "../img/restraunts/hing_kee_bak_kut_teh_rhb_branch/gallery/1.jpg",
+            "../img/restraunts/hing_kee_bak_kut_teh_rhb_branch/gallery/2.jpg",
+            "../img/restraunts/hing_kee_bak_kut_teh_rhb_branch/gallery/3.jpg"
         ],
         "reviews": [
         {
@@ -2391,12 +2391,12 @@ const restraunts = [
                 { "start": "1000", "end": "1500" }
             ]
         },
-        "image":"img/restoran_li_cheong/main.jpg", 
+        "image":"../img/restraunts/restoran_li_cheong/main.jpg", 
         "gallery":[ 
-            "img/restoran_li_cheong/main.jpg",
-            "img/restoran_li_cheong/gallery/1.jpg",
-            "img/restoran_li_cheong/gallery/2.jpg",
-            "img/restoran_li_cheong/gallery/3.jpg"
+            "../img/restraunts/restoran_li_cheong/main.jpg",
+            "../img/restraunts/restoran_li_cheong/gallery/1.jpg",
+            "../img/restraunts/restoran_li_cheong/gallery/2.jpg",
+            "../img/restraunts/restoran_li_cheong/gallery/3.jpg"
         ],
         "reviews": [
         {
@@ -2475,12 +2475,12 @@ const restraunts = [
                 }
             ]
         },
-        "image":"img/wtf_restaurant/main.jpg", 
+        "image":"../img/restraunts/wtf_restaurant/main.jpg", 
         "gallery":[ 
-            'img/wtf_restaurant/main.jpg',
-            'img/wtf_restaurant/gallery/1.jpg',
-            'img/wtf_restaurant/gallery/2.jpg',
-            'img/wtf_restaurant/gallery/3.jpg',
+            '../img/restraunts/wtf_restaurant/main.jpg',
+            '../img/restraunts/wtf_restaurant/gallery/1.jpg',
+            '../img/restraunts/wtf_restaurant/gallery/2.jpg',
+            '../img/restraunts/wtf_restaurant/gallery/3.jpg',
         ],
         "reviews": [
         {
@@ -2544,14 +2544,14 @@ const restraunts = [
                 { "start": "", "end": "" }
             ]
         },
-        "image":"img/siam_road_charcoal_char_kuey_teow/main.jpg", 
+        "image":"../img/restraunts/siam_road_charcoal_char_kuey_teow/main.jpg", 
         "gallery":[ 
-            'img/siam_road_charcoal_char_kuey_teow/main.jpg',
-            'img/siam_road_charcoal_char_kuey_teow/gallery/1.jpg',
-            'img/siam_road_charcoal_char_kuey_teow/gallery/2.jpg',
-            'img/siam_road_charcoal_char_kuey_teow/gallery/3.jpg',
-            'img/siam_road_charcoal_char_kuey_teow/gallery/4.jpg',
-            'img/siam_road_charcoal_char_kuey_teow/gallery/5.jpg'
+            '../img/restraunts/siam_road_charcoal_char_kuey_teow/main.jpg',
+            '../img/restraunts/siam_road_charcoal_char_kuey_teow/gallery/1.jpg',
+            '../img/restraunts/siam_road_charcoal_char_kuey_teow/gallery/2.jpg',
+            '../img/restraunts/siam_road_charcoal_char_kuey_teow/gallery/3.jpg',
+            '../img/restraunts/siam_road_charcoal_char_kuey_teow/gallery/4.jpg',
+            '../img/restraunts/siam_road_charcoal_char_kuey_teow/gallery/5.jpg'
         ],
         "reviews": [
         {
@@ -2610,13 +2610,13 @@ const restraunts = [
                 { "start": "1030", "end": "1600" }
             ]
         },
-        "image":"img/along_ikan_baung_surau_panjang/main.jpg", 
+        "image":"../img/restraunts/along_ikan_baung_surau_panjang/main.jpg", 
         "gallery":[ 
-            'img/along_ikan_baung_surau_panjang/main.jpg',
-            'img/along_ikan_baung_surau_panjang/gallery/1.jpg',
-            'img/along_ikan_baung_surau_panjang/gallery/2.jpg',
-            'img/along_ikan_baung_surau_panjang/gallery/3.jpg',
-            'img/along_ikan_baung_surau_panjang/gallery/4.jpg'
+            '../img/restraunts/along_ikan_baung_surau_panjang/main.jpg',
+            '../img/restraunts/along_ikan_baung_surau_panjang/gallery/1.jpg',
+            '../img/restraunts/along_ikan_baung_surau_panjang/gallery/2.jpg',
+            '../img/restraunts/along_ikan_baung_surau_panjang/gallery/3.jpg',
+            '../img/restraunts/along_ikan_baung_surau_panjang/gallery/4.jpg'
         ],
         "reviews": [
         {
@@ -2675,14 +2675,14 @@ const restraunts = [
             { "start": "1130", "end": "2100" }
         ]
     },
-        "image":"img/cowan_street_chicken_by_ann_xin/main.jpg", 
+        "image":"../img/restraunts/cowan_street_chicken_by_ann_xin/main.jpg", 
         "gallery":[ 
-            'img/cowan_street_chicken_by_ann_xin/main.jpg',
-            'img/cowan_street_chicken_by_ann_xin/gallery/1.jpg',
-            'img/cowan_street_chicken_by_ann_xin/gallery/2.jpg',
-            'img/cowan_street_chicken_by_ann_xin/gallery/3.jpg',
-            'img/cowan_street_chicken_by_ann_xin/gallery/4.jpg',
-            'img/cowan_street_chicken_by_ann_xin/gallery/5.jpg',
+            '../img/restraunts/cowan_street_chicken_by_ann_xin/main.jpg',
+            '../img/restraunts/cowan_street_chicken_by_ann_xin/gallery/1.jpg',
+            '../img/restraunts/cowan_street_chicken_by_ann_xin/gallery/2.jpg',
+            '../img/restraunts/cowan_street_chicken_by_ann_xin/gallery/3.jpg',
+            '../img/restraunts/cowan_street_chicken_by_ann_xin/gallery/4.jpg',
+            '../img/restraunts/cowan_street_chicken_by_ann_xin/gallery/5.jpg',
         ],
         "reviews": [
         {
@@ -2741,14 +2741,14 @@ const restraunts = [
             { "start": "0900", "end": "2000" }
         ]
     },
-        "image":"img/am_green_world_vegetarian_restaurant/main.jpg", 
+        "image":"../img/restraunts/am_green_world_vegetarian_restaurant/main.jpg", 
         "gallery":[ 
-            'img/am_green_world_vegetarian_restaurant/main.jpg',
-            'img/am_green_world_vegetarian_restaurant/gallery/1.jpg',
-            'img/am_green_world_vegetarian_restaurant/gallery/2.jpg',
-            'img/am_green_world_vegetarian_restaurant/gallery/3.jpg',
-            'img/am_green_world_vegetarian_restaurant/gallery/4.jpg',
-            'img/am_green_world_vegetarian_restaurant/gallery/5.jpg'
+            '../img/restraunts/am_green_world_vegetarian_restaurant/main.jpg',
+            '../img/restraunts/am_green_world_vegetarian_restaurant/gallery/1.jpg',
+            '../img/restraunts/am_green_world_vegetarian_restaurant/gallery/2.jpg',
+            '../img/restraunts/am_green_world_vegetarian_restaurant/gallery/3.jpg',
+            '../img/restraunts/am_green_world_vegetarian_restaurant/gallery/4.jpg',
+            '../img/restraunts/am_green_world_vegetarian_restaurant/gallery/5.jpg'
         ],
     "reviews": [
         {
@@ -2821,15 +2821,15 @@ const restraunts = [
             { "start": "", "end": "" }
         ]
     },
-    "image":"img/arjanphon_free_vege/main.jpg",
+    "image":"../img/restraunts/arjanphon_free_vege/main.jpg",
     "gallery":[
-        "img/arjanphon_free_vege/main.jpg",
-        "img/arjanphon_free_vege/gallery/1.jpg",
-        "img/arjanphon_free_vege/gallery/2.jpg",
-        "img/arjanphon_free_vege/gallery/3.jpg",
-        "img/arjanphon_free_vege/gallery/4.jpg",
-        "img/arjanphon_free_vege/gallery/5.jpg",
-        "img/arjanphon_free_vege/gallery/6.jpg"
+        "../img/restraunts/arjanphon_free_vege/main.jpg",
+        "../img/restraunts/arjanphon_free_vege/gallery/1.jpg",
+        "../img/restraunts/arjanphon_free_vege/gallery/2.jpg",
+        "../img/restraunts/arjanphon_free_vege/gallery/3.jpg",
+        "../img/restraunts/arjanphon_free_vege/gallery/4.jpg",
+        "../img/restraunts/arjanphon_free_vege/gallery/5.jpg",
+        "../img/restraunts/arjanphon_free_vege/gallery/6.jpg"
     ],
     "reviews": [
         {
@@ -2902,16 +2902,16 @@ const restraunts = [
             { "start": "1300", "end": "2100" }
         ]
     },
-    "image":"img/the_green_reaper_vegetarian_eatery_botanical_gallery/main.jpg",
+    "image":"../img/restraunts/the_green_reaper_vegetarian_eatery_botanical_gallery/main.jpg",
     "gallery":[
-        "img/the_green_reaper_vegetarian_eatery_botanical_gallery/main.jpg",
-        "img/the_green_reaper_vegetarian_eatery_botanical_gallery/gallery/1.jpg",
-        "img/the_green_reaper_vegetarian_eatery_botanical_gallery/gallery/2.jpg",
-        "img/the_green_reaper_vegetarian_eatery_botanical_gallery/gallery/3.jpg",
-        "img/the_green_reaper_vegetarian_eatery_botanical_gallery/gallery/4.jpg",
-        "img/the_green_reaper_vegetarian_eatery_botanical_gallery/gallery/5.jpg",
-        "img/the_green_reaper_vegetarian_eatery_botanical_gallery/gallery/6.jpg",
-        "img/the_green_reaper_vegetarian_eatery_botanical_gallery/gallery/7.jpg",
+        "../img/restraunts/the_green_reaper_vegetarian_eatery_botanical_gallery/main.jpg",
+        "../img/restraunts/the_green_reaper_vegetarian_eatery_botanical_gallery/gallery/1.jpg",
+        "../img/restraunts/the_green_reaper_vegetarian_eatery_botanical_gallery/gallery/2.jpg",
+        "../img/restraunts/the_green_reaper_vegetarian_eatery_botanical_gallery/gallery/3.jpg",
+        "../img/restraunts/the_green_reaper_vegetarian_eatery_botanical_gallery/gallery/4.jpg",
+        "../img/restraunts/the_green_reaper_vegetarian_eatery_botanical_gallery/gallery/5.jpg",
+        "../img/restraunts/the_green_reaper_vegetarian_eatery_botanical_gallery/gallery/6.jpg",
+        "../img/restraunts/the_green_reaper_vegetarian_eatery_botanical_gallery/gallery/7.jpg",
     ],
     "reviews": [
         {
@@ -2984,14 +2984,14 @@ const restraunts = [
             { "start": "1130", "end": "2130" }
         ]
     },
-    "image":"img/lvc_vege_restaurant/main.jpg",
+    "image":"../img/restraunts/lvc_vege_restaurant/main.jpg",
     "gallery":[
-        "img/lvc_vege_restaurant/main.jpg",
-        "img/lvc_vege_restaurant/gallery/1.jpg",
-        "img/lvc_vege_restaurant/gallery/2.jpg",
-        "img/lvc_vege_restaurant/gallery/3.jpg",
-        "img/lvc_vege_restaurant/gallery/4.jpg",
-        "img/lvc_vege_restaurant/gallery/5.jpg"
+        "../img/restraunts/lvc_vege_restaurant/main.jpg",
+        "../img/restraunts/lvc_vege_restaurant/gallery/1.jpg",
+        "../img/restraunts/lvc_vege_restaurant/gallery/2.jpg",
+        "../img/restraunts/lvc_vege_restaurant/gallery/3.jpg",
+        "../img/restraunts/lvc_vege_restaurant/gallery/4.jpg",
+        "../img/restraunts/lvc_vege_restaurant/gallery/5.jpg"
     ],
     "reviews": [
         {
@@ -3054,15 +3054,15 @@ const restraunts = [
             { "start": "1200", "end": "0000" }
         ]
     },
-    "image":"img/istanbul_turkish_cuisine/main.jpg",
+    "image":"../img/restraunts/istanbul_turkish_cuisine/main.jpg",
     "gallery":[
-        "img/istanbul_turkish_cuisine/main.jpg",
-        "img/istanbul_turkish_cuisine/gallery/1.jpg",
-        "img/istanbul_turkish_cuisine/gallery/2.jpg",
-        "img/istanbul_turkish_cuisine/gallery/3.jpg",
-        "img/istanbul_turkish_cuisine/gallery/4.jpg",
-        "img/istanbul_turkish_cuisine/gallery/5.jpg",
-        "img/istanbul_turkish_cuisine/gallery/6.jpg"
+        "../img/restraunts/istanbul_turkish_cuisine/main.jpg",
+        "../img/restraunts/istanbul_turkish_cuisine/gallery/1.jpg",
+        "../img/restraunts/istanbul_turkish_cuisine/gallery/2.jpg",
+        "../img/restraunts/istanbul_turkish_cuisine/gallery/3.jpg",
+        "../img/restraunts/istanbul_turkish_cuisine/gallery/4.jpg",
+        "../img/restraunts/istanbul_turkish_cuisine/gallery/5.jpg",
+        "../img/restraunts/istanbul_turkish_cuisine/gallery/6.jpg"
     ],
     "reviews": [
         {
@@ -3151,17 +3151,17 @@ const restraunts = [
             }
         ]
     },
-    "image": "img/sungei_road_laksa/main.jpg",
+    "image": "../img/restraunts/sungei_road_laksa/main.jpg",
     "gallery": [
-        "img/sungei_road_laksa/main.jpg",
-        "img/sungei_road_laksa/gallery/1.jpg",
-        "img/sungei_road_laksa/gallery/2.jpg",
-        "img/sungei_road_laksa/gallery/3.jpg",
-        "img/sungei_road_laksa/gallery/4.jpg",
-        "img/sungei_road_laksa/gallery/5.jpg",
-        "img/sungei_road_laksa/gallery/6.jpg",
-        "img/sungei_road_laksa/gallery/7.jpg",
-        "img/sungei_road_laksa/gallery/8.jpg"
+        "../img/restraunts/sungei_road_laksa/main.jpg",
+        "../img/restraunts/sungei_road_laksa/gallery/1.jpg",
+        "../img/restraunts/sungei_road_laksa/gallery/2.jpg",
+        "../img/restraunts/sungei_road_laksa/gallery/3.jpg",
+        "../img/restraunts/sungei_road_laksa/gallery/4.jpg",
+        "../img/restraunts/sungei_road_laksa/gallery/5.jpg",
+        "../img/restraunts/sungei_road_laksa/gallery/6.jpg",
+        "../img/restraunts/sungei_road_laksa/gallery/7.jpg",
+        "../img/restraunts/sungei_road_laksa/gallery/8.jpg"
     ],
     "reviews": [
         {
@@ -3239,15 +3239,15 @@ const restraunts = [
             { "start": "1100", "end": "2200" }
         ]
     },
-    "image":"img/al-kawthar_restaurant_kuantan/main.jpg",
+    "image":"../img/restraunts/al-kawthar_restaurant_kuantan/main.jpg",
     "gallery":[
-        "img/al-kawthar_restaurant_kuantan/main.jpg",
-        "img/al-kawthar_restaurant_kuantanu/gallery/1.jpg",
-        "img/al-kawthar_restaurant_kuantan/gallery/2.jpg",
-        "img/al-kawthar_restaurant_kuantan/gallery/3.jpg",
-        "img/al-kawthar_restaurant_kuantan/gallery/4.jpg",
-        "img/al-kawthar_restaurant_kuantan/gallery/5.jpg",
-        "img/al-kawthar_restaurant_kuantan/gallery/6.jpg"
+        "../img/restraunts/al-kawthar_restaurant_kuantan/main.jpg",
+        "../img/restraunts/al-kawthar_restaurant_kuantan/gallery/1.jpg",
+        "../img/restraunts/al-kawthar_restaurant_kuantan/gallery/2.jpg",
+        "../img/restraunts/al-kawthar_restaurant_kuantan/gallery/3.jpg",
+        "../img/restraunts/al-kawthar_restaurant_kuantan/gallery/4.jpg",
+        "../img/restraunts/al-kawthar_restaurant_kuantan/gallery/5.jpg",
+        "../img/restraunts/al-kawthar_restaurant_kuantan/gallery/6.jpg"
     ],
     "reviews": [
         {
@@ -3330,12 +3330,12 @@ const restraunts = [
                 { "start": "1115", "end": "2230" }
             ],
         },
-        "image": "img/2013_seafood_restaurant_bukit_raja/main.jpg", // Main FOOTER image of Restraunt
+        "image": "../img/restraunts/2013_seafood_restaurant_bukit_raja/main.jpg", // Main FOOTER image of Restraunt
         "gallery": [ // Additional image of Restraunt
-            "img/2013_seafood_restaurant_bukit_raja/main.jpg",
-            "img/2013_seafood_restaurant_bukit_raja/gallery/1.jpg",
-            "img/2013_seafood_restaurant_bukit_raja/gallery/2.jpg",
-            "img/2013_seafood_restaurant_bukit_raja/gallery/3.jpg"
+            "../img/restraunts/2013_seafood_restaurant_bukit_raja/main.jpg",
+            "../img/restraunts/2013_seafood_restaurant_bukit_raja/gallery/1.jpg",
+            "../img/restraunts/2013_seafood_restaurant_bukit_raja/gallery/2.jpg",
+            "../img/restraunts/2013_seafood_restaurant_bukit_raja/gallery/3.jpg"
 
         ],
         "reviews": [
@@ -3400,12 +3400,12 @@ const restraunts = [
                 { "start": "1315", "end": "2245" }
             ],
         },
-        "image": "img/my_burgerlab_sunwayuni/main.jpg", // Main FOOTER image of Restraunt
+        "image": "../img/restraunts/my_burgerlab_sunwayuni/main.jpg", // Main FOOTER image of Restraunt
         "gallery": [ // Additional image of Restraunt
-            "img/my_burgerlab_sunwayuni/main.jpg",
-            "img/my_burgerlab_sunwayuni/gallery/1.jpg",
-            "img/my_burgerlab_sunwayuni/gallery/2.jpg",
-            "img/my_burgerlab_sunwayuni/gallery/3.jpg"
+            "../img/restraunts/my_burgerlab_sunwayuni/main.jpg",
+            "../img/restraunts/my_burgerlab_sunwayuni/gallery/1.jpg",
+            "../img/restraunts/my_burgerlab_sunwayuni/gallery/2.jpg",
+            "../img/restraunts/my_burgerlab_sunwayuni/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -3469,12 +3469,12 @@ const restraunts = [
                 { "start": "1115", "end": "2130" }
             ],
         },
-        "image": "img/ipoh_tuck_kee/main.jpg", // Main FOOTER image of Restraunt
+        "image": "../img/restraunts/ipoh_tuck_kee/main.jpg", // Main FOOTER image of Restraunt
         "gallery": [ // Additional image of Restraunt
-            "img/ipoh_tuck_kee/main.jpg",
-            "img/ipoh_tuck_kee/gallery/1.jpg",
-            "img/ipoh_tuck_kee/gallery/2.jpg",
-            "img/ipoh_tuck_kee/gallery/3.jpg"
+            "../img/restraunts/ipoh_tuck_kee/main.jpg",
+            "../img/restraunts/ipoh_tuck_kee/gallery/1.jpg",
+            "../img/restraunts/ipoh_tuck_kee/gallery/2.jpg",
+            "../img/restraunts/ipoh_tuck_kee/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -3538,12 +3538,12 @@ const restraunts = [
                 { "start": "1115", "end": "1515" }
             ]
         },
-        "image": "img/wheelers_penang/main.jpg",
+        "image": "../img/restraunts/wheelers_penang/main.jpg",
         "gallery": [
-            "img/wheelers_penang/main.jpg",
-            "img/wheelers_penang/gallery/1.jpg",
-            "img/wheelers_penang/gallery/2.jpg",
-            "img/wheelers_penang/gallery/3.jpg"
+            "../img/restraunts/wheelers_penang/main.jpg",
+            "../img/restraunts/wheelers_penang/gallery/1.jpg",
+            "../img/restraunts/wheelers_penang/gallery/2.jpg",
+            "../img/restraunts/wheelers_penang/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -3606,12 +3606,12 @@ const restraunts = [
                 { "start": "1115", "end": "2115" }
             ]
         },
-        "image": "img/heun_kee_claypot_chicken_rice/main.jpg",
+        "image": "../img/restraunts/heun_kee_claypot_chicken_rice/main.jpg",
         "gallery": [
-            "img/heun_kee_claypot_chicken_rice/main.jpg",
-            "img/heun_kee_claypot_chicken_rice/gallery/1.jpg",
-            "img/heun_kee_claypot_chicken_rice/gallery/2.jpg",
-            "img/heun_kee_claypot_chicken_rice/gallery/3.jpg"
+            "../img/restraunts/heun_kee_claypot_chicken_rice/main.jpg",
+            "../img/restraunts/heun_kee_claypot_chicken_rice/gallery/1.jpg",
+            "../img/restraunts/heun_kee_claypot_chicken_rice/gallery/2.jpg",
+            "../img/restraunts/heun_kee_claypot_chicken_rice/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -3664,12 +3664,12 @@ const restraunts = [
                 { "start": "0730", "end": "1500" }
             ]
         },
-        "image": "img/pulp_cafe_bangsar/main.jpg",
+        "image": "../img/restraunts/pulp_cafe_bangsar/main.jpg",
         "gallery": [
-            "img/pulp_cafe_bangsar/main.jpg",
-            "img/pulp_cafe_bangsar/gallery/1.jpg",
-            "img/pulp_cafe_bangsar/gallery/2.jpg",
-            "img/pulp_cafe_bangsar/gallery/3.jpg"
+            "../img/restraunts/pulp_cafe_bangsar/main.jpg",
+            "../img/restraunts/pulp_cafe_bangsar/gallery/1.jpg",
+            "../img/restraunts/pulp_cafe_bangsar/gallery/2.jpg",
+            "../img/restraunts/pulp_cafe_bangsar/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -3723,12 +3723,12 @@ const restraunts = [
                 { "start": "1000", "end": "2200" }
             ]
         },
-        "image": "img/sri_nirwana_maju/main.jpg",
+        "image": "../img/restraunts/sri_nirwana_maju/main.jpg",
         "gallery": [
-            "img/sri_nirwana_maju/main.jpg",
-            "img/sri_nirwana_maju/gallery/1.jpg",
-            "img/sri_nirwana_maju/gallery/2.jpg",
-            "img/sri_nirwana_maju/gallery/3.jpg"
+            "../img/restraunts/sri_nirwana_maju/main.jpg",
+            "../img/restraunts/sri_nirwana_maju/gallery/1.jpg",
+            "../img/restraunts/sri_nirwana_maju/gallery/2.jpg",
+            "../img/restraunts/sri_nirwana_maju/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -3796,12 +3796,12 @@ const restraunts = [
                 { "start": "0700", "end": "2330" }
             ]
         },
-        "image": "img/restoran_kapitan_penang/main.jpg",
+        "image": "../img/restraunts/restoran_kapitan_penang/main.jpg",
         "gallery": [
-            "img/restoran_kapitan_penang/main.jpg",
-            "img/restoran_kapitan_penang/gallery/1.jpg",
-            "img/restoran_kapitan_penang/gallery/2.jpg",
-            "img/restoran_kapitan_penang/gallery/3.jpg"
+            "../img/restraunts/restoran_kapitan_penang/main.jpg",
+            "../img/restraunts/restoran_kapitan_penang/gallery/1.jpg",
+            "../img/restraunts/restoran_kapitan_penang/gallery/2.jpg",
+            "../img/restraunts/restoran_kapitan_penang/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -3869,12 +3869,12 @@ const restraunts = [
                 { "start": "1100", "end": "2200" }
             ]
         },
-        "image": "img/chakra_restaurant_jb/main.jpg",
+        "image": "../img/restraunts/chakra_restaurant_jb/main.jpg",
         "gallery": [
-            "img/chakra_restaurant_jb/main.jpg",
-            "img/chakra_restaurant_jb/gallery/1.jpg",
-            "img/chakra_restaurant_jb/gallery/2.jpg",
-            "img/chakra_restaurant_jb/gallery/3.jpg"
+            "../img/restraunts/chakra_restaurant_jb/main.jpg",
+            "../img/restraunts/chakra_restaurant_jb/gallery/1.jpg",
+            "../img/restraunts/chakra_restaurant_jb/gallery/2.jpg",
+            "../img/restraunts/chakra_restaurant_jb/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -3943,12 +3943,12 @@ const restraunts = [
                 { "start": "1130", "end": "2230" }
             ]
         },
-        "image": "img/miga_korean_bbq_penang/main.jpg",
+        "image": "../img/restraunts/miga_korean_bbq_penang/main.jpg",
         "gallery": [
-            "img/miga_korean_bbq_penang/main.jpg",
-            "img/miga_korean_bbq_penang/gallery/1.jpg",
-            "img/miga_korean_bbq_penang/gallery/2.jpg",
-            "img/miga_korean_bbq_penang/gallery/3.jpg"
+            "../img/restraunts/miga_korean_bbq_penang/main.jpg",
+            "../img/restraunts/miga_korean_bbq_penang/gallery/1.jpg",
+            "../img/restraunts/miga_korean_bbq_penang/gallery/2.jpg",
+            "../img/restraunts/miga_korean_bbq_penang/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -4016,12 +4016,12 @@ const restraunts = [
                 { "start": "1130", "end": "2230" }
             ]
         },
-        "image": "img/nam_moon_korean_bbq_jb/main.jpg",
+        "image": "../img/restraunts/nam_moon_korean_bbq_jb/main.jpg",
         "gallery": [
-            "img/nam_moon_korean_bbq_jb/main.jpg",
-            "img/nam_moon_korean_bbq_jb/gallery/1.jpg",
-            "img/nam_moon_korean_bbq_jb/gallery/2.jpg",
-            "img/nam_moon_korean_bbq_jb/gallery/3.jpg"
+            "../img/restraunts/nam_moon_korean_bbq_jb/main.jpg",
+            "../img/restraunts/nam_moon_korean_bbq_jb/gallery/1.jpg",
+            "../img/restraunts/nam_moon_korean_bbq_jb/gallery/2.jpg",
+            "../img/restraunts/nam_moon_korean_bbq_jb/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -4089,12 +4089,12 @@ const restraunts = [
                 { "start": "0900", "end": "1700" }
             ]
         },
-        "image": "img/kneading_peace_cafe_melaka/main.jpg",
+        "image": "../img/restraunts/kneading_peace_cafe_melaka/main.jpg",
         "gallery": [
-            "img/kneading_peace_cafe_melaka/main.jpg",
-            "img/kneading_peace_cafe_melaka/gallery/1.jpg",
-            "img/kneading_peace_cafe_melaka/gallery/2.jpg",
-            "img/kneading_peace_cafe_melaka/gallery/3.jpg"
+            "../img/restraunts/kneading_peace_cafe_melaka/main.jpg",
+            "../img/restraunts/kneading_peace_cafe_melaka/gallery/1.jpg",
+            "../img/restraunts/kneading_peace_cafe_melaka/gallery/2.jpg",
+            "../img/restraunts/kneading_peace_cafe_melaka/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -4162,12 +4162,12 @@ const restraunts = [
                 { "start": "1000", "end": "2200" }
             ]
         },
-        "image": "img/living_seed_vegetarian_kk/main.jpg",
+        "image": "../img/restraunts/living_seed_vegetarian_kk/main.jpg",
         "gallery": [
-            "img/living_seed_vegetarian_kk/main.jpg",
-            "img/living_seed_vegetarian_kk/gallery/1.jpg",
-            "img/living_seed_vegetarian_kk/gallery/2.jpg",
-            "img/living_seed_vegetarian_kk/gallery/3.jpg"
+            "../img/restraunts/living_seed_vegetarian_kk/main.jpg",
+            "../img/restraunts/living_seed_vegetarian_kk/gallery/1.jpg",
+            "../img/restraunts/living_seed_vegetarian_kk/gallery/2.jpg",
+            "../img/restraunts/living_seed_vegetarian_kk/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -4236,12 +4236,12 @@ const restraunts = [
 
             ]
         },
-        "image": "img/al_dente_melaka/main.jpg",
+        "image": "../img/restraunts/al_dente_melaka/main.jpg",
         "gallery": [
-            "img/al_dente_melaka/main.jpg",
-            "img/al_dente_melaka/gallery/1.jpg",
-            "img/al_dente_melaka/gallery/2.jpg",
-            "img/al_dente_melaka/gallery/3.jpg"
+            "../img/restraunts/al_dente_melaka/main.jpg",
+            "../img/restraunts/al_dente_melaka/gallery/1.jpg",
+            "../img/restraunts/al_dente_melaka/gallery/2.jpg",
+            "../img/restraunts/al_dente_melaka/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -4309,12 +4309,12 @@ const restraunts = [
                 { "start": "1100", "end": "0000" }
             ]
         },
-        "image": "img/hadramout_paradise_restaurant/main.jpg",
+        "image": "../img/restraunts/hadramout_paradise_restaurant/main.jpg",
         "gallery": [
-            "img/hadramout_paradise_restaurant/main.jpg",
-            "img/hadramout_paradise_restaurant/gallery/1.jpg",
-            "img/hadramout_paradise_restaurant/gallery/2.jpg",
-            "img/hadramout_paradise_restaurant/gallery/3.jpg"
+            "../img/restraunts/hadramout_paradise_restaurant/main.jpg",
+            "../img/restraunts/hadramout_paradise_restaurant/gallery/1.jpg",
+            "../img/restraunts/hadramout_paradise_restaurant/gallery/2.jpg",
+            "../img/restraunts/hadramout_paradise_restaurant/gallery/3.jpg"
         ],
         "reviews": [
             {
@@ -4353,9 +4353,7 @@ const restraunts = [
     }
 ]
 
-
-
-// These const are for the buttons
+// These const are for the buttons (Assumes these elements exist in the HTML)
 const listElement = document.getElementById('restaurant-list');
 const locationFilter = document.getElementById('location-filter');
 const priceFilter = document.getElementById('price-filter');
@@ -4363,25 +4361,49 @@ const cuisineFilter = document.getElementById('cuisine-filter');
 const applyButton = document.getElementById('apply-button');
 
 function populateFilters() {
+    // Helper to hide or show the entire filter group based on options availability
+    const checkAndToggleVisibility = (options, select) => {
+        if (!select) return;
+
+        // Use .closest() to find the parent div with class 'filter-group'
+        const filterGroup = select.closest('.filter-group');
+        if (!filterGroup) return;
+
+        if (options.length === 0) {
+            // Hide the entire filter group if there are no options
+            filterGroup.style.display = 'none';
+        } else {
+            // Ensure the filter group is visible 
+            filterGroup.style.display = 'flex'; 
+        }
+    };
+
     // 1. Filter out null, undefined, and whitespace-only location strings
     const locations = [...new Set(restraunts
         .map(r => r.location)
-        .filter(loc => loc && String(loc).trim() !== '')
+        // **FILTERS OUT EMPTY STRINGS/NULL VALUES**
+        .filter(loc => loc && String(loc).trim() !== '') 
     )].sort();
 
     // 2. Filter out null, undefined, and whitespace-only price range strings
     const prices = [...new Set(restraunts
         .map(r => r.price_range)
+        // **FILTERS OUT EMPTY STRINGS/NULL VALUES**
         .filter(price => price && String(price).trim() !== '')
     )].sort();
 
     // 3. Filter out null, undefined, and whitespace-only cuisine strings 
-    //    (both the cuisine array itself and the individual entries)
     const cuisines = [...new Set(restraunts
         .flatMap(r => r.cuisine)
+        // **FILTERS OUT EMPTY STRINGS/NULL VALUES**
         .filter(cuisine => cuisine && String(cuisine).trim() !== '')
     )].sort();
 
+    // Check and toggle visibility (hides if no valid options exist)
+    checkAndToggleVisibility(locations, locationFilter);
+    checkAndToggleVisibility(prices, priceFilter);
+    checkAndToggleVisibility(cuisines, cuisineFilter);
+    
     const addOption = (select, value) => {
         const option = document.createElement('option');
         option.value = value;
@@ -4389,12 +4411,15 @@ function populateFilters() {
         select.appendChild(option);
     };
 
+    // Prepare dropdowns with the "All" option
     [locationFilter, priceFilter, cuisineFilter].forEach(select => {
-        select.innerHTML = '';
-        const allOption = document.createElement('option');
-        allOption.value = '';
-        allOption.textContent = 'All';
-        select.appendChild(allOption);
+        if (select) { // Safety check
+            select.innerHTML = '';
+            const allOption = document.createElement('option');
+            allOption.value = '';
+            allOption.textContent = 'All';
+            select.appendChild(allOption);
+        }
     });
 
     locations.forEach(loc => addOption(locationFilter, loc));
@@ -4422,9 +4447,9 @@ function loadFiltersFromURL() {
  * Updates URL parameters and re-renders the list based on current filter values.
  */
 window.applyFilters = function() {
-    const location = locationFilter.value;
-    const price = priceFilter.value;
-    const cuisine = cuisineFilter.value;
+    const location = locationFilter ? locationFilter.value : '';
+    const price = priceFilter ? priceFilter.value : '';
+    const cuisine = cuisineFilter ? cuisineFilter.value : '';
 
     const params = new URLSearchParams();
     if (location) params.set('location', location);
@@ -4438,19 +4463,29 @@ window.applyFilters = function() {
 }
 
 /**
- * Filters the restaurants and renders them to the DOM with links to restraunt.html.
+ * Filters the restaurants and renders them to the DOM with links to restraunt_detail.html.
  */
 function renderRestaurants(location, price, cuisine) {
-    if (!listElement) return; // Only run on index.html
+    if (!listElement || typeof restraunts === 'undefined') {
+        return; 
+    }
 
     let filteredList = restraunts.filter(restaurant => {
-        const locationMatch = !location || restaurant.location === location;
-        const priceMatch = !price || restaurant.price_range === price;
-        const cuisineMatch = !cuisine || restaurant.cuisine.includes(cuisine);
+        // Exclude the empty template from rendering a card if it has no name
+        if (!restaurant.name && !restaurant.slug) return false;
+        
+        const restaurantLocation = restaurant.location || '';
+        const restaurantPrice = restaurant.price_range || '';
+        const restaurantCuisines = restaurant.cuisine || [];
+
+        const locationMatch = !location || restaurantLocation === location;
+        const priceMatch = !price || restaurantPrice === price;
+        const cuisineMatch = !cuisine || restaurantCuisines.includes(cuisine); 
+        
         return locationMatch && priceMatch && cuisineMatch;
     });
 
-    listElement.innerHTML = '';
+    listElement.innerHTML = ''; 
 
     if (filteredList.length === 0) {
         listElement.innerHTML = '<p>No restaurants found matching your criteria. Try different filters.</p>';
@@ -4458,34 +4493,36 @@ function renderRestaurants(location, price, cuisine) {
     }
 
     filteredList.forEach(restaurant => {
-        if(restaurant.locale.length != 0) {
+        // Link targets the correct detail page
         const link = document.createElement('a');
-        link.href = `restraunt.html?slug=${restaurant.slug}`;
+        link.href = `restraunt_detail.html?slug=${restaurant.slug}`;
         link.style.textDecoration = 'none';
         link.style.color = 'inherit';
 
         const card = document.createElement('div');
         card.className = 'restaurant-card';
         
-        const cuisineTags = restaurant.cuisine.map(c => `<span class="cuisine-tag">${c}</span>`).join('');
+        const localeDisplay = restaurant.locale && String(restaurant.locale).trim() !== '' ? restaurant.locale : 'N/A';
+        const cuisineTags = (restaurant.cuisine || [])
+            .map(c => `<span class="cuisine-tag">${c}</span>`)
+            .join('');
         
         card.innerHTML = `
-            <h3>${restaurant.name}</h3>
-            <p>📍 Locale: ${restaurant.locale} (${restaurant.location})</p>
-            <p>💰 Price: RM${restaurant.price_range}</p>
-            <p>⭐️ Rating: ${restaurant.average_rating} (${restaurant.review_count} reviews)</p>
+            <h3>${restaurant.name || 'N/A'}</h3>
+            <p>📍 Locale: ${localeDisplay} (${restaurant.location || 'Unknown'})</p>
+            <p>💰 Price: RM${restaurant.price_range || 'N/A'}</p>
+            <p>⭐️ Rating: ${restaurant.average_rating || 'N/A'} (${restaurant.review_count || 0} reviews)</p>
             <p>🥙 Cuisines: ${cuisineTags}</p>
         `;
 
         link.appendChild(card);
         listElement.appendChild(link);
-        }
     });
 }
 
 // Functions for reset filters button
 window.resetFilters = function() {
-    // 1. Resetting the variables to blankspace a.k.a clearing filter fields
+    // 1. Resetting the filter fields
     if (locationFilter) locationFilter.value = '';
     if (priceFilter) priceFilter.value = '';
     if (cuisineFilter) cuisineFilter.value = '';
@@ -4500,8 +4537,14 @@ window.resetFilters = function() {
 
 // --- Initialization ---
 document.addEventListener('DOMContentLoaded', () => {
+    // Check if the list element is present (i.e., we are on the listing page)
     if (document.getElementById('restaurant-list')) {
         populateFilters();
         loadFiltersFromURL();
+        
+        // Explicitly attach event listener to the apply button
+        if (applyButton) {
+            applyButton.addEventListener('click', window.applyFilters);
+        }
     }
 });
