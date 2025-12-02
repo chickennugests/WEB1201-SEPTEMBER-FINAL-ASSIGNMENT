@@ -1,71 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title id="cv-title">CV | Loading...</title>
-  <link rel="stylesheet" href="../css/style.css"> 
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Page | CRFOODS</title>
+  <link rel="stylesheet" href="../css/style.css">
   <style>
-    body { margin: 0; font-family: Arial, sans-serif; background: #f4f4f4; }
-    .container { width: 80%; margin: 40px auto; background: white; display: flex; box-shadow: 0px 0px 12px rgba(0,0,0,0.1); }
-    .left { width: 30%; background: #2b3a55; color: white; padding: 30px; text-align: center; }
-    .left img { width: 70%; border-radius: 10px; margin-bottom: 20px; }
-    .right { width: 70%; padding: 40px; }
-    h2 { margin: 0 0 10px 0; color: #2b3a55; }
-    .section-title { font-size: 20px; margin-top: 20px; margin-bottom: 10px; color: #333; border-bottom: 2px solid #ddd; padding-bottom: 5px; }
-    .info { line-height: 1.6; margin-bottom: 8px; }
-    .left img:hover { transform: scale(1.05); box-shadow: 0 4px 16px rgba(255, 255, 255, 0.4); }
-    .education-item, .experience-item { margin-bottom: 5px; }
+    body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; }
+    header nav { background: #2b3a55; padding: 15px; text-align: center; }
+    header nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; }
+    header nav a:hover { text-decoration: underline; }
+
+    h1 { text-align: center; color: #2b3a55; margin-top: 30px; }
+
+    .team-container { 
+      display: grid; 
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+      gap: 20px; 
+      width: 80%; 
+      margin: 40px auto; 
+    }
+
+    .team-card { 
+      background: white; 
+      padding: 20px; 
+      border-radius: 10px; 
+      box-shadow: 0 0 12px rgba(0,0,0,0.1); 
+      text-align: center; 
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .team-card:hover { 
+      transform: scale(1.05); 
+      box-shadow: 0 4px 16px rgba(0,0,0,0.2); 
+    }
+
+    .team-card img { width: 120px; border-radius: 50%; margin-bottom: 15px; }
+    .team-card h3 { margin: 10px 0 5px 0; color: #2b3a55; }
+    .team-card p { margin: 0; font-size: 14px; color: #555; }
+    .team-card a { display: inline-block; margin-top: 10px; text-decoration: none; color: #2b3a55; font-weight: bold; }
+    .team-card a:hover { text-decoration: underline; }
   </style>
 </head>
-
 <body>
-  <header>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="restaurant.html">Restaurants</a>
-      <a href="booking.html">Your Bookings</a>
-      <a href="contact.html">Enquires</a>
-      <a href="login.html">Login</a>
-      <a href="teampage.html">Team Page</a>
-    </nav>
-  </header>
-  <main>
-    <div class="container">
-      <div class="left">
-        <img id="profile-photo" src="" alt="Profile Photo">
-        <h2 id="person-name"></h2>
-        <p id="person-details"></p>
-        <br>
 
-        <h3>Contact</h3>
-        <p id="person-email">Email: </p>
-        <p id="person-phone">Phone: </p>
-        <p id="person-id">ID: </p>
-      </div>
+<header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="restaurant.html">Restaurants</a>
+    <a href="booking.html">Your Bookings</a>
+    <a href="contact.html">Enquiries</a>
+    <a href="login.html">Login</a>
+    <a href="teampage.html">Team Page</a>
+  </nav>
+</header>
 
-      <div class="right">
-        <h2 id="profile-heading">Profile</h2>
-        <p id="about-me-info" class="info"></p>
+<h1>Meet Our Team</h1>
 
-        <div class="section-title">Skills</div>
-        <ul id="skills-list"></ul>
+<div class="team-container" id="team-container">
+  
+</div>
 
-        <div class="section-title">Education</div>
-        <div id="education-section"></div>
+<footer style="text-align:center; padding:20px; background:#2b3a55; color:white;">
+  <p>© 2025 CRFOODS</p>
+</footer>
 
-        <div class="section-title">Experience</div>
-        <div id="experience-section"></div>
-      </div>
-    </div>
-  </main>
+<script src="../js/cv.js"></script>
+<script>
+  const container = document.getElementById('team-container');
 
-  <script src="cv.js"></script> 
-  <script src="cv-loader.js"></script>
+  cv.forEach(member => {
+    const card = document.createElement('div');
+    card.className = 'team-card';
 
-  <footer>
-    <p>© 2025 CRFOODS</p>
-  </footer>
+    card.innerHTML = `
+      <img src="${member.profile_pic}" alt="${member.name}">
+      <h3>${member.name}</h3>
+      <p>${member.details}</p>
+      <a href="cv.html?profile=${member.slug}">View CV</a>
+    `;
+
+    container.appendChild(card);
+  });
+</script>
+
 </body>
 </html>

@@ -1,61 +1,44 @@
-function loadCV() {
-    const urlParams = new URLSearchParams(window.location.search);
-    const studentId = urlParams.get('id'); 
 
-    if (!studentId) {
-        document.getElementById('profile-heading').textContent = "Error: No Student ID Provided";
-        document.getElementById('about-me-info').textContent = "Please navigate back to the team page.";
-        return;
-    }
+const params = new URLSearchParams(window.location.search);
+const slug = params.get("profile");
+const person = cv.find(p => p.slug === slug);
 
-    const personData = cv.find(person => person.stu_id === studentId);
-
-    if (!personData) {
-        document.getElementById('profile-heading').textContent = "Error: Profile Not Found";
-        document.getElementById('about-me-info').textContent = `The profile for ID ${studentId} does not exist in the data source.`;
-        return;
-    }
-
-    document.getElementById('cv-title').textContent = `CV | ${personData.name}`;
-
-    document.getElementById('person-name').textContent = personData.name;
-    document.getElementById('person-details').textContent = personData.details;
-    document.getElementById('person-email').textContent = `Email: ${personData.email}`;
-    document.getElementById('person-id').textContent = `ID: ${personData.stu_id}`;
-    
-    const phoneElement = document.getElementById('person-phone');
-    phoneElement.textContent = personData.phone ? `Phone: ${personData.phone}` : 'Phone: N/A';
-
-    document.getElementById('profile-photo').src = personData.profile_pic;
-    document.getElementById('profile-photo').alt = `${personData.name}'s Profile Photo`;
-
-    document.getElementById('about-me-info').textContent = personData.about_me;
-
-    const skillsList = document.getElementById('skills-list');
-    skillsList.innerHTML = ''; 
-    personData.skills.forEach(skill => {
-        const li = document.createElement('li');
-        li.textContent = skill;
-        skillsList.appendChild(li);
-    });
-
-    const educationSection = document.getElementById('education-section');
-    educationSection.innerHTML = '';
-    personData.education.forEach(edu => {
-        const p = document.createElement('p');
-        p.className = 'info education-item';
-        p.textContent = edu;
-        educationSection.appendChild(p);
-    });
-
-    const experienceSection = document.getElementById('experience-section');
-    experienceSection.innerHTML = '';
-    personData.experience.forEach(exp => {
-        const p = document.createElement('p');
-        p.className = 'info experience-item';
-        p.textContent = exp;
-        experienceSection.appendChild(p);
-    });
+if (!person) {
+    document.body.innerHTML = "<h1>Profile Not Found</h1>";
+    throw new Error("Profile not found");
 }
 
-window.onload = loadCV;
+document.getElementById("cv-title").innerText = `CV | ${person.name}`;
+document.getElementById("person-name").innerText = person.name;
+document.getElementById("person-details").innerText = person.details;
+document.getElementById("profile-photo").src = person.profile_pic;
+document.getElementById("person-email").innerText = "Email: " + person.email;
+document.getElementById("person-phone").innerText = "Phone: N/A";
+document.getElementById("person-id").innerText = "ID: " + person.stu_id;
+document.getElementById("about-me-info").innerText = person.about_me;
+
+const skillsList = document.getElementById("skills-list");
+skillsList.innerHTML = "";
+person.skills.forEach(skill => {
+    const li = document.createElement("li");
+    li.innerText = skill;
+    skillsList.appendChild(li);
+});
+
+const eduSection = document.getElementById("education-section");
+eduSection.innerHTML = "";
+person.education.forEach(e => {
+    const div = document.createElement("div");
+    div.className = "education-item";
+    div.innerText = e;
+    eduSection.appendChild(div);
+});
+
+const expSection = document.getElementById("experience-section");
+expSection.innerHTML = "";
+person.experience.forEach(ex => {
+    const div = document.createElement("div");
+    div.className = "experience-item";
+    div.innerText = ex;
+    expSection.appendChild(div);
+});
