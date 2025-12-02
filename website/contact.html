@@ -4,149 +4,150 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cr Food | Contact Us</title>
+
   <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #fff8f5;
-            margin: 0;
-            padding: 0;
-            color: #5a3825;
-        }
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-        ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            display: flex;
-            gap: 20px;
-        }
-        header {
-            background-color: #fdf4ef;
-            padding: 15px 30px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-        header nav h1 {
-            display: inline-block;
-            margin: 0;
-        }
-        header nav ul {
-            float: right;
-        }
-        header nav ul li a.active {
-            font-weight: bold;
-            color: #c7795e;
-        }
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #fff8f5;
+        margin: 0;
+        padding: 0;
+        color: #5a3825;
+    }
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+    ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        gap: 20px;
+    }
+    header {
+        background-color: #fdf4ef;
+        padding: 15px 30px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    header nav h1 {
+        display: inline-block;
+        margin: 0;
+    }
+    header nav ul {
+        float: right;
+    }
+    header nav ul li a.active {
+        font-weight: bold;
+        color: #c7795e;
+    }
 
-        .contact-us-section {
-            padding: 60px 20px;
-        }
-        .form-header h2 {
-            text-align: center;
-            font-size: 36px; 
-            font-weight: 700;
-            margin-bottom: 15px;
-        }
-        .form-header .underline {
-            width: 80px; 
-            height: 4px;
-            background: #d8a67b;
-            display: block;
-            margin: 0 auto 40px;
-            border-radius: 3px;
-        }
-        .contact-us-container {
-            max-width: 1000px; 
-            margin: 0 auto;
-        }
-        .enquiry-form-card {
-            background-color: #fff4ef;
-            padding: 40px; 
-            border-radius: 16px; 
-            box-shadow: 0 6px 12px rgba(0,0,0,0.08); 
-        }
-        .form-group {
-            margin-bottom: 25px; 
-        }
-        .input-field-wrapper input,
-        .input-field-wrapper textarea {
-            width: 100%;
-            padding: 18px; 
-            border: 1px solid #f2d4c3;
-            border-radius: 14px; 
-            outline: none;
-            font-size: 16px; 
-            margin-bottom: 12px;
-        }
-        .input-field-wrapper input:focus,
-        .input-field-wrapper textarea:focus {
-            border-color: #d8a67b;
-            background-color: #fff8f5;
-        }
-        textarea {
-            height: 250px; 
-            width: 100%; 
-            resize: horizontal; 
-            box-sizing: border-box; 
-        }
+    .contact-us-section {
+        padding: 60px 20px;
+    }
+    .form-header h2 {
+        text-align: center;
+        font-size: 36px; 
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+    .form-header .underline {
+        width: 80px; 
+        height: 4px;
+        background: #d8a67b;
+        display: block;
+        margin: 0 auto 40px;
+        border-radius: 3px;
+    }
+    .contact-us-container {
+        max-width: 1000px; 
+        margin: 0 auto;
+    }
+    .enquiry-form-card {
+        background-color: #fff4ef;
+        padding: 40px; 
+        border-radius: 16px; 
+        box-shadow: 0 6px 12px rgba(0,0,0,0.08); 
+    }
+    .form-group {
+        margin-bottom: 25px; 
+    }
+    .input-field-wrapper input,
+    .input-field-wrapper textarea {
+        width: 100%;
+        padding: 18px; 
+        border: 1px solid #f2d4c3;
+        border-radius: 14px; 
+        outline: none;
+        font-size: 16px; 
+        margin-bottom: 12px;
+    }
+    .input-field-wrapper input:focus,
+    .input-field-wrapper textarea:focus {
+        border-color: #d8a67b;
+        background-color: #fff8f5;
+    }
+    textarea {
+        height: 250px; 
+        width: 100%; 
+        resize: horizontal; 
+        box-sizing: border-box; 
+    }
+    .two-columns {
+        display: flex;
+        gap: 20px;
+    }
+    .two-columns input {
+        flex: 1;
+    }
+    .radio-group {
+        display: flex;
+        flex-direction: column;
+        gap: 10px; 
+    }
+    .radio-group label {
+        font-size: 16px;
+        cursor: pointer;
+    }
+    .radio-label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+    }
+    .submit-btn {
+        width: 100%;
+        padding: 18px; 
+        background: #c7795e;
+        border: none;
+        border-radius: 14px;
+        color: white;
+        font-size: 20px; 
+        cursor: pointer;
+        font-weight: 600;
+        transition: 0.25s;
+    }
+    .submit-btn:hover {
+        background: #b06750;
+    }
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        background-color: #fdf4ef;
+        margin-top: 30px;
+    }
+
+    @media (max-width: 700px) {
         .two-columns {
-            display: flex;
-            gap: 20px;
-        }
-        .two-columns input {
-            flex: 1;
-        }
-        .radio-group {
-            display: flex;
             flex-direction: column;
-            gap: 10px; 
         }
-        .radio-group label {
-            font-size: 16px;
-            cursor: pointer;
-        }
-        .radio-label {
-            display: block;
-            margin-bottom: 8px;
-            font-weight: 600;
-        }
-        .submit-btn {
-            width: 100%;
-            padding: 18px; 
-            background: #c7795e;
-            border: none;
-            border-radius: 14px;
-            color: white;
-            font-size: 20px; 
-            cursor: pointer;
-            font-weight: 600;
-            transition: 0.25s;
-        }
-        .submit-btn:hover {
-            background: #b06750;
-        }
+    }
+  </style>
 
-        footer {
-            text-align: center;
-            padding: 25px;
-            background-color: #fdf4ef;
-            margin-top: 30px;
-        }
-
-
-        @media (max-width: 700px) {
-            .two-columns {
-                flex-direction: column;
-            }
-        }
-    </style>
+  <link rel="stylesheet" href="../css/style.css">
 </head>
-<link rel="stylesheet" href="../css/style.css">
-</head>
+
 <body>
-  <header id="main-header">
+<header id="main-header">
     <nav>
       <a href="index.html">Home</a>
       <a href="restaurant.html">Restaurants</a>
@@ -156,6 +157,7 @@
       <a href="teampage.html">Team Page</a>
     </nav>
 </header>
+
 <section class="contact-us-section">
     <div class="form-header">
         <h2>Restaurant Inquiry Form</h2>
@@ -181,11 +183,12 @@
 
                 <div class="form-group">
                     <div class="input-field-wrapper">
-                        <input type="tel" 
-                               name="phone" 
-                               placeholder="Phone Number (10–15 digits)" 
-                               pattern="^[0-9]{10,15}$" 
-                               title="Phone number must contain only digits (10–15 digits)." 
+                        <input type="text" 
+                               name="phone"
+                               id="phone"
+                               placeholder="Phone Number (e.g. +60123011286)"
+                               pattern="^\+60[0-9]{8,9}$"
+                               title="Phone number must start with +60 and have 9–10 digits in total."
                                required>
                     </div>
                 </div>
@@ -228,7 +231,29 @@
     &copy; 2025 Cr Food | All rights reserved.
 </footer>
 
+<script>
+document.getElementById('phone').addEventListener('input', function (e) {
+    let value = e.target.value;
+
+    if (value.startsWith("+")) {
+        value = "+" + value.slice(1).replace(/\D/g, '');
+    } else {
+        value = value.replace(/\D/g, '');
+    }
+
+    if (value.startsWith("+60") && value.length > 12) {
+        value = value.slice(0, 12);
+    }
+
+    e.target.value = value;
+});
+</script>
+
 </body>
 </html>
+
+
+
+
 
   
