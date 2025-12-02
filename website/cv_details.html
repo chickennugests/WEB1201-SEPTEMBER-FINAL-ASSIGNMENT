@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="cv-title">CV | Loading...</title>
+  <link rel="stylesheet" href="../css/style.css"> 
+
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f4f4; }
+    .container { width: 80%; margin: 40px auto; background: white; display: flex; box-shadow: 0px 0px 12px rgba(0,0,0,0.1); }
+    .left { width: 30%; background: #2b3a55; color: white; padding: 30px; text-align: center; }
+    .left img { width: 70%; border-radius: 10px; margin-bottom: 20px; }
+    .right { width: 70%; padding: 40px; }
+    h2 { margin: 0 0 10px 0; color: #2b3a55; }
+    .section-title { font-size: 20px; margin-top: 20px; margin-bottom: 10px; color: #333; border-bottom: 2px solid #ddd; padding-bottom: 5px; }
+    .info { line-height: 1.6; margin-bottom: 8px; }
+    .left img:hover { transform: scale(1.05); box-shadow: 0 4px 16px rgba(255, 255, 255, 0.4); }
+    .education-item, .experience-item { margin-bottom: 5px; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="restaurant.html">Restaurants</a>
+      <a href="booking.html">Your Bookings</a>
+      <a href="contact.html">Enquires</a>
+      <a href="login.html">Login</a>
+      <a href="teampage.html">Team Page</a>
+    </nav>
+  </header>
+  <main>
+    <div class="container">
+      <div class="left">
+        <img id="profile-photo" src="" alt="Profile Photo">
+        <h2 id="person-name"></h2>
+        <p id="person-details"></p>
+        <br>
+
+        <h3>Contact</h3>
+        <p id="person-email">Email: </p>
+        <p id="person-phone">Phone: </p>
+        <p id="person-id">ID: </p>
+      </div>
+
+      <div class="right">
+        <h2 id="profile-heading">Profile</h2>
+        <p id="about-me-info" class="info"></p>
+
+        <div class="section-title">Skills</div>
+        <ul id="skills-list"></ul>
+
+        <div class="section-title">Education</div>
+        <div id="education-section"></div>
+
+        <div class="section-title">Experience</div>
+        <div id="experience-section"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="cv.js"></script> 
+  <script src="cv-loader.js"></script>
+
+  <footer>
+    <p>© 2025 CRFOODS</p>
+  </footer>
+</body>
+</html>
