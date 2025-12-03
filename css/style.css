@@ -259,17 +259,22 @@ footer {
     margin-top: auto;
 }
 
+.inquiry-options input[type="radio"] {
+    width: auto !important;
+    display: inline-block;
+}
+
 .inquiry-options label {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 250px;      
-    margin: 10px 0;
-    font-size: 16px;
+    width: 260px;   
+    margin-bottom: 10px;
 }
 
-.inquiry-options input[type="radio"] {
-    margin: 0;
-    transform: scale(1.2); 
+.inquiry-options label span {
+    flex: 1;
 }
+
+
 
