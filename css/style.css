@@ -259,22 +259,64 @@ footer {
     margin-top: auto;
 }
 
-.inquiry-options input[type="radio"] {
-    width: auto !important;
-    display: inline-block;
+.inquiry-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
 }
 
 .inquiry-options label {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    width: 260px;   
-    margin-bottom: 10px;
+    gap: 12px;
+    cursor: pointer;
+    padding: 12px 15px;
+    background: var(--chipotle-beige);
+    border-radius: 8px;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    min-height: 50px;
 }
 
-.inquiry-options label span {
-    flex: 1;
+.inquiry-options label:hover {
+    border-color: var(--chipotle-red);
+    background: #f0e9dd;
 }
 
+.inquiry-options input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    flex-shrink: 0;
+    cursor: pointer;
+    accent-color: var(--chipotle-red);
+}
 
+.inquiry-options input[type="radio"]:checked {
+    position: relative;
+}
 
+.inquiry-options input[type="radio"]:checked::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 10px;
+    height: 10px;
+    background: var(--chipotle-red);
+    border-radius: 50%;
+}
+
+.inquiry-options span {
+    font-size: 16px;
+    color: var(--chipotle-brown);
+    font-weight: 500;
+    flex-grow: 1;
+}
+
+.inquiry-options input[type="radio"]:checked + span {
+    color: var(--chipotle-red);
+    font-weight: 600;
+}
