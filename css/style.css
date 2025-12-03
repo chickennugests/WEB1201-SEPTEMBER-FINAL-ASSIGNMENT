@@ -258,3 +258,18 @@ footer {
     letter-spacing: 1px;
     margin-top: auto;
 }
+
+.inquiry-options label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 250px;      
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.inquiry-options input[type="radio"] {
+    margin: 0;
+    transform: scale(1.2); 
+}
+

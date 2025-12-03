@@ -132,12 +132,27 @@
                required>
 
         <label style="font-weight:600;">Type of Inquiry</label>
-        <div style="margin-bottom:15px;">
-          <label><input type="radio" name="inquiry" value="Reservation" required> Reservation</label><br>
-          <label><input type="radio" name="inquiry" value="Catering"> Catering</label><br>
-          <label><input type="radio" name="inquiry" value="Feedback"> Feedback</label><br>
-          <label><input type="radio" name="inquiry" value="Other"> Other</label>
-        </div>
+        <div class="inquiry-options">
+    <label>
+        Reservation
+        <input type="radio" name="inquiry" value="reservation">
+    </label>
+
+    <label>
+        Catering
+        <input type="radio" name="inquiry" value="catering">
+    </label>
+
+    <label>
+        Feedback
+        <input type="radio" name="inquiry" value="feedback">
+    </label>
+
+    <label>
+        Other
+        <input type="radio" name="inquiry" value="other">
+    </label>
+</div>
 
         <input type="number" name="guests" placeholder="Number of Guests (optional)" min="1">
 
