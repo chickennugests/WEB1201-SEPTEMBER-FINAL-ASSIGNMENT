@@ -15,11 +15,12 @@
     <a href="booking.html">Your Bookings</a>
     <a href="contact.html">Enquiries</a>
     <a href="login.html">Login</a>
-    <a href="teampage.html">Team Page</a>
+    <a href="teampage.html" class="active">Team Page</a>
   </nav>
 </header>
 
 <h1>Meet Our Team</h1>
+
 <div class="team-container" id="team-container"></div>
 
 <footer>
@@ -30,18 +31,23 @@
 <script>
 const container = document.getElementById('team-container');
 
-cv.forEach(member => {
-    const card = document.createElement('div');
-    card.className = 'team-card';
-    card.innerHTML = `
-        <img src="${member.profile_pic}" alt="${member.name}">
-        <h3>${member.name}</h3>
-        <p>${member.details}</p>
-        <a href="cv_details.html?profile=${member.slug}">View CV</a>
-    `;
-    container.appendChild(card);
-});
+if(cv.length === 0){
+    container.innerHTML = '<p style="text-align:center; color:#555;">No team members found.</p>';
+} else {
+    cv.slice(0, 4).forEach(member => {
+        const card = document.createElement('div');
+        card.className = 'team-card';
+        card.innerHTML = `
+            <img src="${member.profile_pic}" alt="Profile picture of ${member.name}">
+            <h3>${member.name}</h3>
+            <p>${member.details}</p>
+            <a href="cv_details.html?profile=${encodeURIComponent(member.slug)}">View CV</a>
+        `;
+        container.appendChild(card);
+    });
+}
 </script>
 
 </body>
 </html>
+
