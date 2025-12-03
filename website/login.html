@@ -4,64 +4,21 @@
   <title>Restaurant Booking</title>
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-    header {
-      background-color: hsla(75, 2%, 33%, 0.365);
-      color: white;
-      padding: 15px;
-      position:fixed;
-      width: 100%;
-      top: 0;
-      left: 0;
-      z-index: 1000;
-    }
-
-    nav {
-      color: white;
-      display: flex;
-      justify-content: flex-end;
-      gap: 10px;
-      align-items: flex-start;
-      margin:0 auto; /*0 for top and bottom, auto for left and right*/
-      padding:0 auto;
-    }
-
-    body {
+    .login-body {
       background: white;
       height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
     }
-    footer {
-      background-color: hsla(75, 2%, 33%, 0.365);
-      color: white;
-      padding: 15px;
-      position:fixed;
-      width: 100%;
-      bottom: 0;
-      left: 0;
-      z-index: 1000;
-    }
-
-    .bar {
-      font-size: 24px;
-      font-weight: bold;
-    }
-    .href-decoration {
-      color: white;
-      text-decoration: none;
-    }
     .container {
       background: white;
       width: 400px;
       border-radius: 16px;
       overflow: hidden;
-      box-shadow: 0 15px 35px black; 
+      box-shadow: 0 15px 35px black;
+      align-items: center; 
+      justify-content: center;
     }
 
     .form-box {
@@ -137,20 +94,29 @@
   </style>
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="index.html" class="href-decoration">Home</a>
-      <a href="restaurant.html" class="href-decoration">Restaurants</a>
-      <a href="booking.html" class="href-decoration">Your Bookings</a>
-      <a href="contact.html" class="href-decoration">Enquires</a>
-      <span id="auth-links">
-        <a href="login.html">Login</a>
-      </span>
-      <a href="teampage.html" class="href-decoration">Team Page</a>
-    </nav>
-  </header>
+  <header class="site-header">
+            
+        <nav class="main-nav">
+            <a href="index.html " class="brand-logo">
+                <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
+            </a>
 
-  <main>
+            <ul class="nav-links">
+                <li><a href="restaurant.html">RESTAURANTS</a></li>
+                <li><a href="#">BOOKINGS</a></li>
+                <li><a href="#">CONTACT TEAM</a></li>
+                <li><a href="#">SIGN UP</a></li>
+            </ul>
+
+            <div class="utility-links">
+                <span class="icon" id="auth-links">
+                    <a href="login.html">LOGIN</a>
+                </span> 
+            </div>
+        </nav>
+    </header>
+
+  <main class="login-body">
     <!--Main Container for both-->
     <div class="container">
     <!-- Login Form -->
