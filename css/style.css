@@ -13,11 +13,12 @@
 
 body {
     font-family: var(--font-body);
+    background-color: var(--chipotle-beige); 
     color: var(--chipotle-brown);
-    background-color: var(--chipotle-white);
-    align-items: center;
-    justify-content: center;
-}
+    margin: 0;
+    padding: 0;
+    padding-bottom: 50px;
+    }
 
 a { text-decoration: none; color: inherit; }
 ul { list-style: none; }
