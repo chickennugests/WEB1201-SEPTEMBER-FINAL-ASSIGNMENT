@@ -1,56 +1,62 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Restaurant Booking</title>
-  <link rel="stylesheet" href="../css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRFOOD | Welcome</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="index.html" class="href-decoration">Home</a>
-      <a href="restaurant.html" class="href-decoration">Restaurants</a>
-      <a href="booking.html" class="href-decoration">Your Bookings</a>
-      <a href="contact.html" class="href-decoration">Enquires</a>
-      <span id="auth-links">
-        <a href="login.html">Login</a>
-        </span>
-      <a href="teampage.html" class="href-decoration">Team Page</a>
-    </nav>
-  </header>
 
-  <main>
-    <!-- Page content goes here -->
+    <header class="site-header">
+            
+        <nav class="main-nav">
+            <a href="index.html " class="brand-logo">
+                <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
+            </a>
 
-    <img src="../img/bvlgavilla_restaurant/main.jpg">
-  </main>
-  <script>
-  // This code runs when ANY page loads
-  window.onload = function() {
-    const loggedInUser = localStorage.getItem("loggedInUser");
-    
-    // Find the auth links area (must have id="auth-links")
-    const authLinks = document.getElementById("auth-links");
-    
-    if (loggedInUser) {
-      const user = JSON.parse(loggedInUser);
-      authLinks.innerHTML = `
-        <a href="profile.html" style="color: white; text-decoration: none;">My Profile (${user.name})</a> | 
-        <a href="#" onclick="logout()" style="color: white; text-decoration: none;">Logout</a>
-      `;
-    }
-    // If not logged in → it stays as "Login | Sign Up" (default)
-  };
+            <ul class="nav-links">
+                <li><a href="restaurant.html">RESTAURANTS</a></li>
+                <li><a href="#">BOOKINGS</a></li>
+                <li><a href="#">CONTACT TEAM</a></li>
+                <li><a href="#">SIGN UP</a></li>
+            </ul>
 
-  // Logout function (also needed on every page)
-  function logout() {
-    localStorage.removeItem("loggedInUser");
-    alert("Logged out successfully!");
-    window.location.href = "login.html";  // or "index.html"
-  }
-</script>
+            <div class="utility-links">
+                <a href="#" class="sign-in-btn">
+                    <span class="icon">👤</span> SIGN IN
+                </a>
+            </div>
+        </nav>
+    </header>
 
-  <footer>
-    <p>© 2025 CRFOODS</p>
-  </footer>
+    <section class="hero" style="background-image: url('../img/homepage/indexbp.jpg');">;
+        
+        <div class="hero-overlay"></div> 
+        
+        <div class="hero-content">
+            <h1>WELCOME TO CRFOOD</h1>
+            <p class="sub-text">Book Like a King.</p>
+            
+            <a href="#" class="btn-primary">BOOK NOW</a>
+        </div>
+    </section>
+
+    <section class="promo-banner">
+        <div class="banner-content">
+            <div class="banner-text">
+                <h2>*FOOD SUGGESTION*</h2>
+                <h3>Random 3 Restaurants Pick</h3>
+                <p>Food Chest.</p>
+            </div>
+            
+            <div class="banner-image">
+                <img src="../img/homepage/crchest.jpg" alt="Chest">
+            </div>
+            <a href="#" class="btn-chest">OPEN CHEST</a>
+        </div>
+    </section>
+
 </body>
 </html>
