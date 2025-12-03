@@ -1,44 +1,43 @@
 
 const params = new URLSearchParams(window.location.search);
-const slug = params.get("profile");
-const person = cv.find(p => p.slug === slug);
+const profileSlug = params.get("profile");
 
-if (!person) {
-    document.body.innerHTML = "<h1>Profile Not Found</h1>";
-    throw new Error("Profile not found");
+const profile = cv.find(member => member.slug === profileSlug);
+
+if (profile) {
+    document.title = `CV | ${profile.name}`;
+
+    document.getElementById("profile-photo").src = profile.profile_pic;
+    document.getElementById("person-name").textContent = profile.name;
+    document.getElementById("person-details").textContent = profile.details;
+    document.getElementById("person-email").textContent = "Email: " + profile.email;
+    document.getElementById("person-id").textContent = "ID: " + profile.stu_id;
+
+    document.getElementById("about-me-info").textContent = profile.about_me;
+
+    const skillsList = document.getElementById("skills-list");
+    profile.skills.forEach(skill => {
+        const li = document.createElement("li");
+        li.textContent = skill;
+        skillsList.appendChild(li);
+    });
+
+    const eduSection = document.getElementById("education-section");
+    profile.education.forEach(edu => {
+        const div = document.createElement("div");
+        div.className = "education-item";
+        div.textContent = edu;
+        eduSection.appendChild(div);
+    });
+
+    const expSection = document.getElementById("experience-section");
+    profile.experience.forEach(exp => {
+        const div = document.createElement("div");
+        div.className = "experience-item";
+        div.textContent = exp;
+        expSection.appendChild(div);
+    });
+
+} else {
+    document.body.innerHTML = "<h2 style='text-align:center;margin-top:50px;'>Profile Not Found</h2>";
 }
-
-document.getElementById("cv-title").innerText = `CV | ${person.name}`;
-document.getElementById("person-name").innerText = person.name;
-document.getElementById("person-details").innerText = person.details;
-document.getElementById("profile-photo").src = person.profile_pic;
-document.getElementById("person-email").innerText = "Email: " + person.email;
-document.getElementById("person-phone").innerText = "Phone: N/A";
-document.getElementById("person-id").innerText = "ID: " + person.stu_id;
-document.getElementById("about-me-info").innerText = person.about_me;
-
-const skillsList = document.getElementById("skills-list");
-skillsList.innerHTML = "";
-person.skills.forEach(skill => {
-    const li = document.createElement("li");
-    li.innerText = skill;
-    skillsList.appendChild(li);
-});
-
-const eduSection = document.getElementById("education-section");
-eduSection.innerHTML = "";
-person.education.forEach(e => {
-    const div = document.createElement("div");
-    div.className = "education-item";
-    div.innerText = e;
-    eduSection.appendChild(div);
-});
-
-const expSection = document.getElementById("experience-section");
-expSection.innerHTML = "";
-person.experience.forEach(ex => {
-    const div = document.createElement("div");
-    div.className = "experience-item";
-    div.innerText = ex;
-    expSection.appendChild(div);
-});

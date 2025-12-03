@@ -1,207 +1,204 @@
 /* CSS BEGINS  HERE */
 /* ================= VARIABLES ================= */
+/* ================= 1. FONTS & VARIABLES ================= */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;700&display=swap');
+
 :root {
-    --chipotle-brown: #451400;    
-    --chipotle-red: #A81612;      
-    --chipotle-beige: #F4F1EA;    
+    --chipotle-brown: #451400;
+    --chipotle-red: #A81612;
+    --chipotle-beige: #F4F1EA;
     --chipotle-white: #FFFFFF;
-    --font-heading: 'Oswald', sans-serif; 
+    --font-heading: 'Oswald', sans-serif;
     --font-body: 'Open Sans', sans-serif;
 }
 
+/* ================= 2. GLOBAL RESET ================= */
 * { margin: 0; padding: 0; box-sizing: border-box; }
-
 body {
     font-family: var(--font-body);
     color: var(--chipotle-brown);
-    background-color: var(--chipotle-white);
+    background-color: var(--chipotle-beige);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
+a { text-decoration: none; color: inherit; transition: 0.3s; }
 
-a { text-decoration: none; color: inherit; }
-ul { list-style: none; }
-
-/* ================= HEADER ================= */
-.site-header {
-    background: var(--chipotle-white);
-    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+/* ================= 3. HEADER & NAV ================= */
+header {
+    background-color: var(--chipotle-white);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
     position: sticky;
     top: 0;
-    z-index: 1000;
+    z-index: 100;
 }
-
-.main-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px 40px;
-    height: 80px;
-}
-
-.brand-logo {
-    display: flex;
-    align-items: center;
-}
-
-.logo-img {
-    height: 60px;
-    width: auto;
-    display: block;
-}
-
-.nav-links {
-    display: flex;
-    gap: 30px;
-}
-
-.nav-links a {
-    font-family: var(--font-heading);
-    font-weight: 700;
-    font-size: 1.1rem;
-    text-transform: uppercase;
-    color: var(--chipotle-brown);
-    transition: color 0.2s;
-}
-
-.nav-links a:hover { color: var(--chipotle-red); }
-
-.utility-links {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-}
-
-.sign-in-btn {
-    font-weight: 700;
-    font-size: 0.9rem;
-    text-transform: uppercase;
-}
-
-.pfp-badge {
-    background-color: var(--chipotle-brown);
-    color: white;
-    padding: 8px 12px;
-    border-radius: 50px;
-    font-size: 0.8rem;
-    font-weight: bold;
-}
-
-/* ================= HERO SECTION ================= */
-.hero {
-    background-color: #222; 
-    background-size: cover;
-    background-position: center;
-    height: 85vh; 
+nav {
     display: flex;
     justify-content: center;
     align-items: center;
-    text-align: center;
-    position: relative;
-}
-
-.hero-overlay {
-    position: absolute;
-    top: 0; left: 0; width: 100%; height: 100%;
-    background: rgba(0, 0, 0, 0.6); 
-}
-
-.hero-content {
-    position: relative;
-    z-index: 10;
-    max-width: 800px;
     padding: 20px;
+    flex-wrap: wrap;
+    gap: 30px;
 }
-
-.hero h1 {
+nav a {
     font-family: var(--font-heading);
-    font-size: 5rem;
-    color: white;
+    font-size: 1.1rem;
+    font-weight: 700;
     text-transform: uppercase;
-    line-height: 1;
-    margin-bottom: 10px;
-    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    color: var(--chipotle-brown);
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+}
+nav a:hover {
+    color: var(--chipotle-red);
+    border-bottom: 2px solid var(--chipotle-red);
 }
 
-.sub-text {
-    font-size: 1.2rem;
-    color: white;
-    margin-bottom: 30px;
-    font-weight: 600;
+/* ================= 4. MAIN TITLES ================= */
+h1 {
+    font-family: var(--font-heading);
+    text-align: center;
+    font-size: 3.5rem;
+    color: var(--chipotle-brown);
+    text-transform: uppercase;
+    margin: 50px 0 30px 0;
 }
 
-.btn-primary {
+/* ================= 5. TEAM GRID CONTAINER ================= */
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 80px 20px;
+    width: 100%;
+}
+
+/* ================= 6. TEAM / CV CARDS ================= */
+.team-card, .container {
+    background-color: var(--chipotle-white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+.team-card:hover, .container:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* Profile Picture */
+.team-card img, .left img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-bottom: 5px solid var(--chipotle-brown);
+}
+
+/* Names / Headings */
+.team-card h3, .left h2 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    color: var(--chipotle-brown);
+    margin-top: 20px;
+    text-transform: uppercase;
+}
+
+/* Details Text */
+.team-card p, .info {
+    font-size: 0.95rem;
+    color: #555;
+    padding: 0 20px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.team-card a, .btn-primary, .submit-btn {
     display: inline-block;
     background-color: var(--chipotle-red);
     color: white;
-    padding: 15px 40px;
+    padding: 12px 30px;
     font-family: var(--font-heading);
-    font-size: 1.2rem;
     font-weight: 700;
-    border-radius: 4px;
     text-transform: uppercase;
-    transition: background 0.3s;
+    border-radius: 4px;
+    margin: 0 auto;
+    width: fit-content;
+    text-align: center;
+    cursor: pointer;
 }
-
-.btn-primary:hover {
+.team-card a:hover, .btn-primary:hover, .submit-btn:hover {
     background-color: #8a120e;
 }
 
-/* ================= CHEST SECTION (UPDATED) ================= */
-.promo-banner {
-    background-color: var(--chipotle-white);
-    padding: 80px 20px;
-    display: flex;
-    justify-content: center;
+/* ================= 7. CV / PROFILE LEFT & RIGHT ================= */
+.container {
+    width: 80%;
+    margin: 40px auto;
+    overflow: hidden;
+    flex-direction: row;
+    flex-wrap: wrap;
 }
-
-.banner-content {
-    display: flex;
-    flex-direction: column; /* Stack vertically */
-    align-items: center;    /* Center horizontally */
-    justify-content: center;
-    gap: 30px;              /* Space between text and image */
+.left {
+    width: 30%;
+    background: var(--chipotle-brown);
+    color: var(--chipotle-white);
+    padding: 30px;
     text-align: center;
 }
-
-.banner-text h2 {
-    font-family: var(--font-heading);
-    font-size: 3rem;
-    text-transform: uppercase;
-    color: var(--chipotle-brown);
-    margin-bottom: 5px;
+.right {
+    width: 70%;
+    padding: 40px;
 }
 
-.banner-text h3 {
-    font-size: 1.5rem;
-    font-weight: 700;
+/* Section Titles */
+.section-title {
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #333;
+    border-bottom: 3px solid #ddd;
+    padding-bottom: 5px;
+    font-family: var(--font-heading);
+}
+
+/* ================= 8. FORM STYLING ================= */
+.contact-us-section {
+    padding: 60px 20px;
+}
+.enquiry-form-card {
+    background-color: var(--chipotle-white);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
     margin-bottom: 15px;
-    color: var(--chipotle-red);
-    text-transform: uppercase;
+}
+textarea { height: 180px; resize: vertical; }
+.two-columns { display: flex; gap: 20px; }
+@media (max-width: 700px) {
+    .two-columns { flex-direction: column; }
 }
 
-.banner-text p {
-    font-weight: 600;
-    color: var(--chipotle-brown);
-}
-
-.banner-image img {
-    max-width: 350px;
-    height: auto;
-    filter: drop-shadow(0 10px 15px rgba(0,0,0,0.2));
-}
-.btn-chest {
-    display: inline-block;
-    background-color: var(--chipotle-brown); /* Brown button to contrast the white background */
+/* ================= 9. FOOTER ================= */
+footer {
+    background-color: var(--chipotle-brown);
     color: white;
-    padding: 12px 35px;
+    text-align: center;
+    padding: 30px;
     font-family: var(--font-heading);
-    font-size: 1.1rem;
-    font-weight: 700;
-    border-radius: 4px;
     text-transform: uppercase;
-    margin-top: 10px; /* Space between chest and button */
-
-}
-
-.btn-chest:hover {
-    background-color: #330f00; /* Darker brown on hover */
+    letter-spacing: 1px;
+    margin-top: auto;
 }
