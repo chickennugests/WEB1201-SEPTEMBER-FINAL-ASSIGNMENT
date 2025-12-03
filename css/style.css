@@ -1,16 +1,16 @@
-/* ================= 1. FONTS & VARIABLES ================= */
+
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;700&display=swap');
 
 :root {
-    --chipotle-brown: #451400;    /* Main Brand Color */
-    --chipotle-red: #A81612;      /* Accent Red */
-    --chipotle-beige: #F4F1EA;    /* Background Beige */
+    --chipotle-brown: #451400;   
+    --chipotle-red: #A81612;      
+    --chipotle-beige: #F4F1EA;    
     --chipotle-white: #FFFFFF;
     --font-heading: 'Oswald', sans-serif; 
     --font-body: 'Open Sans', sans-serif;
 }
 
-/* ================= 2. GLOBAL RESET ================= */
+
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 body {
@@ -25,7 +25,7 @@ body {
 
 a { text-decoration: none; color: inherit; transition: 0.3s; }
 
-/* ================= 3. HEADER & NAV ================= */
+
 header {
     background-color: var(--chipotle-white);
     box-shadow: 0 4px 6px rgba(0,0,0,0.05);
@@ -58,7 +58,7 @@ nav a:hover {
     border-bottom: 2px solid var(--chipotle-red);
 }
 
-/* ================= 4. MAIN TITLES ================= */
+
 h1 {
     font-family: var(--font-heading);
     text-align: center;
@@ -68,7 +68,7 @@ h1 {
     margin: 50px 0 30px 0;
 }
 
-/* ================= 5. TEAM GRID CONTAINER ================= */
+
 .team-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -79,7 +79,7 @@ h1 {
     width: 100%;
 }
 
-/* ================= 6. TEAM CARDS ================= */
+
 .team-card {
     background-color: var(--chipotle-white);
     border-radius: 8px;
@@ -137,7 +137,7 @@ h1 {
     background-color: #8a120e;
 }
 
-/* ================= 7. CV PAGE CONTAINER ================= */
+
 .container {
     width: 80%;
     margin: 40px auto;
@@ -187,7 +187,7 @@ h2 { margin: 0 0 10px 0; color: var(--chipotle-brown); font-family: var(--font-h
 
 .info { line-height: 1.6; margin-bottom: 8px; }
 
-/* ================= 8. CONTACT PAGE ================= */
+
 .contact-us-section {
     padding: 60px 20px;
 }
@@ -248,7 +248,7 @@ textarea { height: 180px; resize: vertical; }
     .two-columns { flex-direction: column; }
 }
 
-/* ================= 9. FOOTER ================= */
+
 footer {
     background-color: var(--chipotle-brown);
     color: var(--chipotle-white);
