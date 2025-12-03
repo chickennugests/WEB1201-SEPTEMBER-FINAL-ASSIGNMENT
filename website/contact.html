@@ -4,8 +4,96 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CRFOODS | Contact Us</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
+
+  <style>
+    body {
+      font-family: 'Open Sans';
+      background: #f7f7f7;
+      margin: 0;
+      color: #333;
+    }
+
+    header { background: #451400; padding: 18px 40px; }
+    nav { display: flex; justify-content: center; gap: 40px; }
+    nav a { color: white; text-decoration: none; font-weight: 600; }
+    nav a:hover { opacity: 0.8; }
+
+    .contact-us-section { padding: 60px 20px; }
+
+    .form-header h2 {
+      text-align: center;
+      font-family: 'Oswald';
+      color: #451400;
+      font-size: 40px;
+    }
+
+    .underline {
+      width: 80px;
+      height: 4px;
+      background: #A81612;
+      margin: 0 auto 40px;
+      border-radius: 3px;
+    }
+
+    .contact-us-container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .enquiry-form-card {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 15px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+
+    textarea { height: 180px; resize: vertical; }
+
+    .two-columns { display: flex; gap: 20px; }
+
+    .submit-btn {
+      width: 100%;
+      padding: 16px;
+      background: #A81612;
+      border: none;
+      color: white;
+      font-size: 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .submit-btn:hover { opacity: 0.85; }
+
+    footer {
+      margin-top: 60px;
+      background: #451400;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-family: 'Oswald';
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 700px) {
+      .two-columns { flex-direction: column; }
+    }
+  </style>
 </head>
+
 <body>
 
 <header>
@@ -28,13 +116,20 @@
   <div class="contact-us-container">
     <div class="enquiry-form-card">
       <form id="enquiry-form">
+
         <div class="two-columns">
           <input type="text" name="first-name" placeholder="First Name" required>
           <input type="text" name="last-name" placeholder="Last Name" required>
         </div>
 
         <input type="email" name="email" placeholder="Email Address" required>
-        <input type="text" id="phone" name="phone" placeholder="Phone Number (e.g. +60123456789)" pattern="^\+60[0-9]{8,9}$" required>
+
+        <input type="tel" 
+               name="phone" 
+               id="phone"
+               placeholder="Phone Number (e.g. 0123011286 or +60123011286)" 
+               pattern="^(0\d{9}|\+60\d{9})$"
+               required>
 
         <label style="font-weight:600;">Type of Inquiry</label>
         <div style="margin-bottom:15px;">
@@ -52,7 +147,9 @@
         </div>
 
         <textarea name="message" placeholder="Special Requests / Message..." required></textarea>
-        <button class="submit-btn">Submit Inquiry</button>
+
+        <button type="submit" class="submit-btn">Submit Inquiry</button>
+
       </form>
     </div>
   </div>
@@ -63,14 +160,24 @@
 </footer>
 
 <script>
-document.getElementById('phone').addEventListener('input', function (e) {
+const phoneInput = document.getElementById('phone');
+
+phoneInput.addEventListener('input', function(e) {
     let value = e.target.value;
-    value = value.startsWith("+") ? "+" + value.slice(1).replace(/\D/g, '') : value.replace(/\D/g, '');
-    if (value.startsWith("+60") && value.length > 12) value = value.slice(0, 12);
+
+    if (value.startsWith('+60')) {
+        value = '+' + value.slice(1).replace(/\D/g, '');
+        if (value.length > 12) value = value.slice(0, 12);
+    } else {
+        value = value.replace(/\D/g, '');
+        if (value.length > 10) value = value.slice(0, 10);
+    }
+
     e.target.value = value;
 });
 </script>
 
 </body>
 </html>
+
 
