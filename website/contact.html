@@ -48,6 +48,7 @@
       padding: 40px;
       border-radius: 12px;
       box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+      transition: 0.3s ease;
     }
 
     input, textarea {
@@ -114,7 +115,7 @@
   </div>
 
   <div class="contact-us-container">
-    <div class="enquiry-form-card">
+    <div class="enquiry-form-card" id="form-card">
       <form id="enquiry-form">
 
         <div class="two-columns">
@@ -127,29 +128,19 @@
         <input type="tel" 
                name="phone" 
                id="phone"
-               placeholder="Phone Number (e.g. 0123011286 or +60123011286)" 
-               pattern="^(0\d{9}|\+60\d{9})$"
+               placeholder="Phone Number (e.g. 0123456789 or +60123456789)" 
+               pattern="^(0\d{8,10}|\+60\d{8,10})$"
+               title="Enter a valid Malaysian number starting with 0 or +60, 8–10 digits"
                required>
 
         <label style="font-weight:600;">Type of Inquiry</label>
-  <div class="inquiry-options horizontal">
-    <label>
-        <input type="radio" name="inquiry-type" value="Reservation">
-        <span>Reservation</span>
-    </label>
-    <label>
-        <input type="radio" name="inquiry-type" value="Catering">
-        <span>Catering</span>
-    </label>
-    <label>
-        <input type="radio" name="inquiry-type" value="Feedback">
-        <span>Feedback</span>
-    </label>
-    <label>
-        <input type="radio" name="inquiry-type" value="Other">
-        <span>Other</span>
-    </label>
-</div>
+        <div class="inquiry-options horizontal">
+          <label><input type="radio" name="inquiry-type" value="Reservation"> <span>Reservation</span></label>
+          <label><input type="radio" name="inquiry-type" value="Catering"> <span>Catering</span></label>
+          <label><input type="radio" name="inquiry-type" value="Feedback"> <span>Feedback</span></label>
+          <label><input type="radio" name="inquiry-type" value="Other"> <span>Other</span></label>
+        </div>
+
         <input type="number" name="guests" placeholder="Number of Guests (optional)" min="1">
 
         <div class="two-columns">
@@ -171,6 +162,7 @@
 </footer>
 
 <script>
+  
 const phoneInput = document.getElementById('phone');
 
 phoneInput.addEventListener('input', function(e) {
@@ -181,14 +173,48 @@ phoneInput.addEventListener('input', function(e) {
         if (value.length > 12) value = value.slice(0, 12);
     } else {
         value = value.replace(/\D/g, '');
-        if (value.length > 10) value = value.slice(0, 10);
+        if (value.length > 11) value = value.slice(0, 11); 
     }
 
     e.target.value = value;
+});
+
+document.getElementById('enquiry-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const card = document.getElementById('form-card');
+    card.style.opacity = "0";
+
+    setTimeout(() => {
+        card.innerHTML = `
+            <div style="text-align:center; padding:40px;">
+                <h2 style="font-family:'Oswald'; color:#451400; font-size:40px;">
+                    Thank You!
+                </h2>
+                <p style="font-size:18px; margin:10px 0 20px;">
+                    Your inquiry has been successfully submitted.
+                </p>
+
+                <a href="contact.html"
+                   style="display:inline-block; margin-top:20px; background:#451400; color:white; padding:14px 26px; border-radius:10px; font-size:18px; font-weight:600; text-decoration:none;">
+                    Submit Another Inquiry
+                </a>
+
+                <br><br>
+
+                <a href="index.html"
+                   style="display:inline-block; background:#A81612; color:white; padding:14px 26px; border-radius:10px; font-size:18px; font-weight:600; text-decoration:none;">
+                    Return to Home
+                </a>
+            </div>
+        `;
+        card.style.opacity = "1";
+    }, 300);
 });
 </script>
 
 </body>
 </html>
+
 
 
