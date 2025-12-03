@@ -205,3 +205,96 @@ ul { list-style: none; }
 .btn-chest:hover {
     background-color: #330f00; /* Darker brown on hover */
 }
+/* ================= FOOTER ================= */
+.site-footer {
+    background-color: var(--chipotle-brown); /* Dark Brown Background */
+    color: white;
+    padding-top: 60px;
+    margin-top: auto; /* Pushes footer to bottom if page is short */
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px 60px 40px;
+    flex-wrap: wrap; /* Wraps on mobile */
+    gap: 40px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* Headings in Footer */
+.footer-col h3 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.footer-col h4 {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    color: #ccc; /* Slightly gray to distinguish from main text */
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Footer Links */
+.footer-col a {
+    display: block;
+    color: white;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.footer-col a:hover {
+    color: var(--chipotle-red); /* Red on hover */
+    text-decoration: underline;
+}
+
+.footer-col p {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+/* Social Icons (Simple Text Boxes for now) */
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border: 2px solid white;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+.social-icons a:hover {
+    background-color: white;
+    color: var(--chipotle-brown);
+    text-decoration: none;
+}
+
+/* Bottom Copyright Bar */
+.footer-bottom {
+    background-color: #330f00; /* Slightly darker brown */
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8rem;
+    color: #888;
+}
