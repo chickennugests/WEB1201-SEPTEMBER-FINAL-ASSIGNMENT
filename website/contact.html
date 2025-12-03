@@ -128,9 +128,9 @@
         <input type="tel" 
                name="phone" 
                id="phone"
-               placeholder="Phone Number (e.g. 0123456789 or +60123456789)" 
-               pattern="^(0\d{8,10}|\+60\d{8,10})$"
-               title="Enter a valid Malaysian number starting with 0 or +60, 8–10 digits"
+               placeholder="Phone Number (e.g. 0123011286 or +60123011286)" 
+               pattern="^(\+60|0)[0-9\s-]{8,14}$"
+               title="Enter a valid Malaysian number starting with 0 or +60. Spaces and dashes are allowed."
                required>
 
         <label style="font-weight:600;">Type of Inquiry</label>
@@ -162,17 +162,16 @@
 </footer>
 
 <script>
-  
 const phoneInput = document.getElementById('phone');
 
 phoneInput.addEventListener('input', function(e) {
     let value = e.target.value;
 
+    value = value.replace(/[\s-]/g, '');
+
     if (value.startsWith('+60')) {
-        value = '+' + value.slice(1).replace(/\D/g, '');
-        if (value.length > 12) value = value.slice(0, 12);
-    } else {
-        value = value.replace(/\D/g, '');
+        if (value.length > 12) value = value.slice(0, 12); 
+    } else if (value.startsWith('0')) {
         if (value.length > 11) value = value.slice(0, 11); 
     }
 
@@ -215,6 +214,8 @@ document.getElementById('enquiry-form').addEventListener('submit', function(e) {
 
 </body>
 </html>
+
+
 
 
 
