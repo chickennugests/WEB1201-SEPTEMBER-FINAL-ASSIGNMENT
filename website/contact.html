@@ -38,10 +38,7 @@
       border-radius: 3px;
     }
 
-    .contact-us-container {
-      max-width: 900px;
-      margin: 0 auto;
-    }
+    .contact-us-container { max-width: 900px; margin: 0 auto; }
 
     .enquiry-form-card {
       background: white;
@@ -63,7 +60,6 @@
     textarea { height: 180px; resize: vertical; }
 
     .two-columns { display: flex; gap: 20px; }
-
     .submit-btn {
       width: 100%;
       padding: 16px;
@@ -89,9 +85,7 @@
       letter-spacing: 1px;
     }
 
-    @media (max-width: 700px) {
-      .two-columns { flex-direction: column; }
-    }
+    @media (max-width: 700px) { .two-columns { flex-direction: column; } }
   </style>
 </head>
 
@@ -125,12 +119,13 @@
 
         <input type="email" name="email" placeholder="Email Address" required>
 
+        <!-- Strict Malaysian phone number format -->
         <input type="tel" 
                name="phone" 
                id="phone"
                placeholder="Phone Number (e.g. 0123011286 or +60123011286)" 
-               pattern="^(\+60|0)[0-9\s-]{8,14}$"
-               title="Enter a valid Malaysian number starting with 0 or +60. Spaces and dashes are allowed."
+               pattern="^(\+60[1-9][0-9]{8}|0[1-9][0-9]{8})$"
+               title="Enter a valid Malaysian number: 0123011286 or +60123011286"
                required>
 
         <label style="font-weight:600;">Type of Inquiry</label>
@@ -162,22 +157,6 @@
 </footer>
 
 <script>
-const phoneInput = document.getElementById('phone');
-
-phoneInput.addEventListener('input', function(e) {
-    let value = e.target.value;
-
-    value = value.replace(/[\s-]/g, '');
-
-    if (value.startsWith('+60')) {
-        if (value.length > 12) value = value.slice(0, 12); 
-    } else if (value.startsWith('0')) {
-        if (value.length > 11) value = value.slice(0, 11); 
-    }
-
-    e.target.value = value;
-});
-
 document.getElementById('enquiry-form').addEventListener('submit', function(e) {
     e.preventDefault();
 
@@ -214,6 +193,7 @@ document.getElementById('enquiry-form').addEventListener('submit', function(e) {
 
 </body>
 </html>
+
 
 
 
