@@ -1,27 +1,282 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Restaurant Booking</title>
-  <link rel="stylesheet" href="../css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="detail-title">Restaurant Detail 🍽️</title>
+    <link rel="stylesheet" href="../css/style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ================= RESTAURANT DETAIL STYLES (THEMED) ================= */
+        :root {
+            /* Theme Variables (defined in style.css, repeated here for context/safety) */
+            --chipotle-brown: #451400;     
+            --chipotle-red: #A81612;       
+            --chipotle-beige: #F4F1EA;     
+            --chipotle-white: #FFFFFF;
+            --font-heading: 'Oswald', sans-serif;
+            --font-body: 'Open Sans', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--chipotle-beige); 
+            color: var(--chipotle-brown);
+            margin: 0;
+            padding: 0;
+            padding-bottom: 50px; 
+        }
+        
+        a { text-decoration: none; color: inherit; }
+
+        .container {
+            max-width: 1000px; 
+            margin: 40px auto;
+            background-color: var(--chipotle-white);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 25px;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-decoration: none;
+            color: var(--chipotle-red); 
+            transition: color 0.2s;
+        }
+
+        .back-link:hover {
+            color: var(--chipotle-brown);
+        }
+
+        /* --- Image Styling --- */
+        #banner-image img {
+            width: 100%;
+            height: 400px; 
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .gallery-grid img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 4px;
+            opacity: 0.9;
+            transition: opacity 0.2s;
+        }
+
+        .gallery-grid img:hover {
+            opacity: 1;
+        }
+
+        /* --- Detail Styles --- */
+        .detail-header h1 {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            color: var(--chipotle-brown);
+            text-transform: uppercase;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .rating-box {
+            background-color: var(--chipotle-red); 
+            color: var(--chipotle-white);
+            padding: 10px 15px;
+            border-radius: 4px;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            font-family: var(--font-heading);
+        }
+
+        /* 1. REFINED GRID LAYOUT (Equal columns since About is removed) */
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Equal columns */
+            gap: 40px; /* Increased gap */
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--chipotle-beige);
+        }
+        
+        /* 2. ADDED STYLING TO CONTAIN INFO BLOCKS */
+        .info-area {
+            padding: 15px;
+            border: 1px solid var(--chipotle-beige);
+            border-radius: 6px;
+            background-color: #fcfcfc; /* Slight contrast */
+        }
+        
+        .info-item {
+            padding-bottom: 15px;
+            border-bottom: 1px dashed #eee;
+            margin-bottom: 15px;
+        }
+
+        .info-item:last-child {
+            padding-bottom: 0;
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        
+        .info-item strong {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            display: block;
+            margin-bottom: 5px;
+            color: var(--chipotle-red); 
+            font-size: 1.1em; /* Increased size */
+        }
+
+        .cuisine-tag {
+            display: inline-block;
+            background-color: var(--chipotle-beige); 
+            color: var(--chipotle-brown);
+            padding: 6px 12px;
+            border-radius: 20px; 
+            margin-right: 8px;
+            margin-top: 8px;
+            font-size: 0.9em;
+            font-weight: 600;
+            border: 1px solid var(--chipotle-brown);
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            border-bottom: 2px solid var(--chipotle-brown); 
+            padding-bottom: 5px;
+            margin-top: 0; /* Adjusted for better flow inside info-area */
+            margin-bottom: 20px;
+        }
+        
+        /* Apply section title style within hours area */
+        .hours-area .section-title {
+            margin-top: 0;
+        }
+
+        .review-card {
+            border: 1px solid var(--chipotle-beige);
+            background-color: #faf8f5; 
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+        
+        .review-card strong {
+            display: block;
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            color: var(--chipotle-brown);
+            margin-bottom: 5px;
+        }
+
+        .hours-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 0;
+            border-bottom: 1px dotted var(--chipotle-brown); 
+            font-weight: 600;
+        }
+        
+        .hours-item span:first-child {
+            color: var(--chipotle-red);
+        }
+
+        .hours-item:last-child {
+            border-bottom: none;
+        }
+        
+        .icon {
+            margin-right: 5px;
+        }
+    </style>
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="restaurant.html">Restaurants</a>
-      <a href="booking.html">Your Bookings</a>
-      <a href="contact.html">Enquires</a>
-      <a href="login.html">Login</a>
-      <a href="teampage.html">Team Page</a>
-    </nav>
-  </header>
+    
+    <header class="site-header">
+        <nav class="main-nav">
+            <a href="WebIndex.html" class="brand-logo">
+                <img src="../img/homepage/weblogo.jpg" alt="CRFOOD Logo" class="logo-img">
+            </a>
 
-  <main>
-    <!-- Page content goes here -->
-  </main>
+            <ul class="nav-links">
+                <li><a href="#">RESTAURANTS</a></li>
+                <li><a href="#">BOOKINGS</a></li>
+                <li><a href="#">CONTACT TEAM</a></li>
+                <li><a href="#">SIGN UP</a></li>
+            </ul>
 
-  <footer>
-    <p>© 2025 CRFOODS</p>
-  </footer>
+            <div class="utility-links">
+                <span class="icon" id="auth-links">
+                    <a href="login.html">LOGIN</a>
+                </span> 
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <a href="restaurant.html" class="back-link">← BACK TO RESTAURANTS</a>
+
+        <div id="banner-image">
+             </div>
+        
+        <div class="info-section" id="gallery-container" style="display:none;">
+            <h2 class="section-title">Gallery</h2>
+            <div class="gallery-grid" id="gallery-grid">
+                </div>
+        </div>
+
+        <div id="restaurant-detail">
+            <p>Loading restaurant details...</p>
+        </div>
+    </div>
+
+    <script src="../js/restraunt.js"></script> 
+    <script src="../js/detail.js"></script>
+    <script>
+        // This code runs when ANY page loads
+        window.onload = function() {
+            const loggedInUser = localStorage.getItem("loggedInUser");
+    
+            // Find the auth links area (must have id="auth-links")
+            const authLinks = document.getElementById("auth-links");
+    
+            if (loggedInUser) {
+            const user = JSON.parse(loggedInUser);
+            authLinks.innerHTML = `
+                <a href="profile.html" style="color: white; text-decoration: none;">My Profile (${user.name})</a> | 
+                <a href="#" onclick="logout()" style="color: white; text-decoration: none;">Logout</a>
+            `;
+            }
+            // If not logged in → it stays as "Login | Sign Up" (default)
+        };
+
+        // Logout function (also needed on every page)
+        function logout() {
+            localStorage.removeItem("loggedInUser");
+            alert("Logged out successfully!");
+            window.location.href = "login.html";  // or "index.html"
+        }
+    </script>
 </body>
 </html>

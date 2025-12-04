@@ -15,6 +15,7 @@
 
 body {
     font-family: var(--font-body);
+    background-color: var(--chipotle-beige); 
     color: var(--chipotle-brown);
     background-color: var(--chipotle-beige);
     line-height: 1.6;
