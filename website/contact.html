@@ -9,18 +9,6 @@
   <link rel="stylesheet" href="../css/style.css">
 
   <style>
-    body {
-      font-family: 'Open Sans';
-      background: #f7f7f7;
-      margin: 0;
-      color: #333;
-    }
-
-    header { background: #451400; padding: 18px 40px; }
-    nav { display: flex; justify-content: center; gap: 40px; }
-    nav a { color: white; text-decoration: none; font-weight: 600; }
-    nav a:hover { opacity: 0.8; }
-
     .contact-us-section { padding: 60px 20px; }
 
     .form-header h2 {
@@ -91,20 +79,32 @@
 
 <body>
 
-<header>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="restaurant.html">Restaurants</a>
-    <a href="booking.html">Your Bookings</a>
-    <a href="contact.html">Enquiries</a>
-    <a href="login.html">Login</a>
-    <a href="teampage.html">Team Page</a>
-  </nav>
-</header>
+    <header class="site-header">    
+        <nav class="main-nav">
+            <a href="index.html " class="brand-logo">
+                <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="restaurant.html">RESTAURANTS</a></li>
+                <li><a href="booking.html">BOOKINGS</a></li>
+                <li><a href="contact.html">CONTACT TEAM</a></li>
+                <li><a href="teampage.html">MEET THE TEAM</a></li>
+                
+            </ul>
+
+            <div class="utility-links">
+                <span class="icon" id="auth-links">
+                    <a href="login.html">LOGIN</a>
+                </span> 
+            </div>
+        </nav>
+    </header>
 
 <section class="contact-us-section">
   <div class="form-header">
-    <h2>Restaurant Inquiry Form</h2>
+    <h1>Restaurant Inquiry Form</h1>
     <span class="underline"></span>
   </div>
 
@@ -215,10 +215,7 @@ document.getElementById("date").setAttribute("min", today);
     alert("Logged out successfully!");
     window.location.href = "login.html";  // or "index.html"
   }
-</script>
-  <footer>
-    <p>© 2025 CRFOODS</p>
-  </footer>
+</script> 
 </body>
 </html>
 

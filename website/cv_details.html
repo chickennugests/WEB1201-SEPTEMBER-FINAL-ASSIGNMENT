@@ -8,20 +8,33 @@
 </head>
 <body>
 
-<header>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="restaurant.html">Restaurants</a>
-    <a href="booking.html">Your Bookings</a>
-    <a href="contact.html">Enquiries</a>
-    <a href="login.html">Login</a>
-    <a href="teampage.html">Team Page</a>
-  </nav>
-</header>
+    <header class="site-header">
+            
+        <nav class="main-nav">
+            <a href="index.html " class="brand-logo">
+                <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="restaurant.html">RESTAURANTS</a></li>
+                <li><a href="booking.html">BOOKINGS</a></li>
+                <li><a href="contact.html">CONTACT TEAM</a></li>
+                <li><a href="teampage.html">MEET THE TEAM</a></li>
+                
+            </ul>
+
+            <div class="utility-links">
+                <span class="icon" id="auth-links">
+                    <a href="login.html">LOGIN</a>
+                </span> 
+            </div>
+        </nav>
+    </header>
 
 <main>
-  <div class="container">
-    <div class="left">
+  <div class="cv_container">
+    <div class="pfp_left">
       <img id="profile-photo" src="" alt="Profile Photo">
       <h2 id="person-name"></h2>
       <p id="person-details"></p>
@@ -31,7 +44,7 @@
       <p id="person-id"></p>
     </div>
 
-    <div class="right">
+    <div class="pfp_right">
       <h2>Profile</h2>
       <p id="about-me-info" class="info"></p>
 

@@ -8,16 +8,29 @@
 </head>
 <body>
 
-<header>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="restaurant.html">Restaurants</a>
-    <a href="booking.html">Your Bookings</a>
-    <a href="contact.html">Enquiries</a>
-    <a href="login.html">Login</a>
-    <a href="teampage.html" class="active">Team Page</a>
-  </nav>
-</header>
+    <header class="site-header">
+            
+        <nav class="main-nav">
+            <a href="index.html " class="brand-logo">
+                <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="restaurant.html">RESTAURANTS</a></li>
+                <li><a href="booking.html">BOOKINGS</a></li>
+                <li><a href="contact.html">CONTACT TEAM</a></li>
+                <li><a href="teampage.html">MEET THE TEAM</a></li>
+                
+            </ul>
+
+            <div class="utility-links">
+                <span class="icon" id="auth-links">
+                    <a href="login.html">LOGIN</a>
+                </span> 
+            </div>
+        </nav>
+    </header>
 
 <h1>Meet Our Team</h1>
 
@@ -70,10 +83,6 @@ if(cv.length === 0){
     window.location.href = "login.html";  // or "index.html"
   }
 </script>
-
-  <footer>
-    <p>© 2025 CRFOODS</p>
-  </footer>
 </body>
 </html>
 

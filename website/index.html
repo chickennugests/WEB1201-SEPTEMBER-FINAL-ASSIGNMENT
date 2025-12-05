@@ -10,17 +10,18 @@
 <body>
 
     <header class="site-header">
-            
         <nav class="main-nav">
             <a href="index.html " class="brand-logo">
                 <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
             </a>
 
             <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
                 <li><a href="restaurant.html">RESTAURANTS</a></li>
-                <li><a href="#">BOOKINGS</a></li>
-                <li><a href="#">CONTACT TEAM</a></li>
-                <li><a href="#">SIGN UP</a></li>
+                <li><a href="booking.html">BOOKINGS</a></li>
+                <li><a href="contact.html">CONTACT TEAM</a></li>
+                <li><a href="teampage.html">MEET THE TEAM</a></li>
+                
             </ul>
 
             <div class="utility-links">
@@ -33,30 +34,40 @@
 
     <section class="hero" style="background-image: url('../img/homepage/indexbp.jpg');">;
         
-        <div class="hero-overlay"></div> 
+        <div class="hero-image-overlay"></div> 
         
         <div class="hero-content">
             <h1>WELCOME TO CRFOOD</h1>
-            <p class="sub-text">Book Like a King.</p>
+            <p class="hero-sub-text">Book Like a King.</p>
             
-            <a href="#" class="btn-primary">BOOK NOW</a>
+            <a href="restaurant.html" class="btn-primary-booknow">BOOK NOW</a>
         </div>
     </section>
 
-    <section class="promo-banner">
-        <div class="banner-content">
+
+    <!-- TODO: Add 3 suggested restraunts segment -->
+
+
+    <section class="suggested-restraunts"> 
+         <div class="banner-content">
             <div class="banner-text">
                 <h2>*FOOD SUGGESTION*</h2>
                 <h3>Random 3 Restaurants Pick</h3>
                 <p>Food Chest.</p>
             </div>
-            
+    </section>
+
+    <section class="chest-promo-banner">          
             <div class="banner-image">
                 <img src="../img/homepage/crchest.jpg" alt="Chest">
             </div>
+
+            <!-- TODO: Add functionality for btn - chest-->
             <a href="#" class="btn-chest">OPEN CHEST</a>
         </div>
     </section>
+
+
     <script>
     // This code runs when ANY page loads
         window.onload = function() {
