@@ -1,7 +1,7 @@
-/* CSS BEGINS  HERE */
-/* ================= VARIABLES ================= */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;700&display=swap');
+
 :root {
-    --chipotle-brown: #451400;    
+    --chipotle-brown: #451400;   
     --chipotle-red: #A81612;      
     --chipotle-beige: #F4F1EA;    
     --chipotle-white: #FFFFFF;
@@ -9,16 +9,24 @@
     --font-body: 'Open Sans', sans-serif;
 }
 
+
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 body {
     font-family: var(--font-body);
+    background-color: var(--chipotle-beige); 
     color: var(--chipotle-brown);
-    background-color: var(--chipotle-white);
+    background-color: var(--chipotle-beige);
+    line-height: 1.6;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
-a { text-decoration: none; color: inherit; }
-ul { list-style: none; }
+a { 
+    text-decoration: none; 
+    color: inherit; 
+    transition: 0.3s; 
+}
 
 /* ================= HEADER ================= */
 .site-header {
@@ -65,9 +73,12 @@ ul { list-style: none; }
 .nav-links a:hover { color: var(--chipotle-red); }
 
 .utility-links {
-    display: flex;
-    align-items: center;
-    gap: 20px;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    color: var(--chipotle-brown);
+    transition: color 0.2s;
 }
 
 .sign-in-btn {
@@ -86,6 +97,8 @@ ul { list-style: none; }
 }
 
 /* ================= HERO SECTION ================= */
+/* "HERO" is the term used for the prominent section of the webpage aka the first thing you see*/
+
 .hero {
     background-color: #222; 
     background-size: cover;
@@ -98,7 +111,7 @@ ul { list-style: none; }
     position: relative;
 }
 
-.hero-overlay {
+.hero-image-overlay {
     position: absolute;
     top: 0; left: 0; width: 100%; height: 100%;
     background: rgba(0, 0, 0, 0.6); 
@@ -121,14 +134,14 @@ ul { list-style: none; }
     text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
 }
 
-.sub-text {
+.hero-sub-text {
     font-size: 1.2rem;
     color: white;
     margin-bottom: 30px;
     font-weight: 600;
 }
 
-.btn-primary {
+.btn-primary-booknow {
     display: inline-block;
     background-color: var(--chipotle-red);
     color: white;
@@ -141,7 +154,7 @@ ul { list-style: none; }
     transition: background 0.3s;
 }
 
-.btn-primary:hover {
+.btn-primary-booknow:hover {
     background-color: #8a120e;
 }
 
@@ -204,4 +217,307 @@ ul { list-style: none; }
 
 .btn-chest:hover {
     background-color: #330f00; /* Darker brown on hover */
+}
+
+header {
+    background-color: var(--chipotle-white);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+nav a {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--chipotle-brown);
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover {
+    color: var(--chipotle-red);
+    border-bottom: 2px solid var(--chipotle-red);
+}
+
+h1 {
+    font-family: var(--font-heading);
+    text-align: center;
+    font-size: 3.5rem;
+    color: var(--chipotle-brown);
+    text-transform: uppercase;
+    margin: 50px 0 30px 0;
+}
+
+
+h2 { 
+    font-family: var(--font-heading); 
+    margin: 0 0 10px 0; 
+    color: var(--chipotle-brown); 
+}
+    
+/* Begining styling for teampage.html */
+
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    grid-template-rows: repeat(2, auto);  
+    gap: 40px;
+    max-width: 900px; 
+    margin: 0 auto;
+    padding: 0 20px 80px 20px;
+}
+
+.team-card {
+    background-color: var(--chipotle-white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    text-align: center;
+    padding-bottom: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.team-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-bottom: 5px solid var(--chipotle-brown);
+}
+
+.team-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    color: var(--chipotle-brown);
+    margin-top: 20px;
+    text-transform: uppercase;
+}
+
+.team-card p {
+    font-size: 0.95rem;
+    color: #555;
+    padding: 0 20px;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.team-card a {
+    display: inline-block;
+    background-color: var(--chipotle-red);
+    color: white;
+    padding: 12px 30px;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 4px;
+    margin: 0 auto;
+    width: fit-content;
+}
+
+.team-card a:hover {
+    background-color: #8a120e;
+}
+
+/* End styling for teampage.html */
+
+/* Begining styling for cv.html */
+
+.cv_container {
+    width: 80%;
+    margin: 40px auto;
+    background: var(--chipotle-white);
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 16px rgba(0,0,0,0.1);
+}
+
+.pfp_left {
+    width: 30%;
+    background: var(--chipotle-brown);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.pfp_left img {
+    width: 70%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.pfp_left img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 16px rgba(255,255,255,0.4);
+}
+
+.pfp_right {
+    width: 70%;
+    padding: 40px;
+}
+
+.section-title {
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #333;
+    border-bottom: 3px solid #ddd;
+    padding-bottom: 5px;
+    font-family: var(--font-heading);
+}
+
+.info { line-height: 1.6; margin-bottom: 8px; }
+
+
+.contact-us-section {
+    padding: 60px 20px;
+}
+
+.form-header h2 {
+    text-align: center;
+    font-family: var(--font-heading);
+    color: var(--chipotle-brown);
+    font-size: 40px;
+}
+
+.underline {
+    width: 80px;
+    height: 4px;
+    background: var(--chipotle-red);
+    margin: 0 auto 40px;
+    border-radius: 3px;
+}
+
+.contact-us-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.enquiry-form-card {
+    background: var(--chipotle-white);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+textarea { height: 180px; resize: vertical; }
+
+.two-columns { display: flex; gap: 20px; }
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    background: var(--chipotle-brown);
+    border: none;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.submit-btn:hover { opacity: 0.8; }
+
+@media (max-width: 700px) {
+    .two-columns { flex-direction: column; }
+}
+
+
+footer {
+    background-color: var(--chipotle-brown);
+    color: var(--chipotle-white);
+    text-align: center;
+    padding: 30px;
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: auto;
+}
+
+.inquiry-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.inquiry-options label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    padding: 12px 15px;
+    background: var(--chipotle-beige);
+    border-radius: 8px;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    min-height: 50px;
+}
+
+.inquiry-options label:hover {
+    border-color: var(--chipotle-red);
+    background: #f0e9dd;
+}
+
+.inquiry-options input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    flex-shrink: 0;
+    cursor: pointer;
+    accent-color: var(--chipotle-red);
+}
+
+.inquiry-options input[type="radio"]:checked {
+    position: relative;
+}
+
+.inquiry-options input[type="radio"]:checked::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 10px;
+    height: 10px;
+    background: var(--chipotle-red);
+    border-radius: 50%;
+}
+
+.inquiry-options span {
+    font-size: 16px;
+    color: var(--chipotle-brown);
+    font-weight: 500;
+    flex-grow: 1;
+}
+
+.inquiry-options input[type="radio"]:checked + span {
+    color: var(--chipotle-red);
+    font-weight: 600;
 }

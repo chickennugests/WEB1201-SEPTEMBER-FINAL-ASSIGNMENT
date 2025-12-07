@@ -4,33 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CRFOOD | Restaurants</title>
-    <link rel="stylesheet" href="../css/style.css"> 
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
-    
+    <link rel="stylesheet" href="../css/style.css">
+       
     <style>
-        /* ================= RESTAURANT LISTING STYLES (THEMED) ================= */
-        :root {
-            /* Theme Variables (repeated for context) */
-            --chipotle-brown: #451400;     
-            --chipotle-red: #A81612;       
-            --chipotle-beige: #F4F1EA;     
-            --chipotle-white: #FFFFFF;
-            --font-heading: 'Oswald', sans-serif;
-            --font-body: 'Open Sans', sans-serif;
-        }
-
-        body {
-            font-family: var(--font-body);
-            background-color: var(--chipotle-beige); 
-            color: var(--chipotle-brown);
-            margin: 0;
-            padding: 0;
-            padding-bottom: 50px;
-        }
-
-        a { text-decoration: none; color: inherit; }
-
-        .container {
+        .restraunt_container {
             max-width: 1200px;
             margin: auto;
             padding: 20px;
@@ -47,7 +24,7 @@
         }
 
         /* --- Filters Section --- */
-        .filters {
+        .restraunt_filters {
             background-color: var(--chipotle-white);
             padding: 20px;
             border-radius: 8px;
@@ -60,12 +37,12 @@
             border: 1px solid var(--chipotle-brown);
         }
         
-        .filter-group {
+        .restraunt_filter-group {
             display: flex;
             flex-direction: column;
         }
 
-        .filter-group label {
+        .restraunt_filter-group label {
             font-weight: 700;
             font-family: var(--font-heading);
             color: var(--chipotle-brown);
@@ -74,7 +51,7 @@
             font-size: 0.9rem;
         }
         
-        .filters select {
+        .restraunt_filters select {
             padding: 8px 10px;
             border: 1px solid #ccc;
             border-radius: 4px;
@@ -85,7 +62,7 @@
         }
 
         /* Themed Buttons */
-        .filters button {
+        .restraunt_filters button {
             padding: 10px 20px;
             font-family: var(--font-heading);
             font-weight: 700;
@@ -164,42 +141,44 @@
     </style>
 </head>
 <body>
-    
     <header class="site-header">
+            
         <nav class="main-nav">
-            <a href="index.html" class="brand-logo">
-                <img src="../img/homepage/weblogo.jpg" alt="CRFOOD Logo" class="logo-img">
+            <a href="index.html " class="brand-logo">
+                <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
             </a>
 
             <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
                 <li><a href="restaurant.html">RESTAURANTS</a></li>
-                <li><a href="#">BOOKINGS</a></li>
-                <li><a href="#">CONTACT TEAM</a></li>
-                <li><a href="#">SIGN UP</a></li>
+                <li><a href="booking.html">BOOKINGS</a></li>
+                <li><a href="contact.html">CONTACT TEAM</a></li>
+                <li><a href="teampage.html">MEET THE TEAM</a></li>
+                
             </ul>
 
             <div class="utility-links">
-                <a href="#" class="sign-in-btn">
-                    <span class="icon">👤</span> SIGN IN
-                </a>
+                <span class="icon" id="auth-links">
+                    <a href="login.html">LOGIN</a>
+                </span> 
             </div>
         </nav>
     </header>
 
-    <div class="container">
+    <div class="restraunt_container">
         
         <h1 class="page-title">Book Your Next Feast 👑</h1>
         
-        <div class="filters">
-            <div class="filter-group">
+        <div class="restraunt_filters">
+            <div class="restraunt_filter-group">
                 <label for="location-filter">Location:</label>
                 <select id="location-filter"></select>
             </div>
-            <div class="filter-group">
+            <div class="restraunt_filter-group">
                 <label for="price-filter">Price Range (RM):</label>
                 <select id="price-filter"></select>
             </div>
-            <div class="filter-group">
+            <div class="restraunt_filter-group">
                 <label for="cuisine-filter">Cuisine:</label>
                 <select id="cuisine-filter"></select>
             </div>
@@ -214,5 +193,31 @@
     </div>
 
     <script src="../js/restraunt.js"></script>
+    
+    <script>
+        // This code runs when ANY page loads
+        window.onload = function() {
+            const loggedInUser = localStorage.getItem("loggedInUser");
+            
+            // Find the auth links area (must have id="auth-links")
+            const authLinks = document.getElementById("auth-links");
+    
+        if (loggedInUser) {
+            const user = JSON.parse(loggedInUser);
+            authLinks.innerHTML = `
+                <a href="profile.html" style="color: var(--chipotle-brown); text-decoration: none;">My Profile (${user.name})</a> | 
+                <a href="#" onclick="logout()" style="color: var(--chipotle-brown); text-decoration: none;">Logout</a>
+                `;
+            }
+        // If not logged in → it stays as "Login | Sign Up" (default)
+        };
+
+        // Logout function (also needed on every page)
+        function logout() {
+            localStorage.removeItem("loggedInUser");
+            alert("Logged out successfully!");
+            window.location.href = "login.html";  // or "index.html"
+        }
+    </script>
 </body>
 </html>

@@ -1,27 +1,88 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Restaurant Booking</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Page | CRFOODS</title>
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="restaurant.html">Restaurants</a>
-      <a href="booking.html">Your Bookings</a>
-      <a href="contact.html">Enquires</a>
-      <a href="login.html">Login</a>
-      <a href="teampage.html">Team Page</a>
-    </nav>
-  </header>
 
-  <main>
-    <!-- Page content goes here -->
-  </main>
+    <header class="site-header">
+            
+        <nav class="main-nav">
+            <a href="index.html " class="brand-logo">
+                <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
+            </a>
 
-  <footer>
-    <p>© 2025 CRFOODS</p>
-  </footer>
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="restaurant.html">RESTAURANTS</a></li>
+                <li><a href="booking.html">BOOKINGS</a></li>
+                <li><a href="contact.html">CONTACT TEAM</a></li>
+                <li><a href="teampage.html">MEET THE TEAM</a></li>
+                
+            </ul>
+
+            <div class="utility-links">
+                <span class="icon" id="auth-links">
+                    <a href="login.html">LOGIN</a>
+                </span> 
+            </div>
+        </nav>
+    </header>
+
+<h1>Meet Our Team</h1>
+
+<div class="team-container" id="team-container"></div>
+
+<footer>
+  <p>© 2025 CRFOODS</p>
+</footer>
+
+<script src="../js/cv.js"></script>
+<script>
+const container = document.getElementById('team-container');
+
+if(cv.length === 0){
+    container.innerHTML = '<p style="text-align:center; color:#555;">No team members found.</p>';
+} else {
+    cv.slice(0, 4).forEach(member => {
+        const card = document.createElement('div');
+        card.className = 'team-card';
+        card.innerHTML = `
+            <img src="${member.profile_pic}" alt="Profile picture of ${member.name}">
+            <h3>${member.name}</h3>
+            <p>${member.details}</p>
+            <a href="cv_details.html?profile=${encodeURIComponent(member.slug)}">View CV</a>
+        `;
+        container.appendChild(card);
+    });
+}
+  
+  window.onload = function() {
+    const loggedInUser = localStorage.getItem("loggedInUser");
+    
+    // Find the auth links area (must have id="auth-links")
+    const authLinks = document.getElementById("auth-links");
+    
+    if (loggedInUser) {
+      const user = JSON.parse(loggedInUser);
+      authLinks.innerHTML = `
+          <a href="profile.html" style="color: var(--chipotle-brown); text-decoration: none;">My Profile (${user.name})</a> | 
+          <a href="#" onclick="logout()" style="color: var(--chipotle-brown); text-decoration: none;">Logout</a>
+          `;
+    }
+    // If not logged in → it stays as "Login | Sign Up" (default)
+  };
+
+  // Logout function (also needed on every page)
+  function logout() {
+    localStorage.removeItem("loggedInUser");
+    alert("Logged out successfully!");
+    window.location.href = "login.html";  // or "index.html"
+  }
+</script>
 </body>
 </html>
+

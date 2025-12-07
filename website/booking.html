@@ -5,20 +5,59 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="restaurant.html">Restaurants</a>
-      <a href="booking.html">Your Bookings</a>
-      <a href="contact.html">Enquires</a>
-      <a href="login.html">Login</a>
-      <a href="teampage.html">Team Page</a>
-    </nav>
-  </header>
+    <header class="site-header">
+            
+        <nav class="main-nav">
+            <a href="index.html " class="brand-logo">
+                <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
+            </a>
 
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="restaurant.html">RESTAURANTS</a></li>
+                <li><a href="booking.html">BOOKINGS</a></li>
+                <li><a href="contact.html">CONTACT TEAM</a></li>
+                <li><a href="teampage.html">MEET THE TEAM</a></li>
+                
+            </ul>
+
+            <div class="utility-links">
+                <span class="icon" id="auth-links">
+                    <a href="login.html">LOGIN</a>
+                </span> 
+            </div>
+        </nav>
+    </header>
+    
   <main>
     <!-- Page content goes here -->
   </main>
+
+  <script>
+  // This code runs when ANY page loads
+  window.onload = function() {
+    const loggedInUser = localStorage.getItem("loggedInUser");
+    
+    // Find the auth links area (must have id="auth-links")
+    const authLinks = document.getElementById("auth-links");
+    
+    if (loggedInUser) {
+      const user = JSON.parse(loggedInUser);
+      authLinks.innerHTML = `
+          <a href="profile.html" style="color: var(--chipotle-brown); text-decoration: none;">My Profile (${user.name})</a> | 
+          <a href="#" onclick="logout()" style="color: var(--chipotle-brown); text-decoration: none;">Logout</a>
+          `;
+    }
+    // If not logged in → it stays as "Login | Sign Up" (default)
+  };
+
+  // Logout function (also needed on every page)
+  function logout() {
+    localStorage.removeItem("loggedInUser");
+    alert("Logged out successfully!");
+    window.location.href = "login.html";  // or "index.html"
+  }
+</script>
 
   <footer>
     <p>© 2025 CRFOODS</p>
