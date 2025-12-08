@@ -310,6 +310,7 @@ a {
     padding: 20px;
     font-size: 0.8rem;
     color: #888;
+}   
 
 header {
     background-color: var(--chipotle-white);
@@ -612,4 +613,204 @@ footer {
 .inquiry-options input[type="radio"]:checked + span {
     color: var(--chipotle-red);
     font-weight: 600;
+}
+
+.restraunt_container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Themed Page Title */
+.page-title {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    color: var(--chipotle-red);
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* --- Filters Section --- */
+.restraunt_filters {
+    background-color: var(--chipotle-white);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    border: 1px solid var(--chipotle-brown);
+}
+
+.restraunt_filter-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.restraunt_filter-group label {
+    font-weight: 700;
+    font-family: var(--font-heading);
+    color: var(--chipotle-brown);
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.restraunt_filters select {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: white;
+    color: var(--chipotle-brown);
+    font-family: var(--font-body);
+    min-width: 150px;
+}
+
+/* Themed Buttons */
+.restraunt_filters button {
+    padding: 10px 20px;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.2s;
+}
+
+#apply-button {
+    background-color: var(--chipotle-red);
+    color: var(--chipotle-white);
+}
+#apply-button:hover {
+    background-color: #8a120e;
+}
+
+#reset-button {
+    background-color: var(--chipotle-brown);
+    color: var(--chipotle-white);
+}
+#reset-button:hover {
+    background-color: #330f00;
+}
+
+/* --- Restaurant List --- */
+.restaurant-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* Themed Card Styling */
+.restaurant-card {
+    background-color: var(--chipotle-white);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-left: 5px solid var(--chipotle-red); /* Highlight feature */
+}
+
+.restaurant-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.restaurant-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    color: var(--chipotle-brown);
+    margin-top: 0;
+    margin-bottom: 5px;
+    line-height: 1.1;
+}
+
+.restaurant-card p {
+    margin: 8px 0;
+    font-size: 1em;
+    color: var(--chipotle-brown);
+}
+
+.cuisine-tag {
+    display: inline-block;
+    background-color: var(--chipotle-beige); /* Light, neutral background */
+    color: var(--chipotle-brown);
+    padding: 4px 10px;
+    border-radius: 20px; /* Pill shape */
+    margin-right: 5px;
+    margin-top: 8px;
+    font-size: 0.85em;
+    font-weight: 600;
+    border: 1px solid #ddd;
+}
+
+/* Container for the suggested cards (No changes needed here) */
+.restraunt-suggestion {
+    display: flex; 
+    flex-wrap: nowrap; 
+    justify-content: space-around; 
+    gap: 20px
+}
+
+/* Container for the suggested cards (No changes needed here) */
+.restraunt-suggestion {
+    display: flex; 
+    flex-wrap: nowrap; 
+    justify-content: space-around; 
+    gap: 20px;
+}
+
+/* Link wrapper style (No changes needed here) */
+.restraunt-suggestion a {
+    width: calc((100% - 40px) / 3);
+    flex-shrink: 0; 
+    margin-bottom: 20px; /* This controls the vertical spacing between rows of cards */
+}
+
+/* Fix: Target the card element */
+.restaurant-card.has-image {
+    background-size: cover;
+    background-position: center;
+    min-height: 250px; 
+    padding: 0; 
+    border: none;
+    overflow: hidden;
+    position: relative;
+    color: var(--chipotle-white);
+    border-left: none;
+    background-color: transparent;
+}
+
+/* Fix: Target the inner overlay element */
+.card-overlay {
+    background: rgba(0, 0, 0, 0.6);
+    /* Fix: Ensure padding is consistent, slightly more at the bottom */
+    padding: 15px 15px 20px 15px; 
+    color: var(--chipotle-white);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; 
+}
+
+/* Fix: Reduce vertical margins on text elements inside the overlay for tight stacking */
+.restaurant-card.has-image .card-overlay p {
+    margin: 5px 0; 
+    color: var(--chipotle-white);
+}
+
+/* Ensure headings are styled */
+.restaurant-card.has-image h3 {
+    color: var(--chipotle-white);
+    margin-bottom: 8px; /* Added some margin for spacing between heading and text */
+}
+
+/* Cuisine tag styling */
+.restaurant-card.has-image .cuisine-tag {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: var(--chipotle-white);
+    border: 1px solid var(--chipotle-white);
 }
