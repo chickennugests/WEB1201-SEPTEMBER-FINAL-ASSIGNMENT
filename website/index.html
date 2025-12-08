@@ -4,64 +4,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CRFOOD | Welcome</title>
-<<<<<<< HEAD
-    <link rel="stylesheet" href="../style.css">
-=======
     <link rel="stylesheet" href="../css/style.css">
->>>>>>> 246e5245b39c07eb8b2a55da05d17e78bf0fde09
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <header class="site-header">
-            
         <nav class="main-nav">
-<<<<<<< HEAD
             <a href="index.html " class="brand-logo">
-=======
-            <a href="WebIndex.html " class="brand-logo">
->>>>>>> 246e5245b39c07eb8b2a55da05d17e78bf0fde09
                 <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
             </a>
 
             <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
                 <li><a href="restaurant.html">RESTAURANTS</a></li>
                 <li><a href="booking.html">BOOKINGS</a></li>
-                <li><a href="contact.html">CONTACT US</a></li>
-                <li><a href="signup.html">SIGN UP</a></li>
+                <li><a href="contact.html">CONTACT TEAM</a></li>
+                <li><a href="teampage.html">MEET THE TEAM</a></li>
+                
             </ul>
 
             <div class="utility-links">
-                <a href="login.html" class="sign-in-btn">
-                    <span class="icon">👤</span> LOG IN
-                </a>
+                <span class="icon" id="auth-links">
+                    <a href="login.html">LOGIN</a>
+                </span> 
             </div>
         </nav>
     </header>
 
     <section class="hero" style="background-image: url('../img/homepage/indexbp.jpg');">;
         
-        <div class="hero-overlay"></div> 
+        <div class="hero-image-overlay"></div> 
         
         <div class="hero-content">
             <h1>WELCOME TO CRFOOD</h1>
-            <p class="sub-text">Book Like a King.</p>
+            <p class="hero-sub-text">Book Like a King.</p>
             
-            <a href="#" class="btn-primary">BOOK NOW</a>
+            <a href="restaurant.html" class="btn-primary-booknow">BOOK NOW</a>
         </div>
     </section>
 
-    <section class="promo-banner">
-        <div class="banner-content">
+
+    <!-- TODO: Add 3 suggested restraunts segment -->
+
+
+    <section class="suggested-restraunts"> 
+         <div class="banner-content">
             <div class="banner-text">
                 <h2>*FOOD SUGGESTION*</h2>
                 <h3>Random 3 Restaurants Pick</h3>
                 <p>Food Chest.</p>
             </div>
-            
+    </section>
+
+    <section class="chest-promo-banner">          
             <div class="banner-image">
                 <img src="../img/homepage/crchest.jpg" alt="Chest">
             </div>
+
+            <!-- TODO: Add functionality for btn - chest-->
             <a href="#" class="btn-chest">OPEN CHEST</a>
         </div>
     </section>
@@ -100,6 +101,33 @@
         </div>
     </footer>
 
+
+
+    <script>
+    // This code runs when ANY page loads
+        window.onload = function() {
+        const loggedInUser = localStorage.getItem("loggedInUser");
+    
+        // Find the auth links area (must have id="auth-links")
+        const authLinks = document.getElementById("auth-links");
+    
+        if (loggedInUser) {
+        const user = JSON.parse(loggedInUser);
+        authLinks.innerHTML = `
+            <a href="profile.html" style="color: var(--chipotle-brown); text-decoration: none;">My Profile (${user.name})</a> | 
+            <a href="#" onclick="logout()" style="color: var(--chipotle-brown); text-decoration: none;">Logout</a>
+            `;
+        }
+            // If not logged in → it stays as "Login | Sign Up" (default)
+        };
+
+        // Logout function (also needed on every page)
+        function logout() {
+            localStorage.removeItem("loggedInUser");
+            alert("Logged out successfully!");
+            window.location.href = "login.html";  // or "index.html"
+        }
+    </script>
 
 </body>
 </html>

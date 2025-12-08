@@ -1,27 +1,223 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Restaurant Booking</title>
-  <link rel="stylesheet" href="../css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRFOOD | Restaurants</title>
+    <link rel="stylesheet" href="../css/style.css">
+       
+    <style>
+        .restraunt_container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+        
+        /* Themed Page Title */
+        .page-title {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            color: var(--chipotle-red);
+            text-transform: uppercase;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        /* --- Filters Section --- */
+        .restraunt_filters {
+            background-color: var(--chipotle-white);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            align-items: flex-end;
+            border: 1px solid var(--chipotle-brown);
+        }
+        
+        .restraunt_filter-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .restraunt_filter-group label {
+            font-weight: 700;
+            font-family: var(--font-heading);
+            color: var(--chipotle-brown);
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+        
+        .restraunt_filters select {
+            padding: 8px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: white;
+            color: var(--chipotle-brown);
+            font-family: var(--font-body);
+            min-width: 150px;
+        }
+
+        /* Themed Buttons */
+        .restraunt_filters button {
+            padding: 10px 20px;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: background-color 0.2s;
+        }
+
+        #apply-button {
+            background-color: var(--chipotle-red);
+            color: var(--chipotle-white);
+        }
+        #apply-button:hover {
+            background-color: #8a120e;
+        }
+
+        #reset-button {
+            background-color: var(--chipotle-brown);
+            color: var(--chipotle-white);
+        }
+        #reset-button:hover {
+            background-color: #330f00;
+        }
+
+        /* --- Restaurant List --- */
+        .restaurant-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        /* Themed Card Styling */
+        .restaurant-card {
+            background-color: var(--chipotle-white);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+            border-left: 5px solid var(--chipotle-red); /* Highlight feature */
+        }
+        
+        .restaurant-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .restaurant-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: var(--chipotle-brown);
+            margin-top: 0;
+            margin-bottom: 10px;
+            line-height: 1.1;
+        }
+
+        .restaurant-card p {
+            margin: 8px 0;
+            font-size: 1em;
+            color: var(--chipotle-brown);
+        }
+
+        .cuisine-tag {
+            display: inline-block;
+            background-color: var(--chipotle-beige); /* Light, neutral background */
+            color: var(--chipotle-brown);
+            padding: 4px 10px;
+            border-radius: 20px; /* Pill shape */
+            margin-right: 5px;
+            margin-top: 8px;
+            font-size: 0.85em;
+            font-weight: 600;
+            border: 1px solid #ddd;
+        }
+    </style>
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="restaurant.html">Restaurants</a>
-      <a href="booking.html">Your Bookings</a>
-      <a href="contact.html">Enquires</a>
-      <a href="login.html">Login</a>
-      <a href="teampage.html">Team Page</a>
-    </nav>
-  </header>
+    <header class="site-header">
+            
+        <nav class="main-nav">
+            <a href="index.html " class="brand-logo">
+                <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
+            </a>
 
-  <main>
-    <!-- Page content goes here -->
-  </main>
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="restaurant.html">RESTAURANTS</a></li>
+                <li><a href="booking.html">BOOKINGS</a></li>
+                <li><a href="contact.html">CONTACT TEAM</a></li>
+                <li><a href="teampage.html">MEET THE TEAM</a></li>
+                
+            </ul>
 
-  <footer>
-    <p>© 2025 CRFOODS</p>
-  </footer>
+            <div class="utility-links">
+                <span class="icon" id="auth-links">
+                    <a href="login.html">LOGIN</a>
+                </span> 
+            </div>
+        </nav>
+    </header>
+
+    <div class="restraunt_container">
+        
+        <h1 class="page-title">Book Your Next Feast 👑</h1>
+        
+        <div class="restraunt_filters">
+            <div class="restraunt_filter-group">
+                <label for="location-filter">Location:</label>
+                <select id="location-filter"></select>
+            </div>
+            <div class="restraunt_filter-group">
+                <label for="price-filter">Price Range (RM):</label>
+                <select id="price-filter"></select>
+            </div>
+            <div class="restraunt_filter-group">
+                <label for="cuisine-filter">Cuisine:</label>
+                <select id="cuisine-filter"></select>
+            </div>
+            
+            <button id="apply-button" onclick="applyFilters()">Apply Filters</button>
+            
+            <button id="reset-button" onclick="resetFilters()">Reset Filters</button>
+        </div>
+
+        <div class="restaurant-list" id="restaurant-list">
+            </div>
+    </div>
+
+    <script src="../js/restraunt.js"></script>
+    
+    <script>
+        // This code runs when ANY page loads
+        window.onload = function() {
+            const loggedInUser = localStorage.getItem("loggedInUser");
+            
+            // Find the auth links area (must have id="auth-links")
+            const authLinks = document.getElementById("auth-links");
+    
+        if (loggedInUser) {
+            const user = JSON.parse(loggedInUser);
+            authLinks.innerHTML = `
+                <a href="profile.html" style="color: var(--chipotle-brown); text-decoration: none;">My Profile (${user.name})</a> | 
+                <a href="#" onclick="logout()" style="color: var(--chipotle-brown); text-decoration: none;">Logout</a>
+                `;
+            }
+        // If not logged in → it stays as "Login | Sign Up" (default)
+        };
+
+        // Logout function (also needed on every page)
+        function logout() {
+            localStorage.removeItem("loggedInUser");
+            alert("Logged out successfully!");
+            window.location.href = "login.html";  // or "index.html"
+        }
+    </script>
 </body>
 </html>
