@@ -1,55 +1,5 @@
 const restraunts = [
     {
-        "slug": "", // Its like a UUID
-        "name": "", // Full name of restraunt
-        "locale": "", // (E.g. Bukit Bintang)
-        "location": "", // (E.g. KL, Selangor)
-        "price_range": "", // (E.g. RM1–20, 20-60, 60-100, 100-140, 140>)
-        "cuisine":[], // (e.g Asian, Chinese, Arabic...)
-        "phone_number":"",
-        "operation_hour": {
-            "monday":[
-                { "start": "*START_TIME*", "end": "*END_TIME*" }
-            ],
-            "tuesday":[
-                { "start": "*START_TIME*", "end": "*END_TIME*" }
-            ],
-            "wednesday":[
-                { "start": "*START_TIME*", "end": "*END_TIME*" }
-            ],
-            "thursday":[
-                { "start": "*START_TIME*", "end": "*END_TIME*" }
-            ],
-            "friday":[
-                { "start": "*START_TIME*", "end": "*END_TIME*" }
-            ],
-            "saturday":[
-                { "start": "*START_TIME*", "end": "*END_TIME*" }
-            ],
-            "sunday":[
-                { "start": "*START_TIME*", "end": "*END_TIME*" }
-            ],
-        },
-        "image":"", // Main FOOTER image of Restraunt
-        "gallery":[ // Additional image of Restraunt
-            ''
-        ],
-        "reviews": [
-        {
-            "username": "",
-            "rating": 5, 
-            "comment": "",
-        },
-        {
-            "username": "",
-            "rating": 3,
-            "comment": "",
-        }
-    ],
-    "average_rating": 0, 
-    "review_count": 0
-    },
-    {
         "slug": "nasi_kandar_shaaz", // Its like a UUID
         "name": "Restoran Nasi Kandar Shaaz", // Full name of restraunt
         "locale": "Bandar Sunway", // (E.g. Bukit Bintang)
