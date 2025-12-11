@@ -41,6 +41,7 @@
 </footer>
 
 <script src="../js/cv.js"></script>
+<script src="../js/logout.js"></script>
 <script>
 const container = document.getElementById('team-container');
 
@@ -75,13 +76,6 @@ if(cv.length === 0){
     }
     // If not logged in → it stays as "Login | Sign Up" (default)
   };
-
-  // Logout function (also needed on every page)
-  function logout() {
-    localStorage.removeItem("loggedInUser");
-    alert("Logged out successfully!");
-    window.location.href = "login.html";  // or "index.html"
-  }
 </script>
 </body>
 </html>
