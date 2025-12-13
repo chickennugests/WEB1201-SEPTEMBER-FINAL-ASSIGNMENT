@@ -814,3 +814,7 @@ footer {
     color: var(--chipotle-white);
     border: 1px solid var(--chipotle-white);
 }
+
+.hidden {
+  display: none;
+}
