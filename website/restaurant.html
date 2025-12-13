@@ -61,6 +61,7 @@
 
     <script src="../js/restraunt.js"></script>
     <script src="../js/restraunt-loader.js"></script>
+    <script src="../js/logout.js"></script>
     
     <script>
         // This code runs when ANY page loads
@@ -79,13 +80,6 @@
             }
         // If not logged in → it stays as "Login | Sign Up" (default)
         };
-
-        // Logout function (also needed on every page)
-        function logout() {
-            localStorage.removeItem("loggedInUser");
-            alert("Logged out successfully!");
-            window.location.href = "login.html";  // or "index.html"
-        }
     </script>
 </body>
 </html>

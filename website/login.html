@@ -6,20 +6,24 @@
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
   <style>
     .login-body {
-      background: white;
+      font-family: var(--font-body);
+      background-color: var(--chipotle-beige);
+      color: var(--chipotle-brown);
       height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
     }
-    .container {
-      background: white;
+    .login-container{
+      background-color: var(--chipotle-white);
       width: 400px;
-      border-radius: 16px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      margin-bottom: 30px;
       overflow: hidden;
-      box-shadow: 0 15px 35px black;
-      align-items: center; 
+      align-items: center;
       justify-content: center;
+      border: 1px solid var(--chipotle-brown);
     }
 
     .form-box {
@@ -29,7 +33,7 @@
 
     h2 {
       margin-bottom: 30px;
-      color: #333;
+      color: var(--chipotle-brown);
     }
 
     .input-group {
@@ -47,8 +51,7 @@
     }
 
     .input-group input:focus {
-      border-color: #667eea;
-      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+      border-color: #6e3b12;
     }
 
     .input-group i {
@@ -62,7 +65,7 @@
     button {
       width: 100%;
       padding: 12px;
-      background: #667eea;
+      background: #6e3b12;
       color: white;
       border: none;
       border-radius: 8px;
@@ -71,16 +74,17 @@
     }
 
     button:hover {
-      background: blue;
+      background: #381c06;
     }
 
     .link {
+      font-family: var(--font-heading);
       margin-top: 25px;
       color: #666;
     }
 
     .link a {
-      color: #667eea;
+      color: #6e3b12;
       text-decoration: none;
       font-weight: 600;
     }
@@ -120,7 +124,7 @@
 
   <main class="login-body">
     <!--Main Container for both-->
-    <div class="container">
+  <div class="login-container">
     <!-- Login Form -->
     <div id="login-box" class="form-box login-box">
       <h2>Login Page</h2>
@@ -160,93 +164,8 @@
     </div>
   </div>
   </main>
-  <script>
-    let users = JSON.parse(localStorage.getItem("users")) || [];
-
-    function showSignup() {
-      document.getElementById("login-box").style.display = "none";
-      document.getElementById("signup-box").style.display = "block";
-    }
-
-    function showLogin() {
-      document.getElementById("signup-box").style.display = "none";
-      document.getElementById("login-box").style.display = "block";
-    }
-
-    function signup() {
-      const name = document.getElementById("signup-name").value.trim();
-      const email = document.getElementById("signup-email").value.trim();
-      const password = document.getElementById("signup-password").value;
-
-      if (!name || !email || !password) {
-        alert("Please fill all fields!");
-        return;
-      }
-      
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        if (!emailRegex.test(email)) {
-        alert("Please enter a valid email address!");
-        return;
-      }
-
-      // Check if user already exists
-      if (users.find(user => user.email === email)) {
-        alert("User already exists!");
-        return;
-      }
-
-      // Save user
-      users.push({ name, email, password });
-      localStorage.setItem("users", JSON.stringify(users));
-      alert("Sign up successful! Now you can login.");
-      showLogin();
-    }
-
-    function login() {
-      const email = document.getElementById("login-email").value.trim();
-      const password = document.getElementById("login-password").value;
-
-      const user = users.find(u => u.email === email && u.password === password);
-
-      if (user) {
-        alert(`Welcome back, ${user.name}!`);
-        //this command can bring back to home page after successfully login
-        window.location.href = "index.html"
-
-        // Save logged-in user (so we remember after refresh)
-        localStorage.setItem("loggedInUser", JSON.stringify(user));
-
-        // Change the nav from "Login" to "My Profile"
-        document.getElementById("auth-links").innerHTML = `
-        <a href="profile.html">My Profile (${user.name})</a> | 
-        <a href="#" onclick="logout()">Logout</a>`;
-        } else {
-          alert("Wrong email or password!");
-        }
-    }
-
-    function logout() {
-      localStorage.removeItem("loggedInUser");
-      alert("Logged out successfully!");
+  <script src="../js/login.js"></script>
   
-      // Change back to Login/Signup
-      document.getElementById("auth-links").innerHTML = `
-        <a href="login.html">Login</a> | 
-        <a href="#" onclick="showSignup()">Sign Up</a>
-      `;
-}
-
-    //Press 'Enter' to submit
-    document.addEventListener("keypress", function(e) {
-      if (e.key === "Enter") {
-        if (document.getElementById("login-box").style.display !== "none") {
-          login();
-        } else {
-          signup();
-        }
-      }
-    });
-  </script>
   <footer>
     <p>© 2025 CRFOODS</p>
   </footer>

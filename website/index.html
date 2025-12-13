@@ -104,6 +104,7 @@
 
     <script src="../js/restraunt.js"></script>
     <script src="../js/restraunt-suggestions.js"></script>
+    <script src="../js/logout.js"></script>
     <script src="../js/chest.js"></script>
 
     <script>
@@ -123,13 +124,6 @@
         }
             // If not logged in → it stays as "Login | Sign Up" (default)
         };
-
-        // Logout function (also needed on every page)
-        function logout() {
-            localStorage.removeItem("loggedInUser");
-            alert("Logged out successfully!");
-            window.location.href = "login.html";  // or "index.html"
-        }
     </script>
 </body>
 </html>
