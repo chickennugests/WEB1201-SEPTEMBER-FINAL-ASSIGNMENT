@@ -8,6 +8,9 @@ window.addEventListener('DOMContentLoaded', () => {
   const timeInput = document.getElementById('time');
   const dateTimeWrapper = document.getElementById('datetime-wrapper');
 
+  const today = new Date().toISOString().split("T")[0];
+  dateInput.setAttribute("min", today);
+
   function resetFields() {
     guestsWrapper.classList.add('hidden');
     dateTimeWrapper.classList.add('hidden');
@@ -42,3 +45,4 @@ window.addEventListener('DOMContentLoaded', () => {
 
   updateFormFields();
 });
+

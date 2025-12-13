@@ -141,8 +141,8 @@
         </div>
 
         <div class="two-columns" id="datetime-wrapper">
-          <input type="date" name="date" id="date">
-          <input type="time" name="time" id="time">
+          <input type="date" name="date" id="date" placeholder="Select Date">
+          <input type="time" name="time" id="time" placeholder="Select Time">
         </div>
 
         <textarea name="message" placeholder="Special Requests / Message..." required></textarea>
@@ -158,6 +158,7 @@
   © 2025 CRFOODS
 </footer>
 
+<script src="../js/logout.js"></script>
 <script>
 window.addEventListener('DOMContentLoaded', () => {
   const inquiryRadios = document.querySelectorAll('input[name="inquiry-type"]');
@@ -168,6 +169,10 @@ window.addEventListener('DOMContentLoaded', () => {
   const dateInput = document.getElementById('date');
   const timeInput = document.getElementById('time');
   const dateTimeWrapper = document.getElementById('datetime-wrapper');
+
+  // Set min date to today
+  const today = new Date().toISOString().split("T")[0];
+  dateInput.setAttribute("min", today);
 
   function resetFields() {
     guestsWrapper.classList.add('hidden');
@@ -202,6 +207,7 @@ window.addEventListener('DOMContentLoaded', () => {
   inquiryRadios.forEach(radio => radio.addEventListener('change', updateFormFields));
   updateFormFields();
 
+  // Form submission
   const enquiryForm = document.getElementById('enquiry-form');
   const card = document.getElementById('form-card');
 
@@ -236,9 +242,6 @@ window.addEventListener('DOMContentLoaded', () => {
     }, 300);
   });
 
-  const today = new Date().toISOString().split("T")[0];
-  dateInput.setAttribute("min", today);
-
   // Handle login/profile display
   const loggedInUser = localStorage.getItem("loggedInUser");
   const authLinks = document.getElementById("auth-links");
@@ -251,7 +254,6 @@ window.addEventListener('DOMContentLoaded', () => {
   }
 });
 </script>
-
-<script src="../js/logout.js"></script>
 </body>
 </html>
+
