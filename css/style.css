@@ -615,6 +615,33 @@ footer {
     font-weight: 600;
 }
 
+.form-field {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    background-color: white;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    cursor: pointer;
+}
+#restraunt-select-wrapper {
+    display: block;
+    margin-bottom: 15px;
+}
+#restraunt-select-wrapper label {
+    margin-bottom: 10px;
+}
+.restraunt-select {
+    display: block;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 0;
+}
+
 .restraunt_container {
     max-width: 1200px;
     margin: auto;
