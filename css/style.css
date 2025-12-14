@@ -783,14 +783,6 @@ footer {
     gap: 20px
 }
 
-/* Container for the suggested cards (No changes needed here) */
-.restraunt-suggestion {
-    display: flex; 
-    flex-wrap: nowrap; 
-    justify-content: space-around; 
-    gap: 20px;
-}
-
 /* Link wrapper style (No changes needed here) */
 .restraunt-suggestion a {
     width: calc((100% - 40px) / 3);
@@ -846,3 +838,41 @@ footer {
 .hidden {
   display: none;
 }
+
+.thank-you-card {
+  text-align: center;
+  padding: 40px;
+}
+
+.thank-you-card h2 {
+  font-family: 'Oswald', sans-serif;
+  color: var(--chipotle-brown);
+  font-size: 40px;
+}
+
+.thank-you-card p {
+  font-size: 18px;
+  margin: 10px 0 20px;
+}
+
+.thank-you-card a {
+  display: inline-block;
+  margin-top: 20px;
+  background: var(--chipotle-brown);
+  color: white;
+  padding: 14px 26px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.3s;
+}
+
+.thank-you-card a:hover {
+  opacity: 0.85;
+}
+
+.thank-you-card a.home-btn {
+  background: var(--chipotle-red);
+}
+
