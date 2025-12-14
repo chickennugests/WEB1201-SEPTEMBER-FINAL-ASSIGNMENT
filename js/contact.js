@@ -95,7 +95,7 @@ window.addEventListener('DOMContentLoaded', () => {
   const enquiryForm = document.getElementById('enquiry-form');
   const card = document.getElementById('form-card');
 
-  enquiryForm.addEventListener('submit', function(e) {
+enquiryForm.addEventListener('submit', function(e) {
     e.preventDefault();
     card.style.opacity = "0";
 
@@ -135,14 +135,4 @@ window.addEventListener('DOMContentLoaded', () => {
         card.style.opacity = "1";
     }, 300);
   });
-});
-
-/* 
-
-  Heres my attempt to code some urlsearchparam to be carried forward from booking restraunt_detail
-
-*/
-
-document.addEventListener('DOMContentLoaded', () => {
-
 });
