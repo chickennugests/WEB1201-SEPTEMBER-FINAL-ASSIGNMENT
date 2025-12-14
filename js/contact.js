@@ -1,10 +1,9 @@
 window.addEventListener('DOMContentLoaded', () => {
-    const inquiryRadios = document.querySelectorAll('input[name="inquiry-type"]');
-
+  const inquiryRadios = document.querySelectorAll('input[name="inquiry-type"]');
   const guestsInput = document.getElementById('guests');
   const guestsWrapper = document.getElementById('guests-wrapper');
-  const restrauntSelectWrapper = document.getElementById('restraunt-select-wrapper'); 
-  const restrauntSelect = document.getElementById('restraunt-select'); 
+  const restrauntSelectWrapper = document.getElementById('restraunt-select-wrapper');
+  const restrauntSelect = document.getElementById('restraunt-select');
   
   const dateInput = document.getElementById('date');
   const timeInput = document.getElementById('time');
@@ -17,20 +16,15 @@ window.addEventListener('DOMContentLoaded', () => {
   function resetFields() {
     guestsWrapper.classList.add('hidden');
     dateTimeWrapper.classList.add('hidden');
-    
-    // UPDATED: Hide the whole restaurant select section
     restrauntSelectWrapper.classList.add('hidden'); 
 
     guestsInput.disabled = true;
     dateInput.disabled = true;
     timeInput.disabled = true;
-    
-    restrauntSelect.disabled = true;
 
     guestsInput.value = '';
     dateInput.value = '';
     timeInput.value = '';
-    restrauntSelect.value = ''; 
   }
 
   function updateFormFields() {
@@ -40,19 +34,17 @@ window.addEventListener('DOMContentLoaded', () => {
     if (selected === 'Reservation') {
       guestsWrapper.classList.remove('hidden');
       dateTimeWrapper.classList.remove('hidden');
-      restrauntSelectWrapper.classList.remove('hidden'); 
 
       guestsInput.disabled = false;
       dateInput.disabled = false;
       timeInput.disabled = false;
-      restrauntSelect.disabled = false; 
 
     } else if (selected === 'Catering') {
       guestsWrapper.classList.remove('hidden');
-      restrauntSelectWrapper.classList.remove('hidden'); 
-
+      dateTimeWrapper.classList.remove('hidden');
+      dateInput.disabled = false;
+      timeInput.disabled = false;
       guestsInput.disabled = false;
-      restrauntSelect.disabled = false; 
     }
   }
   
@@ -83,6 +75,16 @@ window.addEventListener('DOMContentLoaded', () => {
     selectElement.innerHTML += html; 
     
     console.log("Finished populating restaurant inquiries into SELECT dropdown.");
+
+      const params = new URLSearchParams(window.location.search);
+      const slug = params.get('slug');
+      if (!slug) {
+        console.log("No slug was provided, just assume user is going to contact team for :D")
+        return;
+      } else {
+        const restaurant = (typeof restraunts !== 'undefined') ? restraunts.find(r => r.slug === slug) : null;
+        restrauntSelect.value = slug;
+      }
   }
   
   inquiryRadios.forEach(radio => radio.addEventListener('change', updateFormFields));
@@ -98,6 +100,9 @@ window.addEventListener('DOMContentLoaded', () => {
     card.style.opacity = "0";
 
     setTimeout(() => {
+
+      // TODO: REMOVE IN LINE STYLING MOVE TO CSS FILE
+
         card.innerHTML = `
             <div style="text-align:center; padding:40px;">
                 <h2 style="font-family:'Oswald'; color:#451400; font-size:40px;">
@@ -114,6 +119,13 @@ window.addEventListener('DOMContentLoaded', () => {
 
                 <br><br>
 
+                <a href="inquiries.html"
+                   style="display:inline-block; margin-top:20px; background:#451400; color:white; padding:14px 26px; border-radius:10px; font-size:18px; font-weight:600; text-decoration:none;">
+                    Review Submitted Inquiries
+                </a>
+
+                <br><br>
+
                 <a href="index.html"
                    style="display:inline-block; background:#A81612; color:white; padding:14px 26px; border-radius:10px; font-size:18px; font-weight:600; text-decoration:none;">
                     Return to Home
@@ -125,3 +137,12 @@ window.addEventListener('DOMContentLoaded', () => {
   });
 });
 
+/* 
+
+  Heres my attempt to code some urlsearchparam to be carried forward from booking restraunt_detail
+
+*/
+
+document.addEventListener('DOMContentLoaded', () => {
+
+});

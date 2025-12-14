@@ -47,7 +47,11 @@
 
     textarea { height: 180px; resize: vertical; }
 
-    .two-columns { display: flex; gap: 20px; }
+    .two-columns { 
+      display: flex; 
+      gap: 20px; 
+    }
+
     .submit-btn {
       width: 100%;
       padding: 16px;
@@ -61,19 +65,6 @@
     }
 
     .submit-btn:hover { opacity: 0.85; }
-
-    footer {
-      margin-top: 60px;
-      background: #451400;
-      color: white;
-      text-align: center;
-      padding: 25px;
-      font-family: 'Oswald';
-      text-transform: uppercase;
-      letter-spacing: 1px;
-    }
-
-    .hidden { display: none; }
 
     .restraunt-select {
     display: flex;
@@ -97,7 +88,7 @@
       <ul class="nav-links">
           <li><a href="index.html">HOME</a></li>
           <li><a href="restaurant.html">RESTAURANTS</a></li>
-          <li><a href="booking.html">BOOKINGS</a></li>
+          <li><a href="inquiries.html">YOUR INQURIES</a></li>
           <li><a href="contact.html">CONTACT TEAM</a></li>
           <li><a href="teampage.html">MEET THE TEAM</a></li>
       </ul>
@@ -143,9 +134,10 @@
           <label><input type="radio" name="inquiry-type" value="Other"> <span>Other</span></label>
         </div>
 
-<br>
+  <br>
         
-      <div class="inquiry-options" id="restraunt-select-wrapper"> <label for="restraunt-select" style="font-weight:600; padding: 0; background: none; border: none; cursor: default; min-height: auto;">
+      <div id="restraunt-select-wrapper"> 
+          <label for="restraunt-select" style="font-weight:600";>
               Restaurant-Specific Inquiry (Select only if inquiry is about a restaurant)
           </label>
           
@@ -156,7 +148,7 @@
       </div>
 
         <div id="guests-wrapper">
-          <input type="number" name="guests" id="guests" placeholder="Number of Guests (optional)" min="1">
+          <input type="number" name="guests" id="guests" placeholder="Number of Guests (optional)" min="1" max="400">
         </div>
 
         <div class="two-columns" id="datetime-wrapper">
