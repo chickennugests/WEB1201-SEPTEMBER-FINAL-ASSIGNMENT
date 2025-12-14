@@ -59,6 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const bannerContainer = document.getElementById('banner-image');
     const galleryContainer = document.getElementById('gallery-container');
     const galleryGrid = document.getElementById('gallery-grid');
+    const bookbtn = document.getElementById('btn-primary-booknow');
     
     if (!slug) {
         detailElement.innerHTML = '<h2 class="section-title">Error: Restaurant slug not provided.</h2>';
@@ -95,6 +96,15 @@ document.addEventListener('DOMContentLoaded', () => {
     } else {
         galleryContainer.style.display = 'none';
     }
+
+    // Render my button :(
+    const link = document.createElement('a');
+    link.href = `contact.html?slug=${slug}`;
+    link.style.textDecoration = 'none';
+    link.style.color = 'inherit';
+    const parentElement = bookbtn.parentElement;
+    parentElement.insertBefore(link, bookbtn);
+    link.appendChild(bookbtn);
 
     // --- DETAIL RENDERING LOGIC (THEMED) ---
     

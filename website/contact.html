@@ -47,7 +47,11 @@
 
     textarea { height: 180px; resize: vertical; }
 
-    .two-columns { display: flex; gap: 20px; }
+    .two-columns { 
+      display: flex; 
+      gap: 20px; 
+    }
+
     .submit-btn {
       width: 100%;
       padding: 16px;
@@ -62,18 +66,12 @@
 
     .submit-btn:hover { opacity: 0.85; }
 
-    footer {
-      margin-top: 60px;
-      background: #451400;
-      color: white;
-      text-align: center;
-      padding: 25px;
-      font-family: 'Oswald';
-      text-transform: uppercase;
-      letter-spacing: 1px;
+    .restraunt-select {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px; 
     }
-
-    .hidden { display: none; }
 
     @media (max-width: 700px) { .two-columns { flex-direction: column; } }
   </style>
@@ -90,7 +88,7 @@
       <ul class="nav-links">
           <li><a href="index.html">HOME</a></li>
           <li><a href="restaurant.html">RESTAURANTS</a></li>
-          <li><a href="booking.html">BOOKINGS</a></li>
+          <li><a href="inquiries.html">YOUR INQURIES</a></li>
           <li><a href="contact.html">CONTACT TEAM</a></li>
           <li><a href="teampage.html">MEET THE TEAM</a></li>
       </ul>
@@ -129,15 +127,28 @@
                required>
 
         <label style="font-weight:600;">Type of Inquiry</label>
-        <div class="inquiry-options horizontal">
+        <div class="inquiry-options">
           <label><input type="radio" name="inquiry-type" value="Reservation"> <span>Reservation</span></label>
           <label><input type="radio" name="inquiry-type" value="Catering"> <span>Catering</span></label>
           <label><input type="radio" name="inquiry-type" value="Feedback"> <span>Feedback</span></label>
           <label><input type="radio" name="inquiry-type" value="Other"> <span>Other</span></label>
         </div>
 
+  <br>
+        
+      <div id="restraunt-select-wrapper"> 
+          <label for="restraunt-select" style="font-weight:600";>
+              Restaurant-Specific Inquiry (Select only if inquiry is about a restaurant)
+          </label>
+          
+              <select id="restraunt-select" 
+                      name="restaurant-inquiry" 
+                      class="form-field">
+              </select>
+      </div>
+
         <div id="guests-wrapper">
-          <input type="number" name="guests" id="guests" placeholder="Number of Guests (optional)" min="1">
+          <input type="number" name="guests" id="guests" placeholder="Number of Guests (optional)" min="1" max="400">
         </div>
 
         <div class="two-columns" id="datetime-wrapper">
@@ -159,89 +170,11 @@
 </footer>
 
 <script src="../js/logout.js"></script>
+<script src="../js/restraunt.js"></script>
+<script src="../js/contact.js"></script>
+
 <script>
 window.addEventListener('DOMContentLoaded', () => {
-  const inquiryRadios = document.querySelectorAll('input[name="inquiry-type"]');
-
-  const guestsInput = document.getElementById('guests');
-  const guestsWrapper = document.getElementById('guests-wrapper');
-
-  const dateInput = document.getElementById('date');
-  const timeInput = document.getElementById('time');
-  const dateTimeWrapper = document.getElementById('datetime-wrapper');
-
-  // Set min date to today
-  const today = new Date().toISOString().split("T")[0];
-  dateInput.setAttribute("min", today);
-
-  function resetFields() {
-    guestsWrapper.classList.add('hidden');
-    dateTimeWrapper.classList.add('hidden');
-
-    guestsInput.disabled = true;
-    dateInput.disabled = true;
-    timeInput.disabled = true;
-
-    guestsInput.value = '';
-    dateInput.value = '';
-    timeInput.value = '';
-  }
-
-  function updateFormFields() {
-    const selected = document.querySelector('input[name="inquiry-type"]:checked')?.value;
-    resetFields();
-
-    if (selected === 'Reservation') {
-      guestsWrapper.classList.remove('hidden');
-      dateTimeWrapper.classList.remove('hidden');
-
-      guestsInput.disabled = false;
-      dateInput.disabled = false;
-      timeInput.disabled = false;
-    } else if (selected === 'Catering') {
-      guestsWrapper.classList.remove('hidden');
-      guestsInput.disabled = false;
-    }
-  }
-
-  inquiryRadios.forEach(radio => radio.addEventListener('change', updateFormFields));
-  updateFormFields();
-
-  // Form submission
-  const enquiryForm = document.getElementById('enquiry-form');
-  const card = document.getElementById('form-card');
-
-  enquiryForm.addEventListener('submit', function(e) {
-    e.preventDefault();
-    card.style.opacity = "0";
-
-    setTimeout(() => {
-        card.innerHTML = `
-            <div style="text-align:center; padding:40px;">
-                <h2 style="font-family:'Oswald'; color:#451400; font-size:40px;">
-                    Thank You!
-                </h2>
-                <p style="font-size:18px; margin:10px 0 20px;">
-                    Your inquiry has been successfully submitted.
-                </p>
-
-                <a href="contact.html"
-                   style="display:inline-block; margin-top:20px; background:#451400; color:white; padding:14px 26px; border-radius:10px; font-size:18px; font-weight:600; text-decoration:none;">
-                    Submit Another Inquiry
-                </a>
-
-                <br><br>
-
-                <a href="index.html"
-                   style="display:inline-block; background:#A81612; color:white; padding:14px 26px; border-radius:10px; font-size:18px; font-weight:600; text-decoration:none;">
-                    Return to Home
-                </a>
-            </div>
-        `;
-        card.style.opacity = "1";
-    }, 300);
-  });
-
   // Handle login/profile display
   const loggedInUser = localStorage.getItem("loggedInUser");
   const authLinks = document.getElementById("auth-links");
