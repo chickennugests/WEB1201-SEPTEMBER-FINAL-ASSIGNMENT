@@ -1,37 +1,95 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Personal Information</title>
-    <link rel="stylesheet" href="../css/style.css">
-</head>
-<style>
-    .container {
-        height: 50%;
-        width: 100%;
-        padding: 15px;
-        box-shadow: 0 15px 35px black;
-        background-color: grey;
-        border-radius: 15px;
-        gap: 10px;
-    }
-    .profile-pic {
-        background-color: white;
+  <meta charset="UTF-8">
+  <title>My Profile</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    .profile-body {
+        font-family: var(--font-body);
+        background-color: var(--chipotle-beige);
+        color: var(--chipotle-brown);
+        height: 100vh;
         display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .profile-container1 {
+        display: flex;
+        flex-direction: column;
+        background-color: var(--chipotle-white);
+        width: 75vw;
+        height: 75vh;
+        border-radius: 8px;
+        margin-bottom: 30px;
+        overflow: hidden;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid var(--chipotle-brown);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .profile-container2 {
+        display: flex;
+        flex-direction: row;
+        background-color: var(--chipotle-white);
+        width: 50vw;
+        height: 50vh;
+        margin-bottom: 30px;
+        overflow: hidden;
         justify-content: flex-start;
-        align-items: flex-start;
+        gap:10px;
+    }
+    .profile-card1 {
+        border: 3px solid var(--chipotle-brown);
+        display: flex;
+        background: #fdf8f0;
+        padding: 10px;
+        border-radius: 10px;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
         flex-grow: 1;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     }
-    .profile-des {
-        background-color: white;
+    .profile-card2 {
+        flex-direction: column;
+        border: 1px solid var(--chipotle-brown);
         display: flex;
+        background: #634309;
+        color: white;
+        padding: 10px;
+        border-radius: 10px;
+        text-align: center;
         justify-content: flex-start;
         align-items: flex-start;
-        flex-grow: 3;
+        flex-grow: 10;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        gap:10px;
     }
-</style>
+    .profile-card2 p {
+        font-size: 18px;
+    }
+    .avatar {
+        background-image: url('../img/resource/king.png');
+        background-size: cover;
+        background-position: center;
+        height: 100%;
+        width: 20vw;
+    }
+    .logout-btn {
+        margin-top: 20px;
+        padding: 10px 20px;
+        background: #6e3b12;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+  </style>
+</head>
 <body>
     <header class="site-header">
-            
         <nav class="main-nav">
             <a href="index.html " class="brand-logo">
                 <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
@@ -53,32 +111,37 @@
             </div>
         </nav>
     </header>
+    <main class="profile-body">
+        <div class="profile-container1">
+            <h1 id="greeting">Loading...</h1>
+            <div class="profile-container2">
+                <div class="profile-card1">
+                    <div class="avatar"></div>
+                </div>
+                <div class="profile-card2">
+                    <p><strong>Name:</strong> <span id="user-name">Loading...</span></p>
+                    <p><strong>Email:</strong> <span id="user-email">Loading...</span></p>
+                    <div style="margin-top: 30px; width: 100%;">
+                        <textarea placeholder="Say something funny to yourself..." 
+                            style="margin-top: 30px; 
+                            width: 100%; 
+                            height: 300px; 
+                            padding: 12px; 
+                            border: 1px solid var(--chipotle-brown); 
+                            border-radius: 8px; 
+                            background: #fdf8f0; 
+                            font-size: 1rem; 
+                            color: var(--chipotle-brown); 
+                            resize: vertical; 
+                            box-sizing: border-box;"></textarea>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
 
-  <main>
-    <div class="container">
-        <div class="profile-pic"></div>
-        <div class="profile-des"></div>
-
-    </div>
-  </main>
-  <script src="../js/logout.js"></script>
-  <script>
-    // This code runs when ANY page loads
-    window.onload = function() {
-        const loggedInUser = localStorage.getItem("loggedInUser");
-    
-        // Find the auth links area (must have id="auth-links")
-        const authLinks = document.getElementById("auth-links");
-    
-        if (loggedInUser) {
-        const user = JSON.parse(loggedInUser);
-        authLinks.innerHTML = `
-            <a href="profile.html" style="color: var(--chipotle-brown); text-decoration: none;">My Profile (${user.name})</a> | 
-            <a href="#" onclick="logout()" style="color: var(--chipotle-brown); text-decoration: none;">Logout</a>
-            `;
-        }
-        // If not logged in → it stays as "Login | Sign Up" (default)
-    };
-    </script>
+    <script src="../js/logout.js"></script>
+    <script src="../js/login-checker.js"></script>
+  <script src="../js/profile.js"></script>
 </body>
 </html>
