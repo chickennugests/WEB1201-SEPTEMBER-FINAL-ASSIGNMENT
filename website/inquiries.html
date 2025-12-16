@@ -1,72 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Inquiries</title>
+  <title>Restaurant Booking</title>
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-<header class="site-header">
-  <nav class="main-nav">
-    <a href="index.html" class="brand-logo">
-      <img src="../img/homepage/weblogo.jpg" alt="Logo" class="logo-img">
-    </a>
-    <ul class="nav-links">
-      <li><a href="index.html">HOME</a></li>
-      <li><a href="restaurant.html">RESTAURANTS</a></li>
-      <li><a href="inquiries.html">YOUR INQUIRIES</a></li>
-      <li><a href="contact.html">CONTACT TEAM</a></li>
-      <li><a href="teampage.html">MEET THE TEAM</a></li>
-    </ul>
-    <div class="utility-links">
-      <span id="auth-links"><a href="login.html">LOGIN</a></span>
-    </div>
-  </nav>
-</header>
+    <header class="site-header">
+            
+        <nav class="main-nav">
+            <a href="index.html " class="brand-logo">
+                <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
+            </a>
 
-<main>
-  <h1 class="page-title">My Submitted Inquiries</h1>
-  <div id="inquiries-container"></div>
-</main>
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="restaurant.html">RESTAURANTS</a></li>
+                <li><a href="inquiries.html">YOUR INQURIES</a></li>
+                <li><a href="contact.html">CONTACT TEAM</a></li>
+                <li><a href="teampage.html">MEET THE TEAM</a></li>
+                
+            </ul>
 
-<script src="../js/logout.js"></script>
-<script>
-window.addEventListener('DOMContentLoaded', () => {
-  const loggedInUser = JSON.parse(localStorage.getItem("loggedInUser"));
+            <div class="utility-links">
+                <span class="icon" id="auth-links">
+                    <a href="login.html">LOGIN</a>
+                </span> 
+            </div>
+        </nav>
+    </header>
+    
+  <main>
+    <!-- Page content goes here -->
+  </main>
 
-  if (!loggedInUser) {
-    alert("You must be logged in to view your inquiries.");
-    window.location.href = "login.html";
-    return;
-  }
-
-  // Update login/profile links
-  const authLinks = document.getElementById("auth-links");
-  authLinks.innerHTML = `
-    <a href="profile.html">${loggedInUser.name}</a> |
-    <a href="#" onclick="logout()">Logout</a>
-  `;
-
-  const container = document.getElementById("inquiries-container");
-  const allInquiries = JSON.parse(localStorage.getItem("inquiries")) || [];
-  const myInquiries = allInquiries.filter(i => i.user === loggedInUser.name);
-
-  if (myInquiries.length === 0) {
-    container.innerHTML = "<p>You have not submitted any inquiries yet.</p>";
-  } else {
-    container.innerHTML = myInquiries.map(i => `
-      <div class="restaurant-card">
-        <h3>${i.inquiryType} - ${i.restaurant || "N/A"}</h3>
-        <p><strong>Date:</strong> ${i.date || "-"}</p>
-        <p><strong>Time:</strong> ${i.time || "-"}</p>
-        <p><strong>Guests:</strong> ${i.guests || "-"}</p>
-        <p><strong>Message:</strong> ${i.message}</p>
-        <p><small>Submitted on: ${new Date(i.submittedAt).toLocaleString()}</small></p>
-      </div>
-    `).join('');
-  }
-});
+  <script src="../js/logout.js"></script>
+  <script>
+  // This code runs when ANY page loads
+  window.onload = function() {
+    const loggedInUser = localStorage.getItem("loggedInUser");
+    
+    // Find the auth links area (must have id="auth-links")
+    const authLinks = document.getElementById("auth-links");
+    
+    if (loggedInUser) {
+      const user = JSON.parse(loggedInUser);
+      authLinks.innerHTML = `
+          <a href="profile.html" style="color: var(--chipotle-brown); text-decoration: none;">My Profile (${user.name})</a> | 
+          <a href="#" onclick="logout()" style="color: var(--chipotle-brown); text-decoration: none;">Logout</a>
+          `;
+    }
+    // If not logged in → it stays as "Login | Sign Up" (default)
+  };
 </script>
+
+  <footer>
+    <p>© 2025 CRFOODS</p>
+  </footer>
 </body>
 </html>
