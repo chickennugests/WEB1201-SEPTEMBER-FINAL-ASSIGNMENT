@@ -38,8 +38,8 @@ window.addEventListener('DOMContentLoaded', () => {
     restrauntSelectWrapper.classList.add('hidden');
 
     guestsInput.disabled = true;
-    dateInput.disabled = true;
-    timeInput.disabled = true;
+    dateInput.disabled = false;
+    timeInput.disabled = false;
 
     guestsInput.value = '';
     dateInput.value = '';
