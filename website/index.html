@@ -9,13 +9,17 @@
 </head>
 <body>
 
+<!-- ================= HEADER (With Mobile Sidebar) ================= -->
     <header class="site-header">
         <nav class="main-nav">
+            
+            <!-- 1. LOGO -->
             <a href="index.html" class="brand-logo">
                 <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
             </a>
 
-            <ul class="nav-links">
+            <!-- 2. DESKTOP LINKS (Hidden on Mobile) -->
+            <ul class="nav-links desktop-menu">
                 <li><a href="index.html">HOME</a></li>
                 <li><a href="restaurant.html">RESTAURANTS</a></li>
                 <li><a href="booking.html">BOOKINGS</a></li>
@@ -23,12 +27,40 @@
                 <li><a href="teampage.html">MEET THE TEAM</a></li>
             </ul>
 
-            <div class="utility-links">
+            <!-- 3. UTILITY LINKS (Login) -->
+            <div class="utility-links desktop-menu">
                 <span class="icon" id="auth-links">
                     <a href="login.html">LOGIN</a>
                 </span> 
             </div>
+
+            <!-- 4. MOBILE MENU BUTTON (Hamburger Icon) -->
+            <div class="mobile-menu-btn" onclick="toggleSidebar()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
         </nav>
+
+        <!-- 5. SIDEBAR MENU (Hidden by default) -->
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h3>MENU</h3>
+                <button class="close-btn" onclick="toggleSidebar()">&times;</button>
+            </div>
+            <ul class="sidebar-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="restaurant.html">RESTAURANTS</a></li>
+                <li><a href="booking.html">BOOKINGS</a></li>
+                <li><a href="contact.html">CONTACT TEAM</a></li>
+                <li><a href="teampage.html">MEET THE TEAM</a></li>
+                <li><a href="login.html">LOGIN</a></li>
+            </ul>
+        </div>
+        
+        <!-- Overlay (Darkens background when menu is open) -->
+        <div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
     </header>
 
     <section class="hero" style="background-image: url('../img/homepage/indexbp.jpg');">
@@ -63,8 +95,7 @@
 
     <footer class="site-footer">
         <div class="footer-container">
-            
-      
+                     
             <div class="footer-col">
                 <h3>CRFOOD</h3>
                 <p>The strategic way to dine.</p>
@@ -107,6 +138,25 @@
                 `;
             }
         };
+    </script>
+
+<!-- ================= HEADER (With Mobile Sidebar) ================= -->
+   
+        
+        <!-- Overlay (Darkens background when menu is open) -->
+        <div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
+    </header>
+
+    
+
+    <!-- ADD THIS SCRIPT AT THE VERY BOTTOM OF YOUR HTML (Before </body>) -->
+    <script>
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('sidebar-overlay');
+            sidebar.classList.toggle('active');
+            overlay.classList.toggle('active');
+        }
     </script>
 </body>
 </html>
