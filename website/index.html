@@ -125,38 +125,6 @@
     <script src="../js/restraunt-suggestions.js"></script>
     <script src="../js/logout.js"></script>
     <script src="../js/chest.js"></script>
-
-    <script>
-        window.onload = function() {
-            const loggedInUser = localStorage.getItem("loggedInUser");
-            const authLinks = document.getElementById("auth-links");
-            if (loggedInUser) {
-                const user = JSON.parse(loggedInUser);
-                authLinks.innerHTML = `
-                    <a href="profile.html" style="color: var(--chipotle-brown); text-decoration: none;">My Profile (${user.name})</a> | 
-                    <a href="#" onclick="logout()" style="color: var(--chipotle-brown); text-decoration: none;">Logout</a>
-                `;
-            }
-        };
-    </script>
-
-<!-- ================= HEADER (With Mobile Sidebar) ================= -->
-   
-        
-        <!-- Overlay (Darkens background when menu is open) -->
-        <div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
-    </header>
-
-    
-
-    <!-- ADD THIS SCRIPT AT THE VERY BOTTOM OF YOUR HTML (Before </body>) -->
-    <script>
-        function toggleSidebar() {
-            const sidebar = document.getElementById('sidebar');
-            const overlay = document.getElementById('sidebar-overlay');
-            sidebar.classList.toggle('active');
-            overlay.classList.toggle('active');
-        }
-    </script>
+    <script src="../js/login-checker.js"></script>
 </body>
 </html>
