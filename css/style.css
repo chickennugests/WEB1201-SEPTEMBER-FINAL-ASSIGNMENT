@@ -1,7 +1,8 @@
+/* ================= VARIABLES ================= */
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;700&display=swap');
 
 :root {
-    --chipotle-brown: #451400;   
+    --chipotle-brown: #451400;    
     --chipotle-red: #A81612;      
     --chipotle-beige: #F4F1EA;    
     --chipotle-white: #FFFFFF;
@@ -9,16 +10,14 @@
     --font-body: 'Open Sans', sans-serif;
 }
 
-
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 body {
     font-family: var(--font-body);
-    background-color: var(--chipotle-beige); 
     color: var(--chipotle-brown);
     background-color: var(--chipotle-beige);
     line-height: 1.6;
-    flex-direction: column;
+    display: block; 
     min-height: 100vh;
 }
 
@@ -31,7 +30,7 @@ a {
 /* ================= HEADER ================= */
 .site-header {
     background: var(--chipotle-white);
-    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08); /* Softer, deeper shadow */
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -41,8 +40,10 @@ a {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 40px;
-    height: 80px;
+    padding: 15px 5%; /* Use percentage for better responsiveness */
+    height: 90px; /* Slightly taller for breathing room */
+    max-width: 1400px; /* Prevent stretching on wide screens */
+    margin: 0 auto;
 }
 
 .brand-logo {
@@ -51,34 +52,61 @@ a {
 }
 
 .logo-img {
-    height: 60px;
+    height: 65px; /* Slightly larger logo */
     width: auto;
     display: block;
+    transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.05); /* Subtle zoom on hover */
 }
 
 .nav-links {
     display: flex;
-    gap: 30px;
+    gap: 40px; /* More spacing between links */
 }
 
 .nav-links a {
     font-family: var(--font-heading);
     font-weight: 700;
-    font-size: 1.1rem;
+    font-size: 1.15rem; /* Slightly larger font */
     text-transform: uppercase;
     color: var(--chipotle-brown);
-    transition: color 0.2s;
+    position: relative; /* For underline effect */
+    padding-bottom: 5px;
 }
 
-.nav-links a:hover { color: var(--chipotle-red); }
+/* Animated Underline Effect */
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--chipotle-red);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-links a:hover { 
+    color: var(--chipotle-red); 
+}
 
 .utility-links {
     font-family: var(--font-heading);
     font-weight: 700;
-    font-size: 1.1rem;
+    font-size: 1rem;
     text-transform: uppercase;
     color: var(--chipotle-brown);
     transition: color 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 20px;
 }
 
 .sign-in-btn {
@@ -97,8 +125,6 @@ a {
 }
 
 /* ================= HERO SECTION ================= */
-/* "HERO" is the term used for the prominent section of the webpage aka the first thing you see*/
-
 .hero {
     background-color: #222; 
     background-size: cover;
@@ -159,21 +185,23 @@ a {
     background-color: #8a120e;
 }
 
-/* ================= CHEST SECTION (UPDATED) ================= */
+/* ================= CHEST SECTION ================= */
 .promo-banner {
     background-color: var(--chipotle-white);
-    padding: 80px 20px;
+    padding: 150px 20px;
     display: flex;
     justify-content: center;
+    align-items: center;
 }
 
 .banner-content {
     display: flex;
-    flex-direction: column; /* Stack vertically */
-    align-items: center;    /* Center horizontally */
+    flex-direction: column; 
+    align-items: center;
     justify-content: center;
-    gap: 30px;              /* Space between text and image */
+    gap: 30px;
     text-align: center;
+    width: 100%;
 }
 
 .banner-text h2 {
@@ -184,12 +212,18 @@ a {
     margin-bottom: 5px;
 }
 
-.banner-text h3 {
-    font-size: 1.5rem;
+/* The "FOOD CHEST" text style */
+.chest-title {
+    font-family: var(--font-heading);
+    font-size: 4rem;
     font-weight: 700;
-    margin-bottom: 15px;
     color: var(--chipotle-red);
     text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-top: 60px;   
+    margin-bottom: 5px;
+    line-height: 1;
+    text-shadow: 2px 2px 0px rgba(0,0,0,0.1);
 }
 
 .banner-text p {
@@ -200,31 +234,35 @@ a {
 .banner-image img {
     max-width: 350px;
     height: auto;
+    display: block;
+    margin: 0 auto;
     filter: drop-shadow(0 10px 15px rgba(0,0,0,0.2));
 }
+
 .btn-chest {
     display: inline-block;
-    background-color: var(--chipotle-brown); /* Brown button to contrast the white background */
+    background-color: var(--chipotle-brown);
     color: white;
     padding: 12px 35px;
     font-family: var(--font-heading);
     font-size: 1.1rem;
     font-weight: 700;
+    border: none;
     border-radius: 4px;
     text-transform: uppercase;
-    margin-top: 10px; /* Space between chest and button */
-
+    margin-top: 20px;
+    cursor: pointer;
 }
 
 .btn-chest:hover {
-    background-color: #330f00; /* Darker brown on hover */
+    background-color: #330f00; 
 }
+
 /* ================= FOOTER ================= */
 .site-footer {
-    background-color: var(--chipotle-brown); /* Dark Brown Background */
+    background-color: var(--chipotle-brown);
     color: white;
     padding-top: 60px;
-    margin-top: auto; /* Pushes footer to bottom if page is short */
 }
 
 .footer-container {
@@ -233,7 +271,7 @@ a {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 40px 60px 40px;
-    flex-wrap: wrap; /* Wraps on mobile */
+    flex-wrap: wrap; 
     gap: 40px;
 }
 
@@ -242,7 +280,6 @@ a {
     min-width: 200px;
 }
 
-/* Headings in Footer */
 .footer-col h3 {
     font-family: var(--font-heading);
     font-size: 2rem;
@@ -253,13 +290,12 @@ a {
 .footer-col h4 {
     font-family: var(--font-heading);
     font-size: 1.2rem;
-    color: #ccc; /* Slightly gray to distinguish from main text */
+    color: #ccc; 
     margin-bottom: 20px;
     text-transform: uppercase;
     letter-spacing: 1px;
 }
 
-/* Footer Links */
 .footer-col a {
     display: block;
     color: white;
@@ -270,7 +306,7 @@ a {
 }
 
 .footer-col a:hover {
-    color: var(--chipotle-red); /* Red on hover */
+    color: var(--chipotle-red); 
     text-decoration: underline;
 }
 
@@ -280,93 +316,27 @@ a {
     margin-bottom: 20px;
 }
 
-/* Social Icons (Simple Text Boxes for now) */
-.social-icons {
-    display: flex;
-    gap: 15px;
-}
-
-.social-icons a {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 40px;
-    height: 40px;
-    border: 2px solid white;
-    border-radius: 50%;
-    font-weight: bold;
-    font-size: 0.8rem;
-}
-
-.social-icons a:hover {
-    background-color: white;
-    color: var(--chipotle-brown);
-    text-decoration: none;
-}
-
-/* Bottom Copyright Bar */
 .footer-bottom {
-    background-color: #330f00; /* Slightly darker brown */
+    background-color: #330f00; 
     text-align: center;
     padding: 20px;
     font-size: 0.8rem;
     color: #888;
-}   
-
-header {
-    background-color: var(--chipotle-white);
-    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-    position: sticky;
-    top: 0;
-    z-index: 100;
 }
 
-nav {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-    flex-wrap: wrap;
-    gap: 30px;
-}
-
-nav a {
+/* ================= TEAM PAGE STYLES ================= */
+.page-title {
     font-family: var(--font-heading);
-    font-size: 1.1rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    color: var(--chipotle-brown);
-    padding-bottom: 5px;
-    border-bottom: 2px solid transparent;
-}
-
-nav a:hover {
+    font-size: 3rem;
     color: var(--chipotle-red);
-    border-bottom: 2px solid var(--chipotle-red);
-}
-
-h1 {
-    font-family: var(--font-heading);
-    text-align: center;
-    font-size: 3.5rem;
-    color: var(--chipotle-brown);
     text-transform: uppercase;
     margin: 50px 0 30px 0;
+    text-align: center;
 }
-
-
-h2 { 
-    font-family: var(--font-heading); 
-    margin: 0 0 10px 0; 
-    color: var(--chipotle-brown); 
-}
-    
-/* Begining styling for teampage.html */
 
 .team-container {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); 
-    grid-template-rows: repeat(2, auto);  
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
     gap: 40px;
     max-width: 900px; 
     margin: 0 auto;
@@ -430,10 +400,7 @@ h2 {
     background-color: #8a120e;
 }
 
-/* End styling for teampage.html */
-
-/* Begining styling for cv.html */
-
+/* ================= CV & OTHER STYLES ================= */
 .cv_container {
     width: 80%;
     margin: 40px auto;
@@ -456,12 +423,6 @@ h2 {
     width: 70%;
     border-radius: 10px;
     margin-bottom: 20px;
-    transition: 0.3s;
-}
-
-.pfp_left img:hover {
-    transform: scale(1.05);
-    box-shadow: 0 4px 16px rgba(255,255,255,0.4);
 }
 
 .pfp_right {
@@ -479,12 +440,7 @@ h2 {
     font-family: var(--font-heading);
 }
 
-.info { line-height: 1.6; margin-bottom: 8px; }
-
-
-.contact-us-section {
-    padding: 60px 20px;
-}
+.contact-us-section { padding: 60px 20px; }
 
 .form-header h2 {
     text-align: center;
@@ -501,10 +457,7 @@ h2 {
     border-radius: 3px;
 }
 
-.contact-us-container {
-    max-width: 900px;
-    margin: 0 auto;
-}
+.contact-us-container { max-width: 900px; margin: 0 auto; }
 
 .enquiry-form-card {
     background: var(--chipotle-white);
@@ -513,7 +466,7 @@ h2 {
     box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
 }
 
-input, textarea {
+input, textarea, .restraunt_filters select {
     width: 100%;
     padding: 15px;
     border: 1px solid #ccc;
@@ -525,6 +478,7 @@ input, textarea {
 textarea { height: 180px; resize: vertical; }
 
 .two-columns { display: flex; gap: 20px; }
+
 .submit-btn {
     width: 100%;
     padding: 16px;
@@ -649,17 +603,6 @@ footer {
     padding: 20px;
 }
 
-/* Themed Page Title */
-.page-title {
-    font-family: var(--font-heading);
-    font-size: 3rem;
-    color: var(--chipotle-red);
-    text-transform: uppercase;
-    margin-bottom: 25px;
-    text-align: center;
-}
-
-/* --- Filters Section --- */
 .restraunt_filters {
     background-color: var(--chipotle-white);
     padding: 20px;
@@ -673,78 +616,18 @@ footer {
     border: 1px solid var(--chipotle-brown);
 }
 
-.restraunt_filter-group {
-    display: flex;
-    flex-direction: column;
-}
-
-.restraunt_filter-group label {
-    font-weight: 700;
-    font-family: var(--font-heading);
-    color: var(--chipotle-brown);
-    margin-bottom: 5px;
-    text-transform: uppercase;
-    font-size: 0.9rem;
-}
-
-.restraunt_filters select {
-    padding: 8px 10px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    background-color: white;
-    color: var(--chipotle-brown);
-    font-family: var(--font-body);
-    min-width: 150px;
-}
-
-/* Themed Buttons */
-.restraunt_filters button {
-    padding: 10px 20px;
-    font-family: var(--font-heading);
-    font-weight: 700;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-    text-transform: uppercase;
-    transition: background-color 0.2s;
-}
-
-#apply-button {
-    background-color: var(--chipotle-red);
-    color: var(--chipotle-white);
-}
-#apply-button:hover {
-    background-color: #8a120e;
-}
-
-#reset-button {
-    background-color: var(--chipotle-brown);
-    color: var(--chipotle-white);
-}
-#reset-button:hover {
-    background-color: #330f00;
-}
-
-/* --- Restaurant List --- */
 .restaurant-list {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: 25px;
 }
 
-/* Themed Card Styling */
 .restaurant-card {
     background-color: var(--chipotle-white);
     padding: 20px;
     border-radius: 8px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    transition: transform 0.2s, box-shadow 0.2s;
-    border-left: 5px solid var(--chipotle-red); /* Highlight feature */
-}
-
-.restaurant-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+    border-left: 5px solid var(--chipotle-red);
 }
 
 .restaurant-card h3 {
@@ -756,18 +639,12 @@ footer {
     line-height: 1.1;
 }
 
-.restaurant-card p {
-    margin: 8px 0;
-    font-size: 1em;
-    color: var(--chipotle-brown);
-}
-
 .cuisine-tag {
     display: inline-block;
-    background-color: var(--chipotle-beige); /* Light, neutral background */
+    background-color: var(--chipotle-beige);
     color: var(--chipotle-brown);
     padding: 4px 10px;
-    border-radius: 20px; /* Pill shape */
+    border-radius: 20px;
     margin-right: 5px;
     margin-top: 8px;
     font-size: 0.85em;
@@ -775,22 +652,22 @@ footer {
     border: 1px solid #ddd;
 }
 
-/* Container for the suggested cards (No changes needed here) */
 .restraunt-suggestion {
     display: flex; 
     flex-wrap: nowrap; 
     justify-content: space-around; 
-    gap: 20px
+    gap: 20px;
 }
 
-/* Link wrapper style (No changes needed here) */
 .restraunt-suggestion a {
     width: calc((100% - 40px) / 3);
     flex-shrink: 0; 
-    margin-bottom: 20px; /* This controls the vertical spacing between rows of cards */
+    margin-bottom: 20px; 
 }
 
-/* Fix: Target the card element */
+/* ========================================================= */
+/* FIX: WHITE TEXT ON RESTAURANT IMAGES (Suggestions)       */
+/* ========================================================= */
 .restaurant-card.has-image {
     background-size: cover;
     background-position: center;
@@ -799,15 +676,13 @@ footer {
     border: none;
     overflow: hidden;
     position: relative;
-    color: var(--chipotle-white);
+    color: var(--chipotle-white); 
     border-left: none;
     background-color: transparent;
 }
 
-/* Fix: Target the inner overlay element */
 .card-overlay {
     background: rgba(0, 0, 0, 0.6);
-    /* Fix: Ensure padding is consistent, slightly more at the bottom */
     padding: 15px 15px 20px 15px; 
     color: var(--chipotle-white);
     height: 100%;
@@ -816,19 +691,17 @@ footer {
     justify-content: flex-end; 
 }
 
-/* Fix: Reduce vertical margins on text elements inside the overlay for tight stacking */
 .restaurant-card.has-image .card-overlay p {
     margin: 5px 0; 
     color: var(--chipotle-white);
 }
 
-/* Ensure headings are styled */
 .restaurant-card.has-image h3 {
     color: var(--chipotle-white);
-    margin-bottom: 8px; /* Added some margin for spacing between heading and text */
+    margin-bottom: 8px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
 }
 
-/* Cuisine tag styling */
 .restaurant-card.has-image .cuisine-tag {
     background-color: rgba(255, 255, 255, 0.2);
     color: var(--chipotle-white);
@@ -876,3 +749,283 @@ footer {
   background: var(--chipotle-red);
 }
 
+
+
+/* ========================================================= */
+/* MOBILE PHONE FIXES (Starts Here)                */
+/* ========================================================= */
+@media (max-width: 768px) {
+    
+    /* 1. Header & Navigation */
+    .main-nav {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        gap: 15px;
+    }
+
+    /* 2. Hero Section Text */
+    .hero h1 {
+        font-size: 3rem; /* Smaller title on phone */
+    }
+
+    /* 3. Chest Section Padding */
+    .promo-banner {
+        padding: 60px 20px; /* Reduce the huge margin */
+    }
+    
+    .chest-title {
+        font-size: 2.5rem; /* Smaller text */
+        margin-top: 40px;
+    }
+    
+    .banner-image img {
+        max-width: 250px; /* Smaller image */
+    }
+
+    /* 4. Restaurant Suggestions Row */
+    .restraunt-suggestion {
+        flex-wrap: wrap; /* Allows cards to stack on phone */
+    }
+
+    .restraunt-suggestion a {
+        width: 100%; /* Full width cards on phone */
+    }
+
+    /* 5. Team Page & Footer */
+    .team-container, .footer-container {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+    }
+    
+    .cv_container {
+        flex-direction: column;
+    }
+    
+    .pfp_left, .pfp_right {
+        width: 100%;
+    }
+}
+/* ================= MOBILE SIDEBAR STYLES ================= */
+
+/* 1. Hide Mobile Elements on Desktop */
+.mobile-menu-btn, .sidebar, .sidebar-overlay {
+    display: none; /* Default state: hidden */
+}
+
+/* 2. Hamburger Button Style */
+.mobile-menu-btn {
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1100;
+}
+
+.mobile-menu-btn span {
+    width: 30px;
+    height: 3px;
+    background-color: var(--chipotle-brown);
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* 3. Sidebar Container */
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: -300px; /* Hidden off-screen to the right */
+    width: 280px;
+    height: 100vh;
+    background-color: var(--chipotle-white);
+    box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+    z-index: 2000; /* On top of everything */
+    padding: 20px;
+    transition: right 0.3s ease-in-out;
+    display: flex; /* Allow flex layout inside */
+    flex-direction: column;
+}
+
+/* When sidebar is active (Open) */
+.sidebar.active {
+    right: 0; /* Slide in */
+}
+
+/* Sidebar Header (Title & Close Button) */
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--chipotle-beige);
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.sidebar-header h3 {
+    font-family: var(--font-heading);
+    color: var(--chipotle-brown);
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 2.5rem;
+    color: var(--chipotle-brown);
+    cursor: pointer;
+    line-height: 1;
+}
+
+/* Sidebar Links */
+.sidebar-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-links li {
+    margin-bottom: 15px;
+}
+
+.sidebar-links a {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    color: var(--chipotle-brown);
+    text-transform: uppercase;
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background 0.2s;
+}
+
+.sidebar-links a:hover {
+    background-color: var(--chipotle-beige);
+    color: var(--chipotle-red);
+}
+
+/* 4. Dark Overlay */
+.sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    z-index: 1500;
+    opacity: 0;
+    pointer-events: none; /* Click-through when hidden */
+    transition: opacity 0.3s ease;
+}
+
+.sidebar-overlay.active {
+    opacity: 1;
+    pointer-events: auto; /* Catch clicks when visible */
+}
+
+/* ================= MEDIA QUERY (Phone Trigger) ================= */
+/* ================= MEDIA QUERY (Phone Trigger) ================= */
+@media (max-width: 768px) {
+    
+    /* 1. HEADER LAYOUT: Center the Logo by default */
+    .main-nav {
+        display: flex;
+        justify-content: center; /* This forces the Logo to the absolute center */
+        align-items: center;
+        padding: 10px 20px;
+        height: 70px;
+        position: relative; /* Important for positioning the button */
+    }
+
+    /* 2. Position Hamburger Button to the Absolute Left */
+    .mobile-menu-btn {
+        display: flex;
+        position: absolute; /* Takes it out of the flow */
+        left: 20px;         /* Pins it to the left */
+        top: 50%;           /* Centers it vertically */
+        transform: translateY(-50%);
+    }
+
+    /* 3. Logo Styles */
+    .brand-logo {
+        display: block;
+        /* Removed flex-grow/order as they are no longer needed */
+    }
+
+    .logo-img {
+        height: 50px; 
+    }
+
+    /* 4. Utility Links (Login) - Optional on Mobile */
+    .utility-links {
+        display: none; 
+    }
+
+    /* 5. Hide Desktop Menu Links */
+    .desktop-menu {
+        display: none !important;
+    }
+
+    /* 6. Enable Sidebar Structure */
+    .sidebar, .sidebar-overlay {
+        display: block; 
+    }
+    
+    /* Initially hide sidebar off-screen */
+    .sidebar { right: auto; left: -300px; display: flex; } 
+    .sidebar-overlay { opacity: 0; pointer-events: none; }
+
+    /* Animation for Left-Side Menu */
+    .sidebar.active {
+        left: 0; 
+    }
+
+    /* 7. Hero Section Text Adjustment */
+    .hero h1 {
+        font-size: 3rem; 
+    }
+
+    /* 8. Chest Section Padding */
+    .promo-banner {
+        padding: 60px 20px; 
+    }
+    
+    .chest-title {
+        font-size: 2.5rem; 
+        margin-top: 40px;
+    }
+    
+    .banner-image img {
+        max-width: 250px; 
+    }
+
+    /* 9. Restaurant Suggestions Row */
+    .restraunt-suggestion {
+        flex-wrap: wrap; 
+    }
+
+    .restraunt-suggestion a {
+        width: 100%; 
+    }
+
+    /* 10. Footer & Team Page Stack */
+    .team-container, .footer-container {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+    }
+    
+    .cv_container {
+        flex-direction: column;
+    }
+    
+    .pfp_left, .pfp_right {
+        width: 100%;
+    }
+}
