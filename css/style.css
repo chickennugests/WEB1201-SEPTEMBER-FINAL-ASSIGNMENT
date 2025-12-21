@@ -1029,3 +1029,14 @@ footer {
         width: 100%;
     }
 }
+
+h1 {
+    font-family: var(--font-heading); 
+    color: var(--chipotle-red);     
+    text-align: center;             
+    text-transform: uppercase;     
+    font-size: 3.5rem;              
+    margin-top: 50px;             
+    margin-bottom: 30px;            
+    letter-spacing: 2px;            
+}
