@@ -11,7 +11,7 @@
   <style>
     .contact-us-section { padding: 60px 20px; }
 
-    .form-header h2 {
+    .form-header h1 {
       text-align: center;
       font-family: 'Oswald';
       color: #451400;
@@ -47,7 +47,11 @@
 
     textarea { height: 180px; resize: vertical; }
 
-    .two-columns { display: flex; gap: 20px; }
+    .two-columns { 
+      display: flex; 
+      gap: 20px; 
+    }
+
     .submit-btn {
       width: 100%;
       padding: 16px;
@@ -62,15 +66,11 @@
 
     .submit-btn:hover { opacity: 0.85; }
 
-    footer {
-      margin-top: 60px;
-      background: #451400;
-      color: white;
-      text-align: center;
-      padding: 25px;
-      font-family: 'Oswald';
-      text-transform: uppercase;
-      letter-spacing: 1px;
+    .restraunt-select {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px; 
     }
 
     @media (max-width: 700px) { .two-columns { flex-direction: column; } }
@@ -79,28 +79,27 @@
 
 <body>
 
-    <header class="site-header">    
-        <nav class="main-nav">
-            <a href="index.html " class="brand-logo">
-                <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
-            </a>
+<header class="site-header">    
+  <nav class="main-nav">
+      <a href="index.html" class="brand-logo">
+          <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
+      </a>
 
-            <ul class="nav-links">
-                <li><a href="index.html">HOME</a></li>
-                <li><a href="restaurant.html">RESTAURANTS</a></li>
-                <li><a href="booking.html">BOOKINGS</a></li>
-                <li><a href="contact.html">CONTACT TEAM</a></li>
-                <li><a href="teampage.html">MEET THE TEAM</a></li>
-                
-            </ul>
+      <ul class="nav-links">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="restaurant.html">RESTAURANTS</a></li>
+          <li><a href="inquiries.html">YOUR INQURIES</a></li>
+          <li><a href="contact.html">CONTACT TEAM</a></li>
+          <li><a href="teampage.html">MEET THE TEAM</a></li>
+      </ul>
 
-            <div class="utility-links">
-                <span class="icon" id="auth-links">
-                    <a href="login.html">LOGIN</a>
-                </span> 
-            </div>
-        </nav>
-    </header>
+      <div class="utility-links">
+          <span class="icon" id="auth-links">
+              <a href="login.html">LOGIN</a>
+          </span> 
+      </div>
+  </nav>
+</header>
 
 <section class="contact-us-section">
   <div class="form-header">
@@ -128,18 +127,33 @@
                required>
 
         <label style="font-weight:600;">Type of Inquiry</label>
-        <div class="inquiry-options horizontal">
+        <div class="inquiry-options">
           <label><input type="radio" name="inquiry-type" value="Reservation"> <span>Reservation</span></label>
           <label><input type="radio" name="inquiry-type" value="Catering"> <span>Catering</span></label>
           <label><input type="radio" name="inquiry-type" value="Feedback"> <span>Feedback</span></label>
           <label><input type="radio" name="inquiry-type" value="Other"> <span>Other</span></label>
         </div>
 
-        <input type="number" name="guests" placeholder="Number of Guests (optional)" min="1">
+  <br>
 
-        <div class="two-columns">
-          <input type="date" name="date" id="date">
-          <input type="time" name="time">
+      <div id="restraunt-select-wrapper"> 
+          <label for="restraunt-select" style="font-weight:600";>
+              Restaurant-Specific Inquiry (Select only if inquiry is about a restaurant)
+          </label>
+
+              <select id="restraunt-select" 
+                      name="restaurant-inquiry" 
+                      class="form-field">
+              </select>
+      </div>
+
+        <div id="guests-wrapper">
+          <input type="number" name="guests" id="guests" placeholder="Number of Guests (optional)" min="1" max="400">
+        </div>
+
+        <div class="two-columns" id="datetime-wrapper">
+          <input type="date" name="date" id="date" placeholder="Select Date">
+          <input type="time" name="time" id="time" placeholder="Select Time">
         </div>
 
         <textarea name="message" placeholder="Special Requests / Message..." required></textarea>
@@ -156,50 +170,24 @@
 </footer>
 
 <script src="../js/logout.js"></script>
-<script src="../js/login-checker.js"></script>
+<script src="../js/restraunt.js"></script>
+<script src="../js/contact.js"></script>
+
 <script>
-document.getElementById('enquiry-form').addEventListener('submit', function(e) {
-    e.preventDefault();
-
-    const card = document.getElementById('form-card');
-    card.style.opacity = "0";
-
-    setTimeout(() => {
-        card.innerHTML = `
-            <div style="text-align:center; padding:40px;">
-                <h2 style="font-family:'Oswald'; color:#451400; font-size:40px;">
-                    Thank You!
-                </h2>
-                <p style="font-size:18px; margin:10px 0 20px;">
-                    Your inquiry has been successfully submitted.
-                </p>
-
-                <a href="contact.html"
-                   style="display:inline-block; margin-top:20px; background:#451400; color:white; padding:14px 26px; border-radius:10px; font-size:18px; font-weight:600; text-decoration:none;">
-                    Submit Another Inquiry
-                </a>
-
-                <br><br>
-
-                <a href="index.html"
-                   style="display:inline-block; background:#A81612; color:white; padding:14px 26px; border-radius:10px; font-size:18px; font-weight:600; text-decoration:none;">
-                    Return to Home
-                </a>
-            </div>
-        `;
-        card.style.opacity = "1";
-    }, 300);
+window.addEventListener('DOMContentLoaded', () => {
+  // Handle login/profile display
+  const loggedInUser = localStorage.getItem("loggedInUser");
+  const authLinks = document.getElementById("auth-links");
+  if (loggedInUser) {
+    const user = JSON.parse(loggedInUser);
+    authLinks.innerHTML = `
+      <a href="profile.html" style="color: var(--chipotle-brown); text-decoration: none;">My Profile (${user.name})</a> | 
+      <a href="#" onclick="logout()" style="color: var(--chipotle-brown); text-decoration: none;">Logout</a>
+    `;
+  }
 });
-  
-const today = new Date().toISOString().split("T")[0];
-document.getElementById("date").setAttribute("min", today);
-</script> 
+</script>
 </body>
 </html>
-
-
-
-
-
 
 

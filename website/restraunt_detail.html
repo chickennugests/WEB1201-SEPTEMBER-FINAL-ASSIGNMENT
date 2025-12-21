@@ -10,17 +10,6 @@
     <style>
         /* ================= RESTAURANT DETAIL STYLES (THEMED) ================= */
 
-        body {
-            font-family: var(--font-body);
-            background-color: var(--chipotle-beige); 
-            color: var(--chipotle-brown);
-            margin: 0;
-            padding: 0;
-            padding-bottom: 50px; 
-        }
-        
-        a { text-decoration: none; color: inherit; }
-
         .container {
             max-width: 1000px; 
             margin: 40px auto;
@@ -55,14 +44,14 @@
             box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
         }
 
-        .gallery-grid {
+        .restraunt-gallery-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
             gap: 15px;
             margin-bottom: 30px;
         }
         
-        .gallery-grid img {
+        .restraunt-gallery-grid img {
             width: 100%;
             height: 120px;
             object-fit: cover;
@@ -71,18 +60,8 @@
             transition: opacity 0.2s;
         }
 
-        .gallery-grid img:hover {
+        .restraunt-gallery-grid img:hover {
             opacity: 1;
-        }
-
-        /* --- Detail Styles --- */
-        .detail-header h1 {
-            font-family: var(--font-heading);
-            font-size: 3rem;
-            color: var(--chipotle-brown);
-            text-transform: uppercase;
-            margin-top: 0;
-            margin-bottom: 10px;
         }
 
         .rating-box {
@@ -213,7 +192,7 @@
             <ul class="nav-links">
                 <li><a href="index.html">HOME</a></li>
                 <li><a href="restaurant.html">RESTAURANTS</a></li>
-                <li><a href="booking.html">BOOKINGS</a></li>
+                <li><a href="inquiries.html">YOUR INQURIES</a></li>
                 <li><a href="contact.html">CONTACT TEAM</a></li>
                 <li><a href="teampage.html">MEET THE TEAM</a></li>
                 
@@ -235,10 +214,10 @@
 
         <!-- TODO: FUCNTION FOR BOOKNOW -->
          
-        <a href="#" class="btn-primary-booknow">BOOK NOW</a>
+        <a id="btn-primary-booknow" class="btn-primary-booknow">BOOK NOW</a>
         <div class="info-section" id="gallery-container" style="display:none;">
             <h2 class="section-title">Gallery</h2>
-            <div class="gallery-grid" id="gallery-grid">
+            <div class="restraunt-gallery-grid" id="gallery-grid">
             </div>
         </div>
 
@@ -248,7 +227,7 @@
     </div>
 
     <script src="../js/restraunt.js"></script> 
-    <script src="../js/detail.js"></script>
+    <script src="../js/restraunt-detail.js"></script>
     <script src="../js/logout.js"></script>
     <script src="../js/login-checker.js"></script>
 </body>
