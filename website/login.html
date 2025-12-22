@@ -2,6 +2,7 @@
 <html>
 <head>
   <title>Restaurant Booking</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="../css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
   <style>
@@ -16,7 +17,8 @@
     }
     .login-container{
       background-color: var(--chipotle-white);
-      width: 400px;
+      width: 90%;
+      max-width: 400px;
       border-radius: 8px;
       box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
       margin-bottom: 30px;
@@ -96,6 +98,35 @@
     /* set login page as default element to pop up in container */
     .login-box { display: block; }
     .signup-box { display: none; }
+    @media (max-width: 480px) {
+    .form-box {
+      padding: 30px 20px; 
+    }
+  
+    h2 {
+      font-size: 24px; 
+      margin-bottom: 20px;
+    }
+  
+    .input-group {
+      margin: 20px 0;  
+    }
+  
+    .input-group input {
+      padding: 12px 45px 12px 15px;
+      font-size: 16px;
+    }
+  
+    button {
+      padding: 14px;
+      font-size: 17px;
+    }
+  
+    .link {
+      font-size: 14px;
+      margin-top: 20px;
+    }
+  }
   </style>
 </head>
 <body>
@@ -108,7 +139,7 @@
             <ul class="nav-links">
                 <li><a href="index.html">HOME</a></li>
                 <li><a href="restaurant.html">RESTAURANTS</a></li>
-                <li><a href="inquiries.html">YOUR INQURIES</a></li>
+                <li><a href="booking.html">BOOKINGS</a></li>
                 <li><a href="contact.html">CONTACT TEAM</a></li>
                 <li><a href="teampage.html">MEET THE TEAM</a></li>
                 
