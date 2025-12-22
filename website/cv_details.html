@@ -50,7 +50,7 @@
             <ul class="sidebar-links">
                 <li><a href="index.html">HOME</a></li>
                 <li><a href="restaurant.html">RESTAURANTS</a></li>
-                <li><a href="booking.html">BOOKINGS</a></li>
+                <li><a href="booking.html">YOUR INQURIES</a></li>
                 <li><a href="contact.html">CONTACT TEAM</a></li>
                 <li><a href="teampage.html">MEET THE TEAM</a></li>
                 <li><a href="login.html">LOGIN</a></li>
@@ -120,27 +120,7 @@
 <script src="../js/cv-loader.js"></script>
 <script src="../js/logout.js"></script>
 <script src="../js/login-checker.js"></script>
-   <script>
-        window.onload = function() {
-            const loggedInUser = localStorage.getItem("loggedInUser");
-            const authLinks = document.getElementById("auth-links");
-            if (loggedInUser) {
-                const user = JSON.parse(loggedInUser);
-                authLinks.innerHTML = `
-                    <a href="profile.html" style="color: var(--chipotle-brown); text-decoration: none;">My Profile (${user.name})</a> | 
-                    <a href="#" onclick="logout()" style="color: var(--chipotle-brown); text-decoration: none;">Logout</a>
-                `;
-            }
-        };
-
-        function toggleSidebar() {
-            const sidebar = document.getElementById('sidebar');
-            const overlay = document.getElementById('sidebar-overlay');
-            sidebar.classList.toggle('active');
-            overlay.classList.toggle('active');
-        }
-    </script>
-
+<script src="../js/phoneview.js"></script>
 </body>
 </html>
 
