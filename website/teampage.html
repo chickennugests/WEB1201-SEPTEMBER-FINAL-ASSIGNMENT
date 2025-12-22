@@ -49,7 +49,7 @@
             <ul class="sidebar-links">
                 <li><a href="index.html">HOME</a></li>
                 <li><a href="restaurant.html">RESTAURANTS</a></li>
-                <li><a href="inquiries.html">BOOKINGS</a></li>
+                <li><a href="inquiries.html">YOUR INQURIES</a></li>
                 <li><a href="contact.html">CONTACT TEAM</a></li>
                 <li><a href="teampage.html">MEET THE TEAM</a></li>
                 <li><a href="login.html">LOGIN</a></li>
@@ -95,27 +95,26 @@
 <script src="../js/cv.js"></script>
 <script src="../js/logout.js"></script>
 <script src="../js/login-checker.js"></script>
-<script src="../js/cv_details.js"></script>
-   <script>
-        window.onload = function() {
-            const loggedInUser = localStorage.getItem("loggedInUser");
-            const authLinks = document.getElementById("auth-links");
-            if (loggedInUser) {
-                const user = JSON.parse(loggedInUser);
-                authLinks.innerHTML = `
-                    <a href="profile.html" style="color: var(--chipotle-brown); text-decoration: none;">My Profile (${user.name})</a> | 
-                    <a href="#" onclick="logout()" style="color: var(--chipotle-brown); text-decoration: none;">Logout</a>
-                `;
-            }
-        };
+<script>
+const container = document.getElementById('team-container');
 
-        function toggleSidebar() {
-            const sidebar = document.getElementById('sidebar');
-            const overlay = document.getElementById('sidebar-overlay');
-            sidebar.classList.toggle('active');
-            overlay.classList.toggle('active');
-        }
-    </script>
+if(cv.length === 0){
+    container.innerHTML = '<p style="text-align:center; color:#555;">No team members found.</p>';
+} else {
+    cv.slice(0, 4).forEach(member => {
+        const card = document.createElement('div');
+        card.className = 'team-card';
+        card.innerHTML = `
+            <img src="${member.profile_pic}" alt="Profile picture of ${member.name}">
+            <h3>${member.name}</h3>
+            <p>${member.details}</p>
+            <a href="cv_details.html?profile=${encodeURIComponent(member.slug)}">View CV</a>
+        `;
+        container.appendChild(card);
+    });
+}
+</script>
+ <script src="../js/phoneview.js"></script>
 </body>
 </html>
 
