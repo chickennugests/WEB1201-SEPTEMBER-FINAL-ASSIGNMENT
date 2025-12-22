@@ -56,13 +56,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const detailElement = document.getElementById('restaurant-detail');
     const titleElement = document.getElementById('detail-title');
     
-    const bannerContainer = document.getElementById('banner-image');
+    const bannerContainer = document.getElementById('restraunt-banner-image');
     const galleryContainer = document.getElementById('gallery-container');
     const galleryGrid = document.getElementById('gallery-grid');
     const bookbtn = document.getElementById('btn-primary-booknow');
     
     if (!slug) {
-        detailElement.innerHTML = '<h2 class="section-title">Error: Restaurant slug not provided.</h2>';
+        detailElement.innerHTML = '<h2 class="restraunt-detailed-section-title">Error: Restaurant slug not provided.</h2>';
         return;
     }
 
@@ -70,7 +70,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const restaurant = (typeof restraunts !== 'undefined') ? restraunts.find(r => r.slug === slug) : null; 
 
     if (!restaurant) {
-        detailElement.innerHTML = `<h2 class="section-title">Error: Restaurant with slug "${slug}" not found.</h2>`;
+        detailElement.innerHTML = `<h2 class="restraunt-detailed-section-title">Error: Restaurant with slug "${slug}" not found.</h2>`;
         return;
     }
 
@@ -112,7 +112,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Create the cuisine tags using the themed class
     const cuisineTags = (restaurant.cuisine || [])
-        .map(c => `<span class="cuisine-tag">${c}</span>`)
+        .map(c => `<span class="restraunt-detailed-cuisine-tag">${c}</span>`)
         .join('');
     
     const operationHoursHtml = getHoursHtml(restaurant.operation_hour);
@@ -141,7 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Generate Reviews Section. Use review count for the heading.
     const reviewCount = restaurant.review_count !== undefined ? restaurant.review_count : (restaurant.reviews ? restaurant.reviews.length : 0);
     const reviewsSection = `
-        <h2 class="section-title">Reviews (${reviewCount})</h2>
+        <h2 class="restraunt-detailed-section-title">Reviews (${reviewCount})</h2>
         <div id="reviews-list">
             ${reviewsHtml || '<p>No reviews available yet.</p>'}
         </div>
@@ -160,12 +160,12 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="info-grid">
             
             <div class="info-area"> 
-                <div class="info-item" style="margin-top: 20px;">
+                <div class="restraunt-info-item" style="margin-top: 20px;">
                     <strong>Cuisines</strong>
                     <p>${cuisineTags || 'N/A'}</p>
                 </div>
 
-                <div class="info-item" style="margin-top: 20px;">
+                <div class="restraunt-info-item" style="margin-top: 20px; margin-bottom: 20px">
                     <strong>Location & Price</strong>
                     <p>📍 ${restaurant.locale || 'N/A'}, ${restaurant.location || 'N/A'}</p>
                     <p>💰 RM${restaurant.price_range || 'N/A'}</p>
@@ -173,7 +173,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
 
             <div class="hours-area">
-                <h2 class="section-title">Operation Hours</h2>
+                <h2 class="restraunt-detailed-section-title">Operation Hours</h2>
                 ${operationHoursHtml}
             </div>
         </div>
