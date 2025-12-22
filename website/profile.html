@@ -10,25 +10,55 @@
 <body>
     <header class="site-header">
         <nav class="main-nav">
-            <a href="index.html " class="brand-logo">
+            
+           
+            <a href="index.html" class="brand-logo">
                 <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
             </a>
 
-            <ul class="nav-links">
+            
+            <ul class="nav-links desktop-menu">
                 <li><a href="index.html">HOME</a></li>
                 <li><a href="restaurant.html">RESTAURANTS</a></li>
                 <li><a href="inquiries.html">YOUR INQURIES</a></li>
                 <li><a href="contact.html">CONTACT TEAM</a></li>
                 <li><a href="teampage.html">MEET THE TEAM</a></li>
-                
             </ul>
 
-            <div class="utility-links">
+           
+            <div class="utility-links desktop-menu">
                 <span class="icon" id="auth-links">
                     <a href="login.html">LOGIN</a>
                 </span> 
             </div>
+
+            
+            <div class="mobile-menu-btn" onclick="toggleSidebar()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
         </nav>
+
+        
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h3>MENU</h3>
+                <button class="close-btn" onclick="toggleSidebar()">&times;</button>
+            </div>
+            <ul class="sidebar-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="restaurant.html">RESTAURANTS</a></li>
+                <li><a href="inquiries.html">BOOKINGS</a></li>
+                <li><a href="contact.html">CONTACT TEAM</a></li>
+                <li><a href="teampage.html">MEET THE TEAM</a></li>
+                <li><a href="login.html">LOGIN</a></li>
+            </ul>
+        </div>
+        
+       
+        <div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
     </header>
     <main class="profile-body">
         <div class="profile-container1">
@@ -49,8 +79,56 @@
         </div>
     </main>
 
+      <footer class="site-footer">
+        <div class="footer-container">
+                     
+            <div class="footer-col">
+                <h3>CRFOOD</h3>
+                <p>The strategic way to dine.</p>
+            </div>
+
+        
+            <div class="footer-col">
+                <h4>DISCOVER</h4>
+                <a href="restaurant.html">Restaurants</a>
+            </div>
+
+           
+            <div class="footer-col">
+                <h4>SUPPORT</h4>
+                <a href="contact.html">Contact Team</a>
+                <a href="teampage.html">Meet The Team</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 CRFOOD. All Rights Reserved.</p>
+        </div>
+    </footer>
+
     <script src="../js/logout.js"></script>
     <script src="../js/login-checker.js"></script>
   <script src="../js/profile.js"></script>
+     <script>
+        window.onload = function() {
+            const loggedInUser = localStorage.getItem("loggedInUser");
+            const authLinks = document.getElementById("auth-links");
+            if (loggedInUser) {
+                const user = JSON.parse(loggedInUser);
+                authLinks.innerHTML = `
+                    <a href="profile.html" style="color: var(--chipotle-brown); text-decoration: none;">My Profile (${user.name})</a> | 
+                    <a href="#" onclick="logout()" style="color: var(--chipotle-brown); text-decoration: none;">Logout</a>
+                `;
+            }
+        };
+
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('sidebar-overlay');
+            sidebar.classList.toggle('active');
+            overlay.classList.toggle('active');
+        }
+    </script>
 </body>
 </html>

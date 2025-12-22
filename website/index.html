@@ -9,16 +9,16 @@
 </head>
 <body>
 
-<!-- ================= HEADER (With Mobile Sidebar) ================= -->
+
     <header class="site-header">
         <nav class="main-nav">
             
-            <!-- 1. LOGO -->
+            
             <a href="index.html" class="brand-logo">
                 <img src="../img/homepage/weblogo.jpg" alt="My Logo" class="logo-img">
             </a>
 
-            <!-- 2. DESKTOP LINKS (Hidden on Mobile) -->
+         
             <ul class="nav-links desktop-menu">
                 <li><a href="index.html">HOME</a></li>
                 <li><a href="restaurant.html">RESTAURANTS</a></li>
@@ -27,14 +27,12 @@
                 <li><a href="teampage.html">MEET THE TEAM</a></li>
             </ul>
 
-            <!-- 3. UTILITY LINKS (Login) -->
             <div class="utility-links desktop-menu">
                 <span class="icon" id="auth-links">
                     <a href="login.html">LOGIN</a>
                 </span> 
             </div>
 
-            <!-- 4. MOBILE MENU BUTTON (Hamburger Icon) -->
             <div class="mobile-menu-btn" onclick="toggleSidebar()">
                 <span></span>
                 <span></span>
@@ -43,7 +41,7 @@
 
         </nav>
 
-        <!-- 5. SIDEBAR MENU (Hidden by default) -->
+       
         <div class="sidebar" id="sidebar">
             <div class="sidebar-header">
                 <h3>MENU</h3>
@@ -52,14 +50,14 @@
             <ul class="sidebar-links">
                 <li><a href="index.html">HOME</a></li>
                 <li><a href="restaurant.html">RESTAURANTS</a></li>
-                <li><a href="booking.html">BOOKINGS</a></li>
+                <li><a href="inquiries.html">BOOKINGS</a></li>
                 <li><a href="contact.html">CONTACT TEAM</a></li>
                 <li><a href="teampage.html">MEET THE TEAM</a></li>
                 <li><a href="login.html">LOGIN</a></li>
             </ul>
         </div>
         
-        <!-- Overlay (Darkens background when menu is open) -->
+        
         <div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
     </header>
 
@@ -80,7 +78,7 @@
                 
                 <div class="restraunt-suggestion" id="restraunt-suggestion"></div>
                 
-                <!-- REMOVED "Random 3..." and upgraded "Food Chest" -->
+                
                 <h3 class="chest-title">FOOD CHEST</h3>
             </div>
 
@@ -126,5 +124,25 @@
     <script src="../js/logout.js"></script>
     <script src="../js/chest.js"></script>
     <script src="../js/login-checker.js"></script>
+       <script>
+        window.onload = function() {
+            const loggedInUser = localStorage.getItem("loggedInUser");
+            const authLinks = document.getElementById("auth-links");
+            if (loggedInUser) {
+                const user = JSON.parse(loggedInUser);
+                authLinks.innerHTML = `
+                    <a href="profile.html" style="color: var(--chipotle-brown); text-decoration: none;">My Profile (${user.name})</a> | 
+                    <a href="#" onclick="logout()" style="color: var(--chipotle-brown); text-decoration: none;">Logout</a>
+                `;
+            }
+        };
+
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('sidebar-overlay');
+            sidebar.classList.toggle('active');
+            overlay.classList.toggle('active');
+        }
+    </script>
 </body>
 </html>
