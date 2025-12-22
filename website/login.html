@@ -28,22 +28,22 @@
       border: 1px solid var(--chipotle-brown);
     }
 
-    .form-box {
+    .login-form-box {
       padding: 40px;
       text-align: center;
     }
 
-    h2 {
+    h2#login {
       margin-bottom: 30px;
       color: var(--chipotle-brown);
     }
 
-    .input-group {
+    .login-input-group {
       position: relative;
       margin: 25px 0;
     }
 
-    .input-group input {
+    .login-input-group input {
       width: 100%;
       padding: 12px 45px 12px 15px;
       border: 1px solid #ddd;
@@ -52,11 +52,11 @@
       font-size: 16px;;
     }
 
-    .input-group input:focus {
+    .login-input-group input:focus {
       border-color: #6e3b12;
     }
 
-    .input-group i {
+    .login-input-group i {
       position: absolute;
       right: 15px;
       top: 50%;
@@ -64,7 +64,7 @@
       color: #aaa;
     }
 
-    button {
+    button#login {
       width: 100%;
       padding: 12px;
       background: #6e3b12;
@@ -75,24 +75,24 @@
       transition: 0.3s;
     }
 
-    button:hover {
+    button#login:hover {
       background: #381c06;
     }
 
-    .link {
+    .login-link {
       font-family: var(--font-heading);
       margin-top: 25px;
       color: #666;
       font-size: 17px;
     }
 
-    .link a {
+    .login-link a {
       color: #6e3b12;
       text-decoration: none;
       font-weight: 600;
     }
 
-    .link a:hover {
+    .login-link a:hover {
       text-decoration: underline;
     }
 
@@ -100,30 +100,30 @@
     .login-box { display: block; }
     .signup-box { display: none; }
     @media (max-width: 480px) {
-    .form-box {
+    .login-form-box {
       padding: 30px 20px; 
     }
   
-    h2 {
+    h2#login {
       font-size: 24px; 
       margin-bottom: 20px;
     }
   
-    .input-group {
+    .login-input-group {
       margin: 20px 0;  
     }
   
-    .input-group input {
+    .login-input-group input {
       padding: 12px 45px 12px 15px;
       font-size: 16px;
     }
   
-    button {
+    button#login {
       padding: 14px;
       font-size: 17px;
     }
   
-    .link {
+    .login-link {
       font-size: 14px;
       margin-top: 20px;
     }
@@ -158,39 +158,39 @@
     <!--Main Container for both-->
   <div class="login-container">
     <!-- Login Form -->
-    <div id="login-box" class="form-box login-box">
-      <h2>Login Page</h2>
-      <div class="input-group">
+    <div id="login-box" class="login-form-box login-box">
+      <h2 id="login">Login Page</h2>
+      <div class="login-input-group">
         <input type="email" id="login-email" placeholder="Email" required>
         <i class="fas fa-envelope"></i>
       </div>
-      <div class="input-group">
+      <div class="login-input-group">
         <input type="password" id="login-password" placeholder="Password" required>
         <i class="fas fa-lock"></i>
       </div>
-      <button onclick="login()">Login</button>
-      <div class="link">
+      <button id="login" onclick="login()">Login</button>
+      <div class="login-link">
         Don't have an account? <a href="#" onclick="showSignup()">Sign Up</a>
       </div>
     </div>
 
     <!-- Sign Up Form -->
-    <div id="signup-box" class="form-box signup-box">
-      <h2>Sign Up Page<h2>
-      <div class="input-group">
+    <div id="signup-box" class="login-form-box signup-box">
+      <h2 id="login">Sign Up Page<h2>
+      <div class="login-input-group">
         <input type="text" id="signup-name" placeholder="Username" required>
         <i class="fas fa-user"></i>
       </div>
-      <div class="input-group">
+      <div class="login-input-group">
         <input type="email" id="signup-email" placeholder="Email" required>
         <i class="fas fa-envelope"></i>
       </div>
-      <div class="input-group">
+      <div class="login-input-group">
         <input type="password" id="signup-password" placeholder="Password" required>
         <i class="fas fa-lock"></i>
       </div>
-      <button onclick="signup()">Sign Up</button>
-      <div class="link">
+      <button id="login" onclick="signup()">Sign Up</button>
+      <div class="login-link">
         Already have an account? <a href="#" onclick="showLogin()">Login</a>
       </div>
     </div>
