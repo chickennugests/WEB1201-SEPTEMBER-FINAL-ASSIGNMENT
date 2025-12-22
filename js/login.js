@@ -20,6 +20,11 @@ let users = JSON.parse(localStorage.getItem("users")) || [];
         return;
       }
       
+      if (name.length > 20) {
+        alert("Username (Full Name) must be 20 characters or fewer!");
+        return;
+      }
+      
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;  
         if (!emailRegex.test(email)) {
         alert("Please enter a valid email address!");

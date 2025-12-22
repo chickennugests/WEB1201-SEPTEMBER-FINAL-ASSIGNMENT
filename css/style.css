@@ -27,6 +27,17 @@ a {
     transition: 0.3s; 
 }
 
+h1 {
+    font-family: var(--font-heading); 
+    color: var(--chipotle-red);     
+    text-align: center;             
+    text-transform: uppercase;     
+    font-size: 3.5rem;              
+    margin-top: 50px;             
+    margin-bottom: 30px;            
+    letter-spacing: 2px;            
+}
+
 /* ================= HEADER ================= */
 .site-header {
     background: var(--chipotle-white);
@@ -479,6 +490,10 @@ textarea { height: 180px; resize: vertical; }
 
 .two-columns { display: flex; gap: 20px; }
 
+@media (max-width: 700px) {
+    .two-columns { flex-direction: column; }
+}
+
 .submit-btn {
     width: 100%;
     padding: 16px;
@@ -491,10 +506,6 @@ textarea { height: 180px; resize: vertical; }
 }
 
 .submit-btn:hover { opacity: 0.8; }
-
-@media (max-width: 700px) {
-    .two-columns { flex-direction: column; }
-}
 
 
 footer {
@@ -652,6 +663,176 @@ footer {
     border: 1px solid #ddd;
 }
 
+.restraunt_detailed_container {
+    max-width: 1000px; 
+    margin: 40px auto;
+    background-color: var(--chipotle-white);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 25px;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-decoration: none;
+    color: var(--chipotle-red); 
+    transition: color 0.2s;
+}
+
+.back-link:hover {
+    color: var(--chipotle-brown);
+}
+
+/* --- Image Styling --- */
+#restraunt-banner-image img {
+    width: 100%;
+    height: 400px; 
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+}
+
+.restraunt-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.restraunt-gallery-grid img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 4px;
+    opacity: 0.9;
+    transition: opacity 0.2s;
+}
+
+.restraunt-gallery-grid img:hover {
+    opacity: 1;
+}
+
+.rating-box {
+    background-color: var(--chipotle-red); 
+    color: var(--chipotle-white);
+    padding: 10px 15px;
+    border-radius: 4px;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    font-family: var(--font-heading);
+}
+
+/* 1. REFINED GRID LAYOUT (Equal columns since About is removed) */
+.restraunt-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Equal columns */
+    gap: 40px; /* Increased gap */
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--chipotle-beige);
+}
+
+/* 2. ADDED STYLING TO CONTAIN restraunt-info BLOCKS */
+.restraunt-info-area {
+    padding: 15px;
+    border: 1px solid var(--chipotle-beige);
+    border-radius: 6px;
+    background-color: #fcfcfc; /* Slight contrast */
+}
+
+.restraunt-info-item {
+    padding-bottom: 15px;
+    border-bottom: 1px dashed #eee;
+    margin-bottom: 15px;
+}
+
+.restraunt-info-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.restraunt-info-item strong {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 5px;
+    color: var(--chipotle-red); 
+    font-size: 1.1em; /* Increased size */
+}
+
+.restraunt-detailed-cuisine-tag {
+    display: inline-block;
+    background-color: var(--chipotle-beige); 
+    color: var(--chipotle-brown);
+    padding: 6px 12px;
+    border-radius: 20px; 
+    margin-right: 8px;
+    margin-top: 8px;
+    font-size: 0.9em;
+    font-weight: 600;
+    border: 1px solid var(--chipotle-brown);
+}
+
+.restraunt-detailed-section-title {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--chipotle-brown); 
+    padding-bottom: 5px;
+    margin-top: 0; /* Adjusted for better flow inside restraunt-info-area */
+    margin-bottom: 20px;
+}
+
+/* Apply section title style within hours area */
+.hours-area .section-title {
+    margin-top: 0;
+}
+
+.review-card {
+    border: 1px solid var(--chipotle-beige);
+    background-color: #faf8f5; 
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.review-card strong {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    color: var(--chipotle-brown);
+    margin-bottom: 5px;
+}
+
+.hours-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    border-bottom: 1px dotted var(--chipotle-brown); 
+    font-weight: 600;
+}
+
+.hours-item span:first-child {
+    color: var(--chipotle-red);
+}
+
+.hours-item:last-child {
+    border-bottom: none;
+}
+
+.icon {
+    margin-right: 5px;
+}
+
 .restraunt-suggestion {
     display: flex; 
     flex-wrap: nowrap; 
@@ -747,6 +928,197 @@ footer {
 
 .thank-you-card a.home-btn {
   background: var(--chipotle-red);
+}
+
+.login-body {
+    font-family: var(--font-body);
+    background-color: var(--chipotle-beige);
+    color: var(--chipotle-brown);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.login-container{
+    background-color: var(--chipotle-white);
+    width: 90%;
+    max-width: 400px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--chipotle-brown);
+}
+
+.login-form-box {
+    padding: 40px;
+    text-align: center;
+}
+
+h2#login {
+    margin-bottom: 30px;
+    color: var(--chipotle-brown);
+}
+
+.login-input-group {
+    position: relative;
+    margin: 25px 0;
+}
+
+.login-input-group input {
+    width: 100%;
+    padding: 12px 45px 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;;
+}
+
+.login-input-group input:focus {
+    border-color: #6e3b12;
+}
+
+.login-input-group i {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #aaa;
+}
+
+button#login {
+    width: 100%;
+    padding: 12px;
+    background: #6e3b12;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button#login:hover {
+    background: #381c06;
+}
+
+.login-link {
+    font-family: var(--font-heading);
+    margin-top: 25px;
+    color: #666;
+    font-size: 17px;
+}
+
+.login-link a {
+    color: #6e3b12;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* set login page as default element to pop up in container */
+.login-box { display: block; }
+.signup-box { display: none; }
+
+.profile-body {
+    font-family: var(--font-body);
+    background-color: var(--chipotle-beige);
+    color: var(--chipotle-brown);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.profile-container1 {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--chipotle-white);
+    width: 90%;                 
+    max-width: 900px;         
+    height: auto;              
+    min-height: 70vh;           
+    border-radius: 8px;
+    margin: 30px auto;          
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--chipotle-brown);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.profile-container2 {
+    display: flex;
+    flex-direction: row;
+    background-color: var(--chipotle-white);
+    width: 100%;          
+    height: auto;        
+    min-height: 50vh;
+    margin-bottom: 30px;
+    overflow: hidden;
+    justify-content: flex-start;
+    gap: 20px;                 
+    padding: 20px;               
+    box-sizing: border-box;
+}
+.profile-card1 {
+    border: 3px solid var(--chipotle-brown);
+    min-width: 400px;
+    display: flex;
+    background: #fdf8f0;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.profile-card2 {
+    flex-direction: column;
+    border: 1px solid var(--chipotle-brown);
+    display: flex;
+    background: #634309;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-grow: 10;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    gap:10px;
+}
+.profile-card2 p {
+    font-size: 18px;
+}
+.profile-avatar {
+    background-image: url('../img/resource/king.png');
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    width: 100%;              
+    min-height: 200px;    
+    border-radius: 10px;
+}
+.profile-textbox {
+    margin-top: 30px;
+    width: 100%;
+}
+.profile-placeholder {
+    margin-top: 30px; 
+    width: 100%; 
+    height: 300px; 
+    padding: 12px; 
+    border: 1px solid var(--chipotle-brown); 
+    border-radius: 8px; 
+    background: #fdf8f0; 
+    font-size: 1rem; 
+    color: var(--chipotle-brown); 
+    resize: vertical; 
+    box-sizing: border-box;
 }
 
 
@@ -930,7 +1302,7 @@ footer {
     pointer-events: auto; /* Catch clicks when visible */
 }
 
-/* ================= MEDIA QUERY (Phone Trigger) ================= */
+
 /* ================= MEDIA QUERY (Phone Trigger) ================= */
 @media (max-width: 768px) {
     
@@ -1039,4 +1411,62 @@ h1 {
     margin-top: 50px;             
     margin-bottom: 30px;            
     letter-spacing: 2px;            
+}
+@media (max-width: 480px) {
+.login-form-box {
+    padding: 30px 20px; 
+}
+
+h2#login {
+    font-size: 24px; 
+    margin-bottom: 20px;
+}
+
+.login-input-group {
+    margin: 20px 0;  
+}
+
+.login-input-group input {
+    padding: 12px 45px 12px 15px;
+    font-size: 16px;
+}
+
+button#login {
+    padding: 14px;
+    font-size: 17px;
+}
+
+.login-link {
+    font-size: 14px;
+    margin-top: 20px;
+}
+}
+@media (max-width: 768px) {
+.profile-container2 {
+    flex-direction: column; 
+    padding: 15px;
+    gap: 15px;
+}
+
+.profile-card1 {
+    height: 300px;       
+}
+
+.profile-card2 {
+    padding: 20px;
+}
+
+.profile-card2 p {
+    font-size: 16px;      
+}
+
+.profile-placeholder {
+    height: 200px;        
+    font-size: 15px;
+}
+
+h1#greeting {
+    font-size: 24px;       
+    margin-bottom: 20px;
+}
 }
