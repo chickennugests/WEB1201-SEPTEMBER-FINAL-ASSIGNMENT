@@ -1,6 +1,6 @@
 /**
  * Helper function to format time (e.g., 0630 -> 06:30)
- */
+*/
 function formatTime(time) {
     if (!time) return 'Closed';
     // Ensures time is 4 digits
