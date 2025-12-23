@@ -1065,7 +1065,7 @@ button#login:hover {
 }
 .profile-card1 {
     border: 3px solid var(--chipotle-brown);
-    min-width: 400px;
+    max-width: 100%;
     display: flex;
     background: #fdf8f0;
     padding: 10px;
