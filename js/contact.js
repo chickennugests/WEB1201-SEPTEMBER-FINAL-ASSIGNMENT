@@ -1,5 +1,4 @@
 window.addEventListener('DOMContentLoaded', () => {
-  // ---- 1. LOGIN CHECK ----
   const loggedInUser = JSON.parse(localStorage.getItem("loggedInUser"));
   if (!loggedInUser) {
     alert("You must be logged in to submit an inquiry.");
@@ -7,7 +6,6 @@ window.addEventListener('DOMContentLoaded', () => {
     return;
   }
 
-  // ---- 2. LOGIN LINKS ----
   const authLinks = document.getElementById("auth-links");
   if (loggedInUser) {
     authLinks.innerHTML = `
@@ -16,7 +14,6 @@ window.addEventListener('DOMContentLoaded', () => {
     `;
   }
 
-  // ---- 3. ELEMENTS ----
   const inquiryRadios = document.querySelectorAll('input[name="inquiry-type"]');
   const guestsWrapper = document.getElementById('guests-wrapper');
   const guestsInput = document.getElementById('guests');
@@ -28,10 +25,8 @@ window.addEventListener('DOMContentLoaded', () => {
   const enquiryForm = document.getElementById('enquiry-form');
   const card = document.getElementById('form-card');
 
-  // ---- 4. DATE MIN TODAY ----
   dateInput.setAttribute("min", new Date().toISOString().split("T")[0]);
 
-  // ---- 5. RESET FIELDS ----
   function resetFields() {
     guestsWrapper.classList.add('hidden');
     dateTimeWrapper.classList.add('hidden');
@@ -46,15 +41,17 @@ window.addEventListener('DOMContentLoaded', () => {
     timeInput.value = '';
   }
 
-  // ---- 6. UPDATE FIELDS BASED ON INQUIRY TYPE ----
   function updateFormFields() {
     const selected = document.querySelector('input[name="inquiry-type"]:checked')?.value;
     resetFields();
 
+    if (selected) {
+    restrauntSelectWrapper.classList.remove('hidden');
+    }
+
     if (selected === 'Reservation' || selected === 'Catering') {
       guestsWrapper.classList.remove('hidden');
       dateTimeWrapper.classList.remove('hidden');
-      restrauntSelectWrapper.classList.remove('hidden');
 
       guestsInput.disabled = false;
       dateInput.disabled = false;
@@ -65,7 +62,6 @@ window.addEventListener('DOMContentLoaded', () => {
   inquiryRadios.forEach(radio => radio.addEventListener('change', updateFormFields));
   updateFormFields();
 
-  // ---- 7. POPULATE RESTAURANT SELECT ----
   function populateRestaurantInquiries() {
     if (!Array.isArray(restraunts)) return;
 
@@ -85,7 +81,6 @@ window.addEventListener('DOMContentLoaded', () => {
   }
   populateRestaurantInquiries();
 
-  // ---- 8. FORM SUBMISSION ----
   enquiryForm.addEventListener('submit', function(e) {
     e.preventDefault();
 
@@ -102,12 +97,10 @@ window.addEventListener('DOMContentLoaded', () => {
       submittedAt: new Date().toISOString()
     };
 
-    // Save to localStorage
     const inquiries = JSON.parse(localStorage.getItem("inquiries")) || [];
     inquiries.push(formData);
     localStorage.setItem("inquiries", JSON.stringify(inquiries));
 
-    // Show Thank You card
     card.innerHTML = `
       <div class="thank-you-card">
         <h2>Thank You!</h2>
