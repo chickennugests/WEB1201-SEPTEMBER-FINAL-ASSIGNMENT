@@ -7,7 +7,6 @@ window.addEventListener('DOMContentLoaded', () => {
     return;
   }
 
-  // Update login/profile links
   const authLinks = document.getElementById("auth-links");
   authLinks.innerHTML = `
     <a href="profile.html">${loggedInUser.name}</a> |
