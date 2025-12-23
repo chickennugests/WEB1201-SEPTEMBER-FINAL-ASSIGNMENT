@@ -157,9 +157,9 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
         </div>
         
-        <div class="info-grid">
+        <div class="restraunt-info-grid">
             
-            <div class="info-area"> 
+            <div class="restraunt-info-area"> 
                 <div class="restraunt-info-item" style="margin-top: 20px;">
                     <strong>Cuisines</strong>
                     <p>${cuisineTags || 'N/A'}</p>
